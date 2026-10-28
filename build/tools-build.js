@@ -10,6 +10,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const { CATS, LIBS, TOOLS, HUB, BRAND } = require("./src/tools/tools.config.js");
 
 const ROOT = path.join(__dirname, "..");
@@ -31,6 +32,12 @@ fs.readdirSync(path.join(SRC, "content")).forEach(f => {
 
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const url = slug => slug === "index" ? BASE + "/tools" : `${BASE}/tools/${slug}`;
+/* /tools/assets/** is served with a one-year immutable cache, so every URL carries a content hash */
+function asset(rel) {
+  let h = "1";
+  try { h = crypto.createHash("md5").update(fs.readFileSync(path.join(OUT, "assets", rel))).digest("hex").slice(0, 8); } catch (e) { }
+  return "/tools/assets/" + rel + "?v=" + h;
+}
 
 /* ---------- layout capture from existing pages (read-only) ---------- */
 function layout() {
@@ -78,8 +85,8 @@ function metaHead({ title, desc, canonical, page, ogType = "website" }) {
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32"><link rel="icon" href="/assets/img/favicon-16.png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/css/styles.css" as="style"><link rel="stylesheet" href="/assets/css/styles.css">
-<link rel="stylesheet" href="/tools/assets/tools.css?v=2">
-<link rel="stylesheet" href="/tools/assets/tools-3d.css?v=1">`;
+<link rel="stylesheet" href="${asset("tools.css")}">
+<link rel="stylesheet" href="${asset("tools-3d.css")}">`;
 }
 
 const ldWebApp = t => ({ "@context": "https://schema.org", "@type": "WebApplication", name: t.name + " — " + BRAND.name,
@@ -147,9 +154,9 @@ ${libCfg}
 <body${L.bodyAttrs}>${body}
 ${L.foot}
 <script src="/assets/js/main.js" defer></script>
-<script src="/tools/assets/tools.js?v=1" defer></script>
-<script src="/tools/assets/tools-3d.js?v=1" defer></script>
-${t.built ? `<script src="/tools/assets/t/${t.slug}.js?v=1" defer></script>` : ""}
+<script src="${asset("tools.js")}" defer></script>
+<script src="${asset("tools-3d.js")}" defer></script>
+${t.built ? `<script src="${asset("t/" + t.slug + ".js")}" defer></script>` : ""}
 </body></html>
 `;
 }
@@ -219,8 +226,8 @@ ${ldScripts([ldCrumb(null, "index"), toolListLd])}
 <body${L.bodyAttrs}>${body}
 ${L.foot}
 <script src="/assets/js/main.js" defer></script>
-<script src="/tools/assets/tools.js?v=1" defer></script>
-<script src="/tools/assets/tools-3d.js?v=1" defer></script>
+<script src="${asset("tools.js")}" defer></script>
+<script src="${asset("tools-3d.js")}" defer></script>
 </body></html>
 `;
 }
@@ -231,6 +238,8 @@ function build(slugs) {
   ensure(OUT); ensure(path.join(OUT, "assets", "t"));
   fs.copyFileSync(path.join(SRC, "tools.css"), path.join(OUT, "assets", "tools.css"));
   fs.copyFileSync(path.join(SRC, "tools.js"), path.join(OUT, "assets", "tools.js"));
+  fs.copyFileSync(path.join(SRC, "tools-3d.css"), path.join(OUT, "assets", "tools-3d.css"));
+  fs.copyFileSync(path.join(SRC, "tools-3d.js"), path.join(OUT, "assets", "tools-3d.js"));
   const CFGD = path.join(SRC, "config");
   if (fs.existsSync(CFGD)) {
     ensure(path.join(OUT, "assets", "config"));
@@ -247,6 +256,8 @@ function build(slugs) {
     if (fs.existsSync(srcT)) fs.copyFileSync(srcT, path.join(OUT, "assets", "t", t.slug + ".js"));
     else console.error("missing module: t/" + mod + ".js for " + t.slug);
     fs.writeFileSync(path.join(OUT, t.slug + ".html"), toolPage(t, B));
+    /* extensionless twin (same HTML, canonical points at .html) so /tools/<slug> serves without a rewrite */
+    fs.writeFileSync(path.join(OUT, t.slug), fs.readFileSync(path.join(OUT, t.slug + ".html")));
   });
   console.log("built: tools/index.html + " + list.map(t => t.slug).join(", "));
 }

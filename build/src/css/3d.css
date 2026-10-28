@@ -784,3 +784,5 @@ footer .foot-grid > div:last-child li{
   .company3d p{font-size:.8rem}
   main p{padding:12px 13px;border-radius:13px}
 }
+.btn, a.btn, .f-order, .f-quote{min-height:44px;min-width:44px}
+.rev-track li{min-height:44px}

@@ -25,7 +25,7 @@
   /* ---------- landing header ---------- */
   var hdr = $(".w3d-header");
   if (hdr) {
-    var onScroll = function () { hdr.classList.toggle("is-stuck", W.scrollY > 12); };
+    var onScroll = function () { requestAnimationFrame(function(){ hdr.classList.toggle("is-stuck", W.scrollY > 12); }); };
     onScroll();
     W.addEventListener("scroll", onScroll, { passive: true });
   }

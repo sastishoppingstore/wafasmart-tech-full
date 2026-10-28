@@ -47,10 +47,27 @@
 - 2026-10-28 Phase 1 DONE: shared system (`tools.config.js`, `tools.js`, `tools.css`, `tools-build.js`) + reference page image-to-pdf + hub.
 - 2026-10-28 **Phase 2 DONE — all 37 tool pages built** (batch B 6 PDF, batch A 11 image, batch C 12 calculators + 3 config JSON, batch D 8 text/utility) + `/tools/index.html` hub with working search.
   Audit: HTML 7.5–9 KB gz, tools.css 3.4 KB, tools.js 6.5 KB, per-page JS 0.9–2.6 KB → first load ≈35–40 KB. Titles ≤60, descs ≤155, duplicate-paragraphs=0, no "soon" cards left.
-- **No existing site file has been modified yet. Nothing deployed.**
-- TODO Task 1 `build/patch-existing.js` (nav/footer link in 84 dist pages + `build/build.js` source + i18n `nav.tools` + sitemap 38 entries + robots + firebase rewrites/cache). Full spec in `TOOLS-NEXT-AGENT-PROMPT.md`.
-- TODO Task 2 `keywords.md`. TODO Task 3 final report (tree, diffs, libs+SRI, weights, limitations, deploy cmd, GSC steps).
-- TODO after the user says so: `firebase deploy --only hosting`, then quality-gate tests (deferred deliberately: "test bad me kre ge pehle coding phir deploy phir test").
+- **No existing site file modified before Task 1; Task 1 applied 2026-10-28 (nav/footer/i18n/build.js + sitemap + robots + firebase.json). DEPLOYED 2026-10-28 with `firebase deploy --only hosting` (324 files, production `https://wafasmart.tech`).**
+- TODO Task 2 `keywords.md`.
+- TODO browser verification of every tool (deferred by the user: "test bad me kre ge"). Node-side checks exist: `build/tools-smoke.js` (all 42 modules init clean against their real page DOM) and `build/speedtest-check.js` (speed-test engine measured 23.73 down / 23.57 up against a simulated 24 Mbps link).
+
+### 2026-10-28 session B (speed test + mobile + deploy)
+
+- **Internet Speed Test was never working** (the live page 404'd its own module; the old script used `L.map()` without Leaflet, a `mode:'same-origin'` cross-origin fetch, ipapi.co, single-shot download, no auto-run). Rewritten:
+  - `build/src/tools/t/internet-speed-test.js` — real engine: 8–12 serial Cloudflare `__down?bytes=1` round trips (first discarded) → min/avg/jitter; 3–6 parallel download streams with bytes counted from the `ReadableStream`, sampled every 250 ms into a window of 4–11 s; upload from `XMLHttpRequest.upload.onprogress` of a random `crypto.getRandomValues` payload, aggregated across streams (per-stream averaging under-reported by the stream count — fixed); log-scale dial (`getTotalLength` + `stroke-dashoffset` + needle `rotate(a 110 120)`); quick/standard/precise data budgets (12/35/80 MB caps); auto-start after 320 ms unless `navigator.connection.saveData`; Stop aborts the `AbortController` and every in-flight XHR; jsDelivr fallback for download if Cloudflare is blocked and an honest "upload not measurable" instead of a fake number.
+  - `build/src/tools/content/internet-speed-test.js` — new SEO copy + gauge/phase/prog/stat markup; every id the engine reads now exists in the page (`g-arc needle mbps unit phase bar go stop profile err ping min jitter down up rating engine`).
+  - Both Cloudflare endpoints re-checked from this machine: `__down` and `__up` return `Access-Control-Allow-Origin: *` (POST allowed, `content-type` exposed).
+- **`tools.config.js` was corrupt** — a previous agent appended two duplicated blocks to the `TOOLS` array plus a stray comma that created a sparse hole, which made `tools-build.js` throw `Cannot read properties of undefined (reading 'slug')`. Deduplicated: 42 unique entries, age/zakat keyword sets merged into their canonical entries, `resize-compress-image` given `module: "image-size-adjuster"`, speed-test entry renamed (no "& Map").
+- **`resize-compress-image` was a verbatim clone of `image-size-adjuster`** (same title/desc/h1/paragraphs → 9 duplicate paragraphs + a title collision). Rewritten with unique copy; audit now `duplicate-paragraphs=0`.
+- **Extensionless pages**: `dist/tools/<slug>` files were tracked in git but stale. `tools-build.js` now writes the twin from the same HTML on every build (canonical still points at `…/<slug>.html`, firebase rewrites unchanged). No tool was deleted.
+- **Mobile-first pass in `tools.css`** (the "half the screen is empty, I have to zoom" report):
+  - `.ta` textarea was `font-size:.9rem` = 14.85 px → iOS Safari zooms the whole page on focus. Every control (`.fld` inputs/selects/textarea, `.row-item`, `.hub-search input`, `.ta`) is now `1rem` (≥16 px) — no more focus zoom.
+  - `.tool-hero` had `padding: … clamp(16px,4vw,0)` (invalid: min>max → 0) and a glow pseudo-element at `inset:-10% -6% -20%` sticking 12 % past the viewport. Padding fixed, glow moved to `inset:0`, hero `overflow:hidden`.
+  - `.tbl` gets `table-layout:fixed` + `overflow-wrap:anywhere`; `max-width:100%` on img/svg/canvas; `min-width:0` on all grid/flex children so a long filename or base64 string cannot push a column wider than the screen.
+  - App feel: 44 px chips/buttons, `touch-action:manipulation`, full-width action buttons under 640 px, one-column options under 400 px, safe-area bottom padding, `-webkit-text-size-adjust:100%`, and a `@media (hover:none)` block that disables the card-lift transforms which stick after a tap on touch. All mobile overrides sit at the END of the file so they win over the later 3D-theme rules.
+- **New scripts:** `build/tools-audit.js` (id/asset/hub-link wiring), `build/tools-smoke.js` (loads tools.js + each module in a stub DOM built from that page's real ids), `build/speedtest-check.js` (behavioural test of the speed engine). `build/patch-existing.js` fixes: the sitemap function bailed out after finding one tools URL, and `addFooter` could insert a second Free Tools `<li>`; both idempotent now.
+- **Not done:** no real-browser test of any tool (no browser on this machine), `keywords.md`, and the marketing homepage `dist/index.html` (old generation) still has no Free Tools nav link — it will get one from `build/build.js` on the next marketing rebuild.
+
 
 ## 4. Known facts future agent needs
 
@@ -72,14 +89,14 @@
 - build/src/tools/tools.css
 - build/src/tools/tools.js
 - build/src/tools/config/{pakistan-tax.json,uae-vat.json,zakat.json}
-- build/src/tools/content/_helpers.js, _kit.js + 37 content/*.js
+- build/src/tools/content/_helpers.js, _kit.js + 42 content/*.js
 - build/src/tools/t/*.js (modules + per-page scripts)
 
 **Dist outputs:**
-- dist/tools/index.html + 37 tool HTML pages
+- dist/tools/index.html + 42 tool HTML pages (each also written extensionless as `/tools/<slug>`)
 - dist/tools/assets/tools.css, tools.js
 - dist/tools/assets/config/*.json
-- dist/tools/assets/t/*.js (38 files including shared modules copied as needed)
+- dist/tools/assets/t/*.js (42 files; shared modules copied per slug)
 
 ### (b) Diff of every existing file touched (from Task 1)
 Backups stored in `build/backups/tools-patch-2026-10-28/`.
@@ -87,7 +104,7 @@ Backups stored in `build/backups/tools-patch-2026-10-28/`.
 **dist/*.html and dist/blog/*.html (45 files):** Added `<li><a href="/tools/index.html" data-i18n="nav.tools">Free Tools</a></li>` immediately before Contact in nav (where nav-links present). Added same link in Footer Company list before Contact (where Company section present). `dist/index.html` skipped (different header structure, nav anchor missing) — noted as error.
 **build/build.js:** Added `["tools", "Free Tools", "فری ٹولز", "/tools/index.html"]` to nav L array before contact; added Free Tools to footer Company row before contact.
 **build/src/js/i18n.js, dist/assets/js/i18n.js:** Added `"nav.tools": "فری ٹولز"` next to `"nav.contact": "رابطہ"`.
-**dist/sitemap.xml:** Inserted 38 `<url>` entries (hub + 37 tools) before `</urlset>` with lastmod 2026-10-28, hreflang en/ur/x-default, changefreq monthly, hub priority 0.9, others 0.8.
+**dist/sitemap.xml:** Inserted 43 `<url>` entries (hub + 42 tools) before `</urlset>` with lastmod 2026-10-28, hreflang en/ur/x-default, changefreq monthly, hub priority 0.9, others 0.8.
 **dist/robots.txt:** Added `Allow: /tools/` under `Allow: /`.
 **firebase.json:** Added rewrites for `/tools` and `/tools/:slug`; changed `**/*.html` cache to `public, max-age=3600, must-revalidate`; added immutable cache rule for `/tools/assets/**`. Existing security headers unchanged.
 
@@ -110,7 +127,7 @@ Key assets (gzipped): tools.css 3.48 KB, tools.js 6.55 KB, site styles.css ~15 K
 - FBR/Zakat/VAT rates are indicative JSON values — verify and edit as needed.
 - Tool docs are English + Roman Urdu.
 
-### (f) Deploy command (do not run)
+### (f) Deploy command (run 2026-10-28, redeploy after any rebuild)
 ```bash
 firebase deploy --only hosting --project wafasmart-tech
 ```

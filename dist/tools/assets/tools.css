@@ -12,8 +12,7 @@
 
 /* tool layout */
 .tools-main{padding-bottom:clamp(48px,7vw,88px)}
-.tool-hero{padding:clamp(26px,5vw,54px) 0 clamp(18px,3vw,26px)}
-.tool-hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);margin:.4rem 0 .5rem}
+.tool-hero{padding:clamp(26px,5vw,54px) 0 clamp(18px,3vw,26px)}.tool-hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);margin:.4rem 0 .5rem}
 .tool-hero .sub{color:var(--txt-2);max-width:62ch}
 .privacy{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:9px 15px;border-radius:99px;
   border:1px solid rgba(37,211,102,.4);background:rgba(37,211,102,.08);color:#7ee2a8;font-size:.85rem;font-weight:700}
@@ -39,8 +38,8 @@
 .fld label{display:block;font-size:.8rem;font-weight:700;color:var(--txt-2);margin-bottom:6px}
 .fld select,.fld input[type=text],.fld input[type=number],.fld textarea{
   width:100%;padding:11px 12px;border-radius:var(--r-sm);border:1px solid var(--line-2);
-  background:var(--bg-2);color:var(--txt)}
-.fld input[type=range]{width:100%;accent-color:var(--cy);padding:0;border:0;background:none}
+  font-size:1rem;background:var(--bg-2);color:var(--txt)}
+.fld input[type=range]{width:100%;accent-color:var(--cy);padding:0;border:0;background:none;min-height:34px}
 
 .prog{grid-column:1/-1;height:9px;border-radius:99px;background:var(--bg-3);overflow:hidden;margin-top:8px}
 .prog-i{height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .2s linear}
@@ -96,7 +95,7 @@
 
 /* hub */
 .hub-search{display:flex;gap:12px;align-items:center;margin:22px 0 30px}
-.hub-search input{flex:1;padding:14px 18px;border-radius:99px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--txt)}
+.hub-search input{flex:1;padding:14px 18px;border-radius:99px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--txt);font-size:1rem;min-width:0}
 .cat-h2{margin:40px 0 16px;font-size:clamp(1.2rem,3vw,1.6rem)}
 .tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px}
 .tool-card{display:flex;gap:13px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:var(--r-md);
@@ -129,15 +128,15 @@
 .seg[aria-pressed="true"]{border-color:var(--cy);background:rgba(244,196,48,.14);color:var(--cy)}
 .rows{grid-column:1/-1;display:flex;flex-direction:column;gap:8px}
 .row-item{display:grid;grid-template-columns:1fr 90px 84px 40px;gap:8px;align-items:center}
-.row-item input,.row-item select{padding:9px 10px;border-radius:var(--r-sm);border:1px solid var(--line-2);background:var(--bg-2);color:var(--txt);min-width:0}
+.row-item input,.row-item select{padding:9px 10px;border-radius:var(--r-sm);border:1px solid var(--line-2);background:var(--bg-2);color:var(--txt);min-width:0;font-size:1rem}
 .row-rm{background:none;border:0;color:var(--txt-3);font-size:1rem;cursor:pointer}
 .row-rm:hover{color:var(--mg)}
-.tbl{grid-column:1/-1;width:100%;border-collapse:collapse;font-size:.88rem;margin-top:6px}
-.tbl th,.tbl td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+.tbl{grid-column:1/-1;width:100%;border-collapse:collapse;table-layout:fixed;font-size:.88rem;margin-top:6px}
+.tbl th,.tbl td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .tbl th{color:var(--cy);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
 .tbl td.num{text-align:end;font-variant-numeric:tabular-nums}
 .ta{grid-column:1/-1;min-height:170px;resize:vertical;padding:14px;border-radius:var(--r-md);border:1px solid var(--line-2);
-  background:var(--bg-2);color:var(--txt);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.55;white-space:pre;overflow:auto}
+  background:var(--bg-2);color:var(--txt);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1rem;line-height:1.55;white-space:pre;overflow:auto;max-width:100%}
 .ta.text{font-family:inherit;white-space:pre-wrap}
 .stat-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
 .stat{padding:13px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--bg-2);text-align:center}
@@ -156,15 +155,6 @@
 .rng{display:flex;align-items:center;gap:10px}
 .rng output{font-variant-numeric:tabular-nums;color:var(--cy);font-weight:700;min-width:52px}
 .stack{grid-column:1/-1;display:flex;flex-direction:column;gap:10px}
-
-@media(max-width:640px){
-  .opts{grid-template-columns:1fr 1fr}
-  .dz{min-height:150px}
-}
-@media(prefers-reduced-motion:reduce){
-  .tool-card,.dz{transition:none}
-  .prog-i{transition:none}
-}
 
 /* ========== 3D Animated Theme ========== */
 html[data-page^="tools/"] body, .tools-main{
@@ -190,11 +180,11 @@ html[data-page^="tools/"] body::after{
 @keyframes floatIn{from{opacity:0; transform:translateY(12px) rotateX(4deg)} to{opacity:1; transform:translateY(0) rotateX(0)}}
 
 .tool-hero{
-  position:relative; padding:clamp(28px,6vw,60px) clamp(16px,4vw,0) clamp(20px,4vw,32px);
+  position:relative; overflow:hidden; padding:clamp(28px,6vw,60px) 0 clamp(20px,4vw,32px);
   animation:floatIn .8s ease both;
 }
 .tool-hero::before{
-  content:""; position:absolute; inset:-10% -6% -20%; pointer-events:none; border-radius:40px;
+  content:""; position:absolute; inset:0; pointer-events:none; border-radius:40px;
   background:radial-gradient(800px 400px at 50% 0, rgba(244,196,48,.16), transparent 70%);
   filter:blur(40px); opacity:.7;
 }
@@ -254,6 +244,7 @@ html[data-page^="tools/"] body::after{
 }
 .btn:hover{transform:translateY(-3px); box-shadow:0 18px 50px rgba(244,196,48,.28), 0 6px 0 rgba(120,84,0,.9)}
 .btn:active{transform:translateY(-1px); box-shadow:0 12px 30px rgba(244,196,48,.22), 0 3px 0 rgba(120,84,0,.9)}
+.btn[disabled]{opacity:.6; transform:none; cursor:progress}
 
 .tool-card{
   position:relative; overflow:hidden;
@@ -309,3 +300,46 @@ html[data-page^="tools/"] body::after{
 .rel-ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(47,107,255,.4),rgba(244,196,48,.3));box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
 .rel-card b{display:block}
 .rel-card small{color:var(--txt-3)}
+.fld input[type=date]{color-scheme:dark}
+input[type=date]::-webkit-calendar-picker-indicator{filter:invert(1)}
+/* ---- internet speed test gauge: styled in tools-3d.css (.st-* / .g-* blocks) ---- */
+
+/* ---------- mobile-first pass: nothing wider than the viewport, 44px targets, app feel ---------- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.tools-main img,.tools-main svg,.tools-main canvas,.tools-main video{max-width:100%}
+.tools-main :is(.opts,.stack,.rows,.stat-row,.acts,.preview,.out-grid,.tile,.row-item,.related,.hub-search)>*{min-width:0}
+.tools-main :is(p,li,b,small,span,td,th,caption){overflow-wrap:break-word}
+.btn{min-height:44px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.chip,.seg,.tile-x,.row-rm{touch-action:manipulation}
+input,select,textarea,button{max-width:100%}
+
+@media(max-width:640px){
+  .opts{grid-template-columns:1fr 1fr;gap:12px}
+  .dz{min-height:150px;padding:20px 14px}
+  .t-card{border-radius:var(--r-md);margin-bottom:14px}
+  .opts .acts{gap:10px}
+  .opts .acts .btn,.acts .btn{flex:1 1 100%}
+  .row-item{grid-template-columns:1fr 76px 72px 36px;gap:6px}
+  .chips{max-height:196px;gap:6px}
+  .chip{min-width:44px;height:44px;font-size:.9rem}
+  .related a,.seg{padding:12px 16px}
+  .hub-search{flex-wrap:wrap;margin:16px 0 22px}
+  .tool-grid{gap:12px}
+  .tool-card{padding:14px}
+  .stat b{font-size:1.2rem}
+  .t-docs h2{font-size:1.2rem;margin:26px 0 10px}
+  .tools-main{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+}
+@media(max-width:400px){.opts{grid-template-columns:1fr}}
+@media(hover:none){
+  .t-card:hover,.dz:hover,.dz.over,.btn:hover,.tool-card:hover{transform:none}
+  .dz:hover,.dz.over{border-color:var(--line-2);background:rgba(255,255,255,.03)}
+  .t-card:hover{border-color:rgba(255,200,61,.22)}
+  .tool-card:hover{border-color:var(--line)}
+}
+@media(prefers-reduced-motion:reduce){
+  .tool-card,.dz,.t-card,.btn{transition:none}
+  .prog-i{transition:none}
+  .t-card,.tool-hero{animation:none}
+  html[data-page^="tools/"] body::before,html[data-page^="tools/"] body::after{animation:none}
+}
