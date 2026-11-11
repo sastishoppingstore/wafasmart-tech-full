@@ -335,6 +335,25 @@ module.exports = {
       "built": false
     },
     {
+      "slug": "building-material-calculator",
+      "cat": "calc",
+      "name": "Building Material Calculator - Bricks, Cement, Steel, Sand",
+      "kw": [
+        "building material calculator",
+        "construction material calculator",
+        "bricks calculator",
+        "cement calculator",
+        "steel calculator",
+        "sand calculator",
+        "building material calculator pakistan",
+        "building material calculator lahore",
+        "building material calculator karachi",
+        "building material calculator dubai",
+        "building material calculator sharjah"
+      ],
+      "built": false
+    },
+    {
       "slug": "internet-speed-test",
       "cat": "text",
       "name": "Internet Speed Test - Ping, Download & Upload",
@@ -344,7 +363,8 @@ module.exports = {
   ],
 "HUB": {
     "title": "Free Online Tools — Image, PDF, Calculators | Wafa Smart",
-    "desc": "42 free browser tools: compress image to 50KB, image to PDF, QR codes, BMI, zakat, age and more. No uploads — files never leave your device.",
+    "desc": "43 free browser tools: building material calculator, compress image to 50KB, image to PDF, QR codes, BMI, zakat, age and more. No uploads — files never leave your device.",
+    "kw": "free online tools, image tools, pdf tools, online calculators, building material calculator, construction material calculator, compress image, image to pdf, qr code generator, bmi calculator, zakat calculator, age calculator, word counter, json formatter",
     "h1": "Free Online Tools — no uploads, no sign-up",
     "intro": "Every tool on this page runs entirely inside your browser. Your photos, PDFs and text never leave your device: there is no upload, no account, no watermark and nothing to install. The heavy lifting (PDF writing, HEIC decoding, ZIP packing) is pulled from a pinned CDN only at the moment you press a button, which keeps this site fast and keeps your files on your machine. Start with the search box, or browse Image tools, PDF tools, Calculators and Text & utilities below.",
     "ur": "Yahan har tool aapke browser me chalta hai — koi upload nahi, koi account nahi. Photo compress, PDF banana, QR code, BMI aur zakat jaise kaam seconds mein, bilkul free."

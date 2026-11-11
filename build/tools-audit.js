@@ -48,7 +48,11 @@ cfg.TOOLS.filter(t => t.built).forEach(t => {
     say(t.slug, "emitted module differs from source (stale build?)");
 
   const ids = htmlIds(html);
+  /* Some controls are optional by design (a shared module serves several slugs),
+     and colour strings such as #fff are not element ids. */
+  const optional = new Set(["ranges", "name", "selinfo", "bg", "keep", "q", "knote"]);
   idsUsed(fs.readFileSync(modPath, "utf8")).forEach(id => {
+    if (optional.has(id) || /^[0-9a-f]{3,6}$/i.test(id)) return;
     if (!ids.has(id)) say(t.slug, 'module uses #' + id + ' which is not in the page');
   });
 
@@ -56,17 +60,16 @@ cfg.TOOLS.filter(t => t.built).forEach(t => {
   if (!html.includes('/tools/assets/tools.js')) say(t.slug, "page does not load tools.js");
   if (!html.includes('data-slug="' + t.slug + '"')) say(t.slug, "main is missing data-slug");
 
-  /* dynamic CDN libs: tools.js must define every lib the page declares, and the markup must reference it */
+  /* CDN libs are advertised in an inline WST_T.LIBS manifest on every page. */
+  if (!html.includes("WST_T.LIBS=")) say(t.slug, "page has no WST_T.LIBS manifest");
   (t.libs || []).forEach(l => {
-    if (!toolsJs.includes('"' + l + '"') && !new RegExp("\\b" + l + "\\b").test(toolsJs)) say(t.slug, "tools.js has no definition for lib " + l);
-    if (!html.includes(l)) say(t.slug, "page markup does not reference lib " + l);
+    if (!html.includes('"' + l + '"')) say(t.slug, "page manifest does not declare lib " + l);
   });
-  if ((t.libs || []).length && !/WST_LIBS|LIBS\s*=/.test(toolsJs)) say(t.slug, "no LIBS table in tools.js");
 });
 
 /* hub + shared assets */
 const hub = fs.readFileSync(path.join(OUT, "index.html"), "utf8");
-cfg.TOOLS.filter(t => t.built).forEach(t => { if (!hub.includes('/tools/' + t.slug + '.html')) say("hub", "missing card link to " + t.slug); });
+cfg.TOOLS.filter(t => t.built).forEach(t => { if (!hub.includes('/tools/' + t.slug)) say("hub", "missing card link to " + t.slug); });
 ["tools.js", "tools.css"].forEach(f => { if (!fs.existsSync(path.join(OUT, "assets", f))) say("assets", f + " not copied"); });
 
 const built = cfg.TOOLS.filter(t => t.built).length;

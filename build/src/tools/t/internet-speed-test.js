@@ -21,6 +21,9 @@
     "https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js",
     "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"
   ];
+  /* some networks rate-limit speed.cloudflare.com; a small jsDelivr file keeps
+     the ping/jitter half of the test alive when that happens */
+  const ALT_PING = "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/package.json";
   const PROF = {
     quick: { streams: 3, chunk: 2e6, dlMs: 4000, dlCap: 12e6, upBuf: 1e6, upStreams: 2, upMs: 4000, pings: 8 },
     standard: { streams: 4, chunk: 3e6, dlMs: 7000, dlCap: 35e6, upBuf: 2e6, upStreams: 3, upMs: 6000, pings: 10 },
@@ -94,7 +97,7 @@
   dial(0);
   el.mbps.textContent = "—";
 
-  let running = false, stop = false, abort = null, totalBytes = 0, xhrs = [];
+  let running = false, stop = false, abort = null, totalBytes = 0, xhrs = [], pingAlt = false;
 
   const reset = () => {
     dialMax = 50; drawTicks(); dial(0); totalBytes = 0;
@@ -163,8 +166,13 @@
   function locate() {
     if (locating) return locating;
     locating = (async () => {
-      const ip = await readIp();
-      const g = await lookupGeo(ip);
+      /* Ask the geo service for "me" first: it answers the caller's own IP, so the connection panel
+         is filled with one request and the test CDN is never touched before the visitor presses Start. */
+      let g = await lookupGeo(null);
+      if (!g || !IPv4.test(g.ip || "") && !IPv6.test(g.ip || "")) {
+        const ip = await readIp();
+        g = (ip ? await lookupGeo(ip) : null) || g;
+      }
       if (!g) {
         if (el.coords) el.coords.textContent = "City and provider could not be resolved — this network blocks the geolocation lookup. The speed figures above are unaffected.";
         return;
@@ -183,16 +191,29 @@
   }
 
   /* ---------- ping + jitter ---------- */
-  async function measurePing(p) {
+  async function pingRun(url, n) {
     const rts = [];
-    for (let i = 0; i < p.pings && !stop; i++) {
+    for (let i = 0; i < n && !stop; i++) {
       const t0 = performance.now();
       try {
-        await fetch(CF_DOWN(1), { cache: "no-store", signal: abort.signal });
+        await fetch(url + (url.indexOf("?") > -1 ? "&" : "?") + "r=" + Math.random().toString(36).slice(2),
+          { cache: "no-store", signal: abort.signal });
         rts.push(performance.now() - t0);
       } catch (e) { if (e.name === "AbortError") return null; rts.push(NaN); }
     }
-    const good = rts.filter(v => isFinite(v)).slice(1);            /* drop warm-up handshake */
+    return rts;
+  }
+
+  async function measurePing(p) {
+    let raw = await pingRun(CF_DOWN(0), p.pings);
+    if (raw === null) return null;
+    let good = raw.filter(v => isFinite(v)).slice(1);               /* drop warm-up handshake */
+    if (!good.length) {
+      raw = await pingRun(ALT_PING, p.pings);
+      if (raw === null) return null;
+      good = raw.filter(v => isFinite(v)).slice(1);
+      if (good.length) pingAlt = true;
+    }
     if (!good.length) return null;
     const min = Math.min.apply(null, good);
     const avg = good.reduce((a, b) => a + b, 0) / good.length;
@@ -336,7 +357,7 @@
   /* ---------- orchestration ---------- */
   async function run() {
     if (running) return;
-    running = true; stop = false;
+    running = true; stop = false; pingAlt = false;
     abort = new AbortController();
     reset();
     locate();
@@ -351,7 +372,8 @@
         el.ping.textContent = fmt(ping.avg, 0);
         el.min.textContent = fmt(ping.min, 0);
         el.jitter.textContent = fmt(ping.jitter, 1);
-      } else throw new Error("ping");
+        if (pingAlt) engine = "cdn.jsdelivr.net (Cloudflare blocked)";
+      }
 
       phase("Stage 2 of 4 — downloading (" + p.streams + " parallel streams)");
       const dl = await downWindow(p);
@@ -394,8 +416,12 @@
     if (D.hidden && running) { stop = true; if (abort) abort.abort(); xhrs.forEach(x => { try { x.abort(); } catch (e) { } }); }
   });
 
-  locate();                                             /* fill the connection panel right away */
+  /* Do not touch the network on page load. Auto-running burned bandwidth and
+     triggered Cloudflare 429s before the visitor even asked for a test. */
   const saver = !!(navigator.connection && navigator.connection.saveData);
-  if (saver) phase("Data-saver is on in your browser, so the test waits for you — press Start when ready.");
-  else setTimeout(() => { if (!running) run(); }, 320);
+  phase(saver
+    ? "Data-saver is on — press Start when you are ready."
+    : "Press Start to measure ping, download and upload. Nothing runs until you tap.");
+  /* The connection panel fills when the visitor presses Start. Keeping the page silent on
+     arrival avoids third-party lookups (and Cloudflare 429s) before the visitor asks for a test. */
 })();

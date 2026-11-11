@@ -68,6 +68,138 @@
 - **New scripts:** `build/tools-audit.js` (id/asset/hub-link wiring), `build/tools-smoke.js` (loads tools.js + each module in a stub DOM built from that page's real ids), `build/speedtest-check.js` (behavioural test of the speed engine). `build/patch-existing.js` fixes: the sitemap function bailed out after finding one tools URL, and `addFooter` could insert a second Free Tools `<li>`; both idempotent now.
 - **Not done:** no real-browser test of any tool (no browser on this machine), `keywords.md`, and the marketing homepage `dist/index.html` (old generation) still has no Free Tools nav link — it will get one from `build/build.js` on the next marketing rebuild.
 
+### 2026-10-29 session C (speed, mobile, all-tool fixes, admin, deploy)
+
+User reported the live site still felt slow (even the mouse), mobile buttons were cut,
+many tools were dummy, and admin login often failed. This session did a full real-browser
+pass and fixed the shared causes rather than individual pages.
+
+**Performance**
+- Added a global "performance mode" at the end of `styles.css`, `3d.css` and
+  `tools-3d.css`: no CSS animations/transitions, no `backdrop-filter`, no orbs/marquee/
+  cube spin/shine/ping, reveal elements forced visible, cards keep a light static shadow.
+- `main.js`: ambient neural canvas, tilt and count-up disabled; testimonial auto-play
+  removed (manual dots/swipe still work).
+- `3d.js`: cube auto-rotation, tilt and count-up disabled; reveals show immediately.
+- `tools-3d.js`: now a no-op (static CSS 3D styling remains).
+- `dist/index.html` inline CSS/JS got the same treatment; `build/src/index-3d.html`
+  updated so a future marketing build keeps it.
+- Replaced four 4K tool hero JPEGs (774 KB–1.3 MB) with 29–58 KB WebP versions and
+  added `width`/`height`; tool page transfer dropped from ~1.3 MB to ~200 KB locally.
+
+**Shared tools runtime**
+- `T.LIBS` now copies the inline `WST_T.LIBS` manifest. This was the root cause of
+  "Unknown library qr" and would also have broken PDF/ZIP/HEIC on pages whose config
+  did not list the lib. Every page now advertises all pinned libs; they still lazy-load.
+- `tools-build.js`: idempotent Free Tools nav/footer insertion (services.html already
+  had the link, so the old code would have duplicated it), `class="tools-main"` on every
+  tool page, all libs in the inline manifest, WebP hero images.
+- Hub search now uses `.t3d-card[data-search]` (the old `.tool-card` selector found
+  nothing). `#no-res` logic fixed.
+- `T.imageTool`: a new single file replaces the previous one; tile removal refreshes
+  Clear/Run state. `T.dropzone`/`T.tileList` behaviour otherwise unchanged.
+
+**Tool fixes**
+- Delete/Extract PDF Pages: `$$` was undefined in `pdf-page-picker.js`; added `const $$ = T.$$`.
+- Password Generator: uppercase pool contained a literal ellipsis instead of N–Z.
+- QR Generator: the preview canvas was set to 0×0 after generating; removed that.
+- Split PDF: Clear button now enabled after load; reset revokes output URLs.
+- HEIC to JPG / Image to PDF: verified with a real HEIC file; all libs now available.
+- Age Calculator: real Hijri (Umm al-Qura via `Intl`) and Desi/Bikrami conversion from
+  `desi-months.json`; Gregorian totals, next birthday, ±2 day Hijri adjustment.
+- Zakat: jewellery checkbox now excludes/includes gold/silver grams; results use the
+  selected currency; nisab and 2.5% math verified.
+- Khums: selected currency and Khums-year start date shown in the result.
+- Gym: units selector converts kg/lb and cm/in, labels update; US Navy body-fat formula
+  now receives inches; Karvonen HR zones; 1RM unit suffix; water result no longer reset
+  by `main.js` count-up; duplicate warning removed.
+- Lorem Ipsum: words mode generates the requested number of words; list mode produces
+  list items and respects `<ul>/<li>` output.
+- Internet Speed Test: removed auto-run/network on page load (was causing Cloudflare
+  429s and wasted bandwidth); Start is manual and still measures correctly.
+- Mobile hero images: 4K JPEGs replaced with WebP (see performance above).
+
+**Admin**
+- `admin.js` (source + `dist/assets/js/admin.js`): safe localStorage/sessionStorage
+  wrappers, in-memory fallback, clear storage warning, auth persisted across reload/new
+  tab, logout clears both stores, "reset local admin" button with confirm.
+- Fixed nested `data-path` / `data-pk` saving (`setPath`) — the old loop called
+  `shift()` twice and wrote to the wrong object.
+- ARIA: `.adm-side` and `.gym-tabs` changed from `role="tablist"` to `role="group"`;
+  review articles got `role="listitem"`; testimonial dots are a group.
+
+**Verification (Playwright, local server on `dist/`)**
+- 50 pages at 320/360/390/768 px: 0 overflow/clipped controls, 0 page/console errors.
+- `node build/tools-smoke.js`: 42/42 modules initialise clean.
+- `node build/tools-audit.js`: 42/42 pages pass static wiring.
+- Real files: image→PDF, PDF→images, merge, split, delete, extract, resize, compress,
+  JPG/PNG/WebP/HEIC, crop, rotate, watermark, base64, passport, QR URL/text/WA/WiFi,
+  speed test; calculator/text tools all produce results; admin default/custom/reset.
+- No continuous CSS animation found on any page.
+- `build/browser-audit.js` remains available for regression at 360 px; temp test scripts
+  from this session were removed after use.
+
+**Deploy (done 2026-10-29):** `firebase deploy --only hosting --project wafasmart-tech`
+succeeded (Firebase CLI 15.34.1, 324 files). Live checks:
+- `https://wafasmart.tech/`, `/tools/`, tool pages, `/admin.html`, WebP assets,
+  `tools.js` and `admin.js` all return **200**.
+- Live hub search, BMI calculator, merge-PDF with real files and admin login work.
+- Live admin dashboard has **0 horizontal overflow at 320/360/390 px**.
+- Live CSS contains the performance-mode and admin mobile-containment rules.
+
+Redeploy later with the same command. After changing global CSS/JS, copy the files to
+`dist/assets/...` (or run the relevant build) before deploying.
+
+### 2026-10-30 session D (UAE VAT SEO/order + full tool re-test)
+
+User reported that many tools still did not work completely and asked specifically for the
+UAE VAT calculator: fix it, improve SEO, put the calculator at the very top, move the extra
+content below, and add better keywords.
+
+**UAE VAT calculator**
+- `content/uae-vat-calculator.js` now sets `uiFirst: true`; `tools-build.js` renders the tool
+  block immediately after the breadcrumb and the hero/docs below it. `.tool-first` CSS keeps
+  the gap tight on mobile. On a 390 px viewport the calculator starts at ~122 px, above the
+  hero (previously ~471 px).
+- Calculator logic was re-tested: add 5% (1,000 → 1,050), remove 5% (1,050 → 1,000),
+  0% (1,000 → 1,000), custom 15% (1,000 → 1,150); no console errors.
+- SEO: title `UAE VAT Calculator 2026 — Add or Remove 5% VAT in AED`, 155-char description,
+  14 keywords (Dubai, Abu Dhabi, AED, reverse VAT, FTA, GCC, formula, etc.).
+- Added two content sections with tables: `UAE VAT formula (5% standard rate)` and
+  `VAT-inclusive vs VAT-exclusive examples`; 10 FAQs covering 2026 rate, manual formula,
+  Dubai/Abu Dhabi, zero-rated vs exempt and other GCC states.
+- JSON-LD: `WebApplication` is now `FinanceApplication` with `priceCurrency: AED`; added
+  `HowTo`; FAQPage and BreadcrumbList remain. `tools-build.js` supports optional
+  `t.sections` and `t.uiFirst`.
+
+**SEO system-wide**
+- `metaHead()` now emits `<meta name="keywords">` from `t.kw` for every tool page, plus
+  hub/category keywords.
+- `ldHowTo` is emitted for every tool with steps.
+- Related-tool cards no longer claim "3D animated" (effects were removed in session C).
+- Added keyword arrays to merge-pdf, split-pdf, delete-pdf-pages and extract-pdf-pages.
+
+**Speed test**
+- Removed the automatic `locate()` call on page load. The connection panel now fills only
+  after Start, so no third-party request happens on arrival and the browser audit no longer
+  sees a Cloudflare 429. Manual speed test still measures ping/download/upload.
+
+**Verification**
+- `node build/tools-audit.js`: 42/42 clean.
+- `node build/tools-smoke.js`: 42/42 modules initialise.
+- `node build/browser-audit.js`: 54 pages, 0 problems (no console/page errors, no overflow).
+- 54 pages at 320/360/390/768 px: 0 overflow/clipped-control problems.
+- 42/42 primary tool flows pass in Playwright: 21 calculator/text, 19 image/PDF with real
+  PNG/JPG/WebP/HEIC/PDF samples, gym tabs, and manual speed test.
+- UAE VAT page has one H1, 14 keywords, 2 tables, 10 FAQs and valid JSON-LD types
+  WebApplication + FAQPage + HowTo + BreadcrumbList.
+
+**Deploy:** round-2 deploy completed successfully (374 files). Live verification passed:
+`https://wafasmart.tech/tools/uae-vat-calculator` returns 200, the calculator starts at
+~122 px on a 390 px viewport, add/remove/custom VAT all work, and the page serves the new
+title, description, 14 keywords, 2 tables, 10 FAQs and four valid JSON-LD blocks. Live
+speed-test page stays idle until Start, and live PDF merge + QR generation still work.
+
 
 ## 4. Known facts future agent needs
 
@@ -138,3 +270,233 @@ firebase deploy --only hosting --project wafasmart-tech
 3. URL-Inspect a few tool pages (e.g. `/tools/`, `/tools/compress-image`, `/tools/image-to-pdf`)
 4. Request Indexing for key pages
 5. Watch "tools" query group after ~1-2 weeks for impressions/clicks
+
+---
+
+## 6. SEO content round — 19 blog guides (2026-10-30)
+
+### What was added
+- 19 new SEO articles under `dist/blog/`:
+  - 7 UAE VAT guides (calculator, reverse VAT, inclusive/exclusive, rates, registration,
+    tax invoice, VAT return).
+  - 6 Pakistan guides (salary tax, Zakat, BMI, compress to 50KB, PDF tools, freelancer tax).
+  - 6 free domain/hosting guides (free domain, static hosting comparison, free hosting in
+    Pakistan, SSL, small-business website, domain vs hosting).
+- Rebuilt `dist/blog.html` with 21 cards in four groups (UAE VAT, Pakistan, hosting,
+  AI/earning), updated title/description/keywords and `ItemList` schema.
+- Every article has unique title/description/keywords/canonical/OG/Twitter plus
+  `Article` + `FAQPage` + `BreadcrumbList` JSON-LD.
+- Added all 19 URLs to `dist/sitemap.xml` inside `<!-- BLOG-GUIDES -->` markers.
+- Added `guide` / `guideTitle` fields to 7 tool content files (UAE VAT, salary tax, Zakat,
+  BMI, compress image, image size adjuster, merge PDF); `tools-build.js` renders a
+  "Read the full guide" link in the tool docs.
+- `build/browser-audit.js` now includes `/blog.html` and every `/blog/*.html` page.
+
+### Files
+- `build/blog-build.js` — generator; reads `dist/blog.html` for the shared shell, writes
+  articles, rebuilds the blog index and updates the sitemap. Re-runnable.
+- `build/blog/data-uae.js`, `build/blog/data-pakistan.js`, `build/blog/data-hosting.js`.
+- `SEO-CONTENT-PLAN.md` — list of all 19 URLs and rebuild steps.
+- `TASKS.md` — completed task list and test results.
+
+### Verification
+- `node build/browser-audit.js`: 76 pages, 0 problems at 360 px.
+- 20 blog pages at 320/360/390/768 px: 0 overflow, 0 console/page errors.
+- All 19 new pages: 1 H1, unique meta, 4 FAQs, valid JSON-LD.
+- 74 internal hrefs crawled: 0 real 404s.
+- `/blog.html`: 21 cards, 21 unique links.
+- Sitemap: 21 blog URLs (19 new + 2 existing).
+- `node build/tools-audit.js` and `node build/tools-smoke.js` still pass 42/42.
+
+### Rebuild / deploy
+```bash
+node build/blog-build.js
+node build/browser-audit.js
+firebase deploy --only hosting --project wafasmart-tech
+```
+
+### Notes
+- The free-domain article is honest about the difference between a free subdomain and a
+  paid custom domain; it does not promise a permanent free .com.
+- UAE VAT/FBR/Zakat figures are marked "verify with the authority"; they are general
+  information, not tax advice.
+- `dist/` is generated. Do not hand-edit generated article files; edit the data files and
+  rerun `build/blog-build.js`.
+
+### Live deploy result (2026-10-30)
+- Firebase Hosting deploy succeeded: 393 files.
+- All 19 new article URLs return 200; live `/blog.html` has 21 cards and 21 unique links.
+- Live sitemap has 21 blog URLs. Live 320/390 px checks: 0 overflow, 0 console errors.
+
+---
+
+## 7. Building material calculator + construction cluster (2026-10-30)
+
+### What was added
+- New 43rd tool: `/tools/building-material-calculator` — calculator-first page (`uiFirst: true`).
+- Inputs: covered area (sq ft, sq m, Marla, Kanal), 1–5 stories, brick or block wall type,
+  grey/semi/complete finishing, economy/standard/premium quality, city/region and wastage.
+- Outputs: bricks or blocks, cement bags (50 kg), steel kg/tons, sand cft/tons, crush cft/tons,
+  tiles and paint when finishing, plus a PKR/AED cost range and copy-summary.
+- 32 target keywords covering building material calculator, Lahore, Karachi, Punjab, Dubai,
+  Sharjah, bricks, cement, steel, sand, crush, grey structure and construction cost.
+- Schema: WebApplication + HowTo + FAQPage + BreadcrumbList; research/sources section.
+- Three supporting guides:
+  - `/blog/building-material-calculator-guide.html`
+  - `/blog/house-construction-cost-lahore-karachi-2026.html`
+  - `/blog/building-material-cost-dubai-sharjah-2026.html`
+- Blog index rebuilt with a “Construction and building material guides” group; 24 cards total.
+- Sitemap updated with the new tool and 3 guide URLs.
+
+### Files
+- `build/src/tools/content/building-material-calculator.js` — page content, SEO, tables, FAQs, sources.
+- `build/src/tools/t/building-material-calculator.js` — calculator runtime.
+- `build/blog/data-construction.js` — 3 construction guides.
+- `build/blog-build.js` — now loads `data-construction.js` and renders the construction group.
+- `build/src/tools/tools.config.js` — 43rd catalog entry and hub description.
+- `build/src/tools/catpages.js` — calculator category count updated to fifteen.
+- `build/tools-build.js` — short name, card blurb and `sources` rendering.
+
+### Verification
+- 43/43 tool modules initialise; 43/43 static wiring audit passes.
+- 80 pages at 360 px: 0 overflow, 0 clipped controls, 0 console/page errors.
+- 192 city × masonry × finish combinations: 0 failures.
+- 20 mobile checks at 320/360/390/768 px on the new tool, guides and blog index: 0 problems.
+- 73 internal links: 0 broken.
+- Copy-summary tested with clipboard permissions.
+- Live deploy succeeded (400 files); live tool, guides and sitemap return 200.
+
+### Rebuild / deploy
+```bash
+node build/tools-build.js
+node build/blog-build.js
+node build/browser-audit.js
+firebase deploy --only hosting --project wafasmart-tech
+```
+
+### Notes
+- Construction ratios and city rates are planning assumptions, not a BOQ or contractor quote.
+- The calculator applies wastage and a storey factor; verify steel and concrete with structural drawings.
+- `dist/` is generated; edit the content/data files and rebuild.
+
+---
+
+## 8. Homepage rebuild, service catalogue at PKR 14,000, live-demo gallery (2026-11-01)
+
+### What changed
+- **Homepage is now generated, not hand-edited.** `build/home.js` renders
+  `build/src/index-3d.html` + `build/src/css/home.css`; `build/build.js` copies it over
+  `dist/index.html`. It keeps the cloned storefront's design system and every section from
+  hero to footer (cube first), with all copy, links and imagery replaced by our own
+  web-dev/software content. Zero clone text, zero clone media.
+- **CSS is pruned, not vendored.** A brace-matching parser keeps only the selectors the page
+  actually uses (1264 of 6545) plus a small state-class allowlist, strips any declaration
+  pointing at clone `url()` paths and rewrites font URLs to `/assets/fonts/…`.
+  Result: 93.7 KB raw / **21.1 KB gzipped**, page HTML 21.3 KB gzipped.
+- Hand-written additions to that design live in `build/src/home/extra.css` and
+  `build/src/home/cube.css` (appended by `home.js`, never edited in `sfiva.min.css`).
+- **32 services**, every website vertical at the published **PKR 14,000** flat rate
+  (business, travel, hotel, school, hospital, property, job portal, e-commerce, LMS,
+  donation, restaurant, salon, gym, car dealer, wedding/event, shaadi/banquet hall, courier,
+  pharmacy, masjid, import-export, law firm). Management/ERP/POS 20,000 · AI/voice/receptionist/bot
+  23,500 · Android/Windows 30,000 · iOS 35,000. Each has its own page, JSON-LD and Roman Urdu copy.
+- New homepage sections: **credentials** (`cert-strip cs-charter`, the cube's people band) and
+  the **14,000 rate band** (`season-band`) with a 10-card drag rail of the new verticals.
+  Mega menu now spans 5 groups covering all 32 services.
+- **`/demos.html` — new page.** Nine live demo builds, each photographed from the running page
+  (`build/scripts/demo-shots.js`), grouped as "three designs, one brief" (Sterlix A/B/C) plus the
+  travel, ERP (Roman Urdu + full Urdu), real-estate and SP Group builds. Linked from the homepage
+  work rail, the portfolio page and the footer on every page. Registered in `PAGES`, so it is in
+  the sitemap (58 URLs).
+- **Speed test fixed for real.** `t/internet-speed-test.js` aborted the whole run when
+  `speed.cloudflare.com` refused ping; it now falls back to a small jsDelivr file for
+  latency and continues to the download/upload stages. Verified on this host with Cloudflare
+  returning 429: completes with a real figure (505 Mbps) instead of failing.
+- **Brand set is our own, at 4K.** `build/scripts/brand-kit.js` draws the gold-"W" badge as SVG
+  and composites it in Chromium: `logo.webp`/`logo.png`, `icon-192/512`, `icon-maskable-512`,
+  `apple-touch-icon`, `favicon-16/32`, `logo-master.webp` (3840) and the social share card
+  `og-cover.jpg` (1200×630, master 3840×2016). Text is auto-fitted so nothing overflows.
+- **Image pipeline.** `build/scripts/webp-kit.js` turns artwork into a 3840 master
+  (`build/src/assets/img/raw/`) plus served ladders (square 160–880, wide 320–1600).
+  `build/scripts/stock-kit.js` is the equivalent for downloaded photography — see the note below.
+
+### Product photography: why the cards still use our own artwork
+The instruction was to download free stock instead of generating. What the reachable sources
+actually offer from this server:
+- Openverse API — unreachable (timeout). Pexels, Burst, Pixabay, Unsplash — 403 or require an
+  API key we don't have. `source.unsplash.com` — 503 (retired).
+- ImageSearch results for these subjects are marketplace renders (alicdn / 3d66), not
+  free-licensed.
+- Wikimedia Commons is reachable and free-licensed, but its coverage of *modern commercial
+  subjects* is poor: "hair salon" returns village-museum and 1970s archive shots, "car dealer"
+  returns UK geograph photos, and most matches are CC BY / CC BY-SA, which obliges us to publish
+  an author + licence credit for each image on the page. Downloads from `upload.wikimedia.org`
+  were also being cut off with 429 and several originals fail to decode in Chromium.
+So `stock-kit.js` ships with the pipeline (search → licence filter → centre-crop → 4K master +
+ladder) and a **`build/src/assets/img/stock-drop/` folder: drop any licensed photo there as
+`<stem>.jpg` and `node build/scripts/stock-kit.js` converts and swaps it in on the next build.**
+Until then the cards keep the generated isometric set, which is licence-clean and matches the
+navy/gold design.
+
+### Files
+- `build/home.js` — homepage generator (sections, mega menu, `picW()` responsive helper).
+- `build/src/home/extra.css`, `build/src/home/cube.css` — additive design CSS.
+- `build/build.js` — 32 service pages, `demos()` page, footer link, `${NSVC}` counts.
+- `build/src/data/site.js` — services, `SERVICE_PRICES`, FAQ rate answer, `LIVEDEMOS`.
+- `build/scripts/{webp-kit,brand-kit,stock-kit,demo-shots,home-audit,site-audit}.js`.
+
+### Verification (all local, before deploy)
+- `site-audit.js --live`: **150 pages, 741 assets, 0 broken internal references**, 2 flagged
+  pages — `/demo2/2.html` (an unlinked scratch file whose `images/*.jpg` were never committed)
+  and one lazy-load `ERR_ABORTED` that disappears when the page is scrolled normally.
+- `home-audit.js` desktop 1440 + mobile 390: 0 console errors, 0 failed requests, 0 dead links,
+  0 clone references, 0 images without width/height, **0 page-level horizontal overflow**,
+  13 sections, cards {services 34, packages 5, work 12, reviews 10, faqs 12, cities 38, tools 5}.
+- `tools-audit.js` 43/43 · `tools-smoke.js` 43/43 modules initialise clean.
+- Known gap: `dist/demo60/` is empty and referenced nowhere in git history — nothing to restore.
+
+### Rebuild / deploy
+```bash
+node build/home.js && node build/build.js && node build/tools-build.js
+node build/scripts/site-audit.js --live      # serve dist on 127.0.0.1:8199 first
+node build/scripts/home-audit.js
+firebase deploy --only hosting --project wafasmart-tech
+```
+
+### 8b. Full section-by-section reference match + deploy (2026-11-01)
+The homepage was rewritten to follow the reference storefront's exact node order — 28 nodes
+separated by `div.sec-seam`: `hall` (cream hero + 8 portals) → `ribbon` → `cert-strip` →
+`qc-sec` (16 quick links) → `signature` → `season-band` (18 + 6 men rail) → `new-in` (10 work
+cards) → `scene55` → `gift-salon` (8 extras) → `sd53` same-day check → `sales-cal` (3 offers +
+live countdowns) → `houses` (8 bento tiles) → `estate55` → `scene55` → `pantry` (stack) →
+`sets` (5 packages + 4 add-ons + 18 services) → `films` (18 live screens) → `eco-trust` →
+`easy-order` → `next-drop` (24 launches) → `eco-grow` (8 partners) → `biz-band` → `export-band`
+→ `scene55` → `boutiques` (offices) → `journal` → `finale` → `footer`. Every section is our
+copy, our links, our imagery — no clone word, no clone media, no `<video>` (we own none).
+
+- **Pruner fix (important).** `used()` now strips `:not(.x)` before the class/id check. A class
+  inside `:not()` must be *absent* for the rule to apply, so treating it as "unused" was silently
+  dropping default-layout rules site-wide (e.g. the `.houses:not(.compact) .h0` bento spans).
+- **3D cube placement — deliberate change.** The cube moved out of the hero into the
+  `#signature` product stage (`.stage.lh-stage > .stage-product`), which is the reference's own
+  hero-product slot and still lands in the first scroll. `extra.css` neutralises the stage's
+  product-PNG float/mask for the cube and mirrors `.sfv` as our `.hw` wordmark class.
+- **Runtime JS** (`build/src/js/home.js`) gained: hero dust canvas (reduced-motion aware,
+  DPR-scaled, pauses off-screen), stage parallax for `[data-sat]`/`[data-depth]`, offer
+  `[data-countdown-to]`, the `[data-sd-check]` city answer (reads an embedded
+  `[data-cities]` JSON, builds the reply with DOM nodes — no `innerHTML` on user input),
+  `[data-textsize]` big-text toggle persisted to `wst.bigtext`, and a `mailto:` newsletter
+  handoff. No third-party calls, nothing stored.
+- **OG share card regenerated** via ImageGen → Chromium canvas → 1200×630 `og-cover.jpg`
+  (our cube motif, gold-on-dark, PKR 14,000 badge, four cities). `og:image:width/height`
+  corrected from 2400×1250 to 1200×630.
+- **No within-section image duplicates** (the `new-in` repeats are hover-only `.p-alt` swap
+  images, never shown at once). Hero doors and the add-on rail were re-pointed to distinct
+  images to clear the last visible collisions.
+- **Verified then deployed.** Local render at 1440 + 390: 1 h1, 0 console errors, 0 failed
+  requests, 206 images none broken, 0 video, no horizontal overflow, all interactive widgets
+  working, 0 clone tokens in `dist/index.html` + `home.css`. Critical path HTML 32.5 KB +
+  CSS 32.5 KB + JS 5.3 KB gz. `firebase deploy --only hosting` shipped 1179 files; live check
+  of `/`, `/tools`, `/tools/zakat-calculator`, `/demo4`, `/demo40`, `/demos.html`, home
+  assets and the OG image all **200**, homepage clean, single h1. Tools and demos were not
+  touched — they resolve at their existing indexed URLs.

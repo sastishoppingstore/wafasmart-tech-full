@@ -138,9 +138,13 @@ vm.runInContext(fs.readFileSync(MOD, "utf8").replace(/dlMs: (\d+)/g, (m, n) => "
 const out = {};
 const t0 = Date.now();
 setTimeout(() => {
-  out.autoStarted = node("phase").textContent.indexOf("Stage") === 0;
-  node("go").click();                            /* press Test again while it runs must be ignored */
+  /* nothing may run on load: the panel is filled by one lookup, the test itself waits for the tap */
+  out.idleBeforeStart = node("phase").textContent.indexOf("Stage") !== 0;
+  out.ipAtLoad = node("ip").textContent;
+  out.cityAtLoad = node("city").textContent;
+  node("go").click();
 }, 900);
+setTimeout(() => node("go").click(), 1300);        /* a second press while running must be ignored */
 setTimeout(() => {
   out.ping = node("ping").textContent;
   out.min = node("min").textContent;
@@ -175,7 +179,9 @@ setTimeout(() => {
   out.done = /done|Stopped/i.test(node("phase").textContent);
   console.log(JSON.stringify(out, null, 2));
   const bad = [];
-  if (!out.autoStarted) bad.push("did not auto-start");
+  if (!out.idleBeforeStart) bad.push("the test started by itself before any tap");
+  if (/^—$|^$/.test(out.ipAtLoad)) bad.push("IP was not filled on arrival: " + out.ipAtLoad);
+  if (/^—$|^$/.test(out.cityAtLoad)) bad.push("city was not filled on arrival: " + out.cityAtLoad);
   if (!out.done) bad.push("phase never reached done: " + node("phase").textContent);
   if (!out.downPlausible) bad.push("download " + out.down + " not close to the simulated " + LINK_MBPS + " Mbps link");
   if (!out.upPlausible) bad.push("upload " + out.up + " not measured");
@@ -196,5 +202,5 @@ setTimeout(() => {
   if (!/24\.86/.test(out.coords)) bad.push("coordinates line not filled: " + out.coords);
   if (!/^[1-4]$/.test(String(out.tone))) bad.push("meter tone class never set: " + out.tone);
   if (bad.length) { console.log("SPEED TEST FAIL:\n - " + bad.join("\n - ")); process.exitCode = 1; }
-  else console.log("SPEED TEST OK — auto-started, measured " + out.down + " down / " + out.up + " up / " + out.ping + " ms ping on a simulated " + LINK_MBPS + " Mbps link, meter " + Math.round((1 - parseFloat(out.arcOffset) / 314) * 100) + "% filled (tone " + out.tone + "), IP " + out.ip + " / " + out.city + ", " + out.country + " / " + out.isp + " / " + out.asn + " + marker drawn, verdict + Test-again all wired.");
+  else console.log("SPEED TEST OK — idle until tapped, connection panel filled on arrival, measured " + out.down + " down / " + out.up + " up / " + out.ping + " ms ping on a simulated " + LINK_MBPS + " Mbps link, meter " + Math.round((1 - parseFloat(out.arcOffset) / 314) * 100) + "% filled (tone " + out.tone + "), IP " + out.ip + " / " + out.city + ", " + out.country + " / " + out.isp + " / " + out.asn + " + marker drawn, verdict + Test-again all wired.");
 }, 14000);

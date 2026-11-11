@@ -32,6 +32,20 @@
 .err{margin-top:12px;padding:12px 14px;border-radius:var(--r-sm);border:1px solid rgba(255,77,94,.5);
   background:rgba(255,77,94,.09);color:#ffb3ba;font-size:.9rem}
 
+/* Building Material compact result */
+.bm-res{grid-column:1/-1;margin-top:14px;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:linear-gradient(180deg,rgba(244,196,48,.09) 0,rgba(255,255,255,.01) 100%);box-shadow:0 20px 60px -40px rgba(244,196,48,.9)}
+.bm-res-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bm-res-head b{display:block;font-size:1rem}
+.bm-res-head span{display:block;margin-top:2px;font-size:.85rem;color:var(--txt-2)}
+.bm-res-cost{font-weight:800;color:var(--cy);text-align:right;font-size:.98rem}
+.bm-res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:12px 16px}
+.bm-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:rgba(255,255,255,.02)}
+.bm-item b{font-size:1.08rem;font-variant-numeric:tabular-nums}
+.bm-item small{font-size:.78rem;color:var(--txt-3);line-height:1.2}
+.bm-item-cost{grid-column:1/-1;background:linear-gradient(90deg,rgba(244,196,48,.14),transparent)}
+.bm-item-cost b{font-size:1.16rem;color:var(--cy)}
+@media(max-width:520px){.bm-res-grid{grid-template-columns:repeat(2,1fr)}.bm-res-cost{font-size:.9rem}}
+
 .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 18px;align-items:end}
 .opts .acts{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:4px}
 .opts #dl{grid-column:1/-1;justify-self:start;margin-top:6px}
@@ -343,3 +357,7 @@ input,select,textarea,button{max-width:100%}
   .t-card,.tool-hero{animation:none}
   html[data-page^="tools/"] body::before,html[data-page^="tools/"] body::after{animation:none}
 }
+/* Calculator-first pages: keep the tool above the long SEO hero/docs. */
+.tool-first{padding-top:6px}
+.tool-first .t-card.opts{margin-top:0}
+@media(max-width:640px){.tool-first{padding-top:0}}
