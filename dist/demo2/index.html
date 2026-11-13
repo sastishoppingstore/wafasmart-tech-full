@@ -26,6 +26,31 @@
 @keyframes float{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(-12px) rotate(1deg)}}@keyframes plane{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}@media(max-width:1050px){.nav-links{gap:14px}.nav-links a{font-size:12px}.brand{min-width:190px}.service-grid{grid-template-columns:repeat(3,1fr)}.package-grid{grid-template-columns:repeat(2,1fr)}.dest-grid{grid-template-columns:repeat(3,1fr)}.floating-ticket{right:3%;width:200px}.booking-form{grid-template-columns:repeat(3,minmax(0,1fr))}.field-wide{grid-column:span 1}.search-submit{grid-column:span 1}}@media(max-width:780px){.topline .container{justify-content:center}.topline .social-mini{display:none}.nav{height:70px}.brand{min-width:0}.brand-name{font-size:15px}.brand-mark{width:40px;height:40px}.menu-toggle{display:block}.nav-actions .btn{display:none}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#071b3d;padding:18px 5% 24px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff18;box-shadow:0 15px 30px #00142d30}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid #ffffff13;font-size:14px}.nav-links a:last-child{border:0}.hero{min-height:620px;background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(4,22,53,.94),rgba(5,32,70,.65)),linear-gradient(0deg,rgba(3,20,45,.7),transparent 60%)}.hero-content{padding:65px 0 135px}.hero h1{letter-spacing:-1.2px}.hero p{font-size:15px}.floating-ticket{display:none}.booking-wrap{margin-top:-83px}.booking-tabs{padding:10px 10px 0}.tab{padding:12px 14px;font-size:12px}.booking-form{grid-template-columns:repeat(2,minmax(0,1fr));padding:15px}.field-wide,.field-date{grid-column:span 1}.search-submit{grid-column:span 2}.trip-switch{padding:0 16px 12px}.section{padding:62px 0}.section-head{align-items:flex-start;flex-direction:column}.service-grid{grid-template-columns:repeat(2,1fr);gap:13px}.service-img{height:125px}.service-body{padding:22px 13px 16px}.package-grid{gap:14px}.package-img{height:145px}.package-body{padding:14px}.package-body h3{font-size:15px}.package-bottom{align-items:flex-start;flex-direction:column}.small-btn{width:100%}.flight-content{padding:35px 25px}.dest-grid{grid-template-columns:repeat(2,1fr)}.destination{height:220px}.why-grid{grid-template-columns:1fr;gap:30px}.why-photo{min-height:360px}.why-photo img{height:340px}.why-photo .photo-small{height:150px}.benefits{gap:17px}.steps{grid-template-columns:repeat(2,1fr)}.step:not(:last-child):after{display:none}.cta-inner{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:repeat(2,1fr);gap:28px}.footer-grid>div:first-child{grid-column:span 2}}@media(max-width:420px){.hero h1{font-size:39px}.hero-ctas .btn{width:100%}.hero-proof{gap:12px}.booking-form{gap:9px}.field{padding:10px}.field input,.field select{font-size:12px}.service-grid{grid-template-columns:1fr 1fr}.service-body h3{font-size:13px}.package-grid{grid-template-columns:1fr}.package-img{height:190px}.package-bottom{flex-direction:row;align-items:center}.dest-grid{gap:10px}.destination{height:195px}.destination h3{font-size:14px}.benefits{grid-template-columns:1fr}.steps{gap:12px}.step{padding:17px 14px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.footer-bottom{flex-direction:column}.whatsapp{width:53px;height:53px;right:15px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<style id="demo2-cube-css">
+/* 3D travel cube shown below the flight booking banner */
+.cube-band{position:relative;margin-top:38px;padding:6px 0 10px;display:flex;flex-direction:column;align-items:center;isolation:isolate}
+.cube-band:before{content:"";position:absolute;left:50%;top:50%;width:min(620px,92%);height:min(430px,80vw);transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(18,102,214,.16),rgba(255,202,85,.15) 46%,transparent 70%);z-index:-2;pointer-events:none}
+.cube-ring{position:absolute;left:50%;top:50%;width:min(420px,78vw);height:min(420px,78vw);transform:translate(-50%,-50%);border:1px dashed rgba(18,102,214,.22);border-radius:50%;z-index:-1;pointer-events:none}
+.cube-ring:after{content:"";position:absolute;inset:13%;border:1px solid rgba(243,173,35,.28);border-radius:50%}
+.cube-stage{perspective:1100px;height:392px;width:100%;display:flex;justify-content:center;align-items:center;touch-action:pan-y}
+.cube-3d{--w:min(72vw,300px);position:relative;width:var(--w);height:340px;transform-style:preserve-3d;transform:translateZ(calc(var(--w)/-2)) rotateX(-14deg) rotateY(0deg);animation:cubeSpin 18s linear infinite;will-change:transform}
+.cube-stage:hover .cube-3d,.cube-stage:focus-within .cube-3d{animation-play-state:paused}
+@keyframes cubeSpin{from{transform:translateZ(calc(var(--w)/-2)) rotateX(-14deg) rotateY(0deg)}to{transform:translateZ(calc(var(--w)/-2)) rotateX(-14deg) rotateY(-360deg)}}
+.cube-face{position:absolute;inset:0;border-radius:20px;padding:10px;overflow:hidden;backface-visibility:hidden;background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),inset 0 -60px 70px rgba(0,0,0,.18),0 18px 30px rgba(7,27,61,.28)}
+.cube-face:nth-child(1){--c1:#1266d6;--c2:#071b3d;transform:rotateY(0deg) translateZ(calc(var(--w)/2))}
+.cube-face:nth-child(2){--c1:#0ea5a4;--c2:#064b52;transform:rotateY(90deg) translateZ(calc(var(--w)/2))}
+.cube-face:nth-child(3){--c1:#f3ad23;--c2:#78350f;transform:rotateY(180deg) translateZ(calc(var(--w)/2))}
+.cube-face:nth-child(4){--c1:#7c5cff;--c2:#2b1670;transform:rotateY(270deg) translateZ(calc(var(--w)/2))}
+.cube-face img{width:100%;flex:1 1 auto;min-height:118px;object-fit:cover;border-radius:14px;display:block;border:1px solid rgba(255,255,255,.2)}
+.cube-face h3{margin:10px 6px 4px;font-size:18px;line-height:1.2;color:#fff;font-weight:800}
+.cube-face p{margin:0 6px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.9);font-weight:500}
+.cube-band:after{content:"";position:absolute;left:50%;bottom:30px;width:min(360px,72%);height:26px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(7,27,61,.24),transparent 70%);z-index:-1;pointer-events:none}
+.cube-hint{position:relative;z-index:2;margin:32px 0 0;text-align:center;color:#6b7b92;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.cube-hint i{color:var(--gold2);margin-right:7px}
+@media(max-width:780px){.cube-stage{height:376px}.cube-3d{height:310px}.cube-face h3{font-size:16px}.cube-ring{display:none}}
+@media(max-width:420px){.cube-band{margin-top:26px}.cube-stage{height:330px}.cube-3d{width:min(68vw,224px);height:268px}.cube-face h3{font-size:14px;margin-top:8px}.cube-face p{font-size:11px}.cube-hint{font-size:10px;letter-spacing:1.4px;margin-top:26px}}
+@media(prefers-reduced-motion:reduce){.cube-3d{animation:none!important;transform:translateZ(calc(var(--w)/-2)) rotateX(-14deg) rotateY(-22deg)}}
+</style>
 <style id="wafa-fix">html,body{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%}*,*::before,*::after{box-sizing:border-box}img,video,iframe,svg{max-width:100%;height:auto}body{margin:0}.container,.wrap,.w,.wrapper{max-width:100%}</style>
 </head>
 <body>
@@ -67,7 +92,22 @@
 <article class="service-card reveal"><div class="service-img"><img loading="lazy" src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=700&q=85" alt="Kaaba in Makkah"><span class="service-icon"><i class="fa-solid fa-kaaba"></i></span></div><div class="service-body"><h3>Hajj & Umrah</h3><p>Package information and travel assistance.</p></div></article>
 </div></div></section>
 
-<section class="section section-soft" id="flights"><div class="container"><div class="flight-banner reveal"><div class="flight-content"><div class="kicker">Your next destination awaits</div><h2>Let the journey<br>begin with a ticket.</h2><p>Share your preferred route and travel dates. Our team can help you explore suitable flight options and booking details.</p><a href="#booking" class="btn btn-gold"><i class="fa-solid fa-plane-departure"></i> Enquire About Flights</a></div></div></div></section>
+<section class="section section-soft" id="flights"><div class="container"><div class="flight-banner reveal"><div class="flight-content"><div class="kicker">Your next destination awaits</div><h2>Let the journey<br>begin with a ticket.</h2><p>Share your preferred route and travel dates. Our team can help you explore suitable flight options and booking details.</p><a href="#booking" class="btn btn-gold"><i class="fa-solid fa-plane-departure"></i> Enquire About Flights</a></div></div>
+
+<div class="cube-band reveal">
+<span class="cube-ring" aria-hidden="true"></span>
+<div class="cube-stage" role="img" aria-label="Rotating 3D cube showing Wafa Travel and Tour services: flight booking, hotel booking, tour packages, and Hajj and Umrah">
+<div class="cube-3d" id="travelCube">
+<div class="cube-face"><img loading="lazy" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Passenger airplane above the clouds"><h3>Flight Booking</h3><p>Domestic &amp; international tickets</p></div>
+<div class="cube-face"><img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Hotel swimming pool at a resort"><h3>Hotel Booking</h3><p>Comfortable stays worldwide</p></div>
+<div class="cube-face"><img loading="lazy" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower in Paris at sunset"><h3>Tour Packages</h3><p>Cities, beaches &amp; mountain escapes</p></div>
+<div class="cube-face"><img loading="lazy" src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80" alt="The Kaaba in Makkah"><h3>Hajj &amp; Umrah</h3><p>Guidance, groups &amp; visa assistance</p></div>
+</div>
+</div>
+<p class="cube-hint"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Flights · Hotels · Tours · Umrah</p>
+</div>
+
+</div></section>
 
 <section class="section" id="packages"><div class="container"><div class="section-head reveal"><div><div class="kicker">Spiritual journeys</div><h2>Hajj & Umrah packages</h2><p>Explore sample package types and request details that match your travel needs. Final inclusions, rates and availability must be confirmed by the agency.</p></div><a class="text-link" href="#contact">Request a custom package <i class="fa-solid fa-arrow-right"></i></a></div>
 <div class="package-grid">
