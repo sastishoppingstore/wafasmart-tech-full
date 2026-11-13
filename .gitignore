@@ -1,1 +1,4 @@
 node_modules/
+
+# Nested clone (own git repo) — see alsyed-travels-2026/docs/
+alsyed-travels-2026/
