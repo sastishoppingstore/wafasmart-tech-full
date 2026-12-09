@@ -3,6 +3,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const syncSitemap = require("./sync-sitemap.js");
+const prepareSearchLinks = require("./prepare-search-links.js");
 
 const dist = path.resolve(__dirname, "../../dist");
 const packagePage = path.join(dist, "affordable-web-development-packages-pakistan.html");
@@ -119,6 +120,7 @@ function main() {
   addPackageLink("services/web-development-pakistan/index.html", "w-sec tight w-wrap");
   addPackageLink("website-design.html", "sec wrap");
   ensureSearchCrawlerRules();
+  prepareSearchLinks();
   const fixed = prepareDirectory(dist, indexable);
   syncSitemap();
   console.log(`Hosting SEO: corrected invalid Urdu alternates in ${fixed} files and checked the Pakistan packages page`);
