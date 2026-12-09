@@ -216,7 +216,11 @@ const sm = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 for (const f of htmls) {
   const rel = path.relative(DIST, f).replace(/\\/g, "/");
   if (isUtil(rel) || isSample(rel)) continue;
-  if (!sm.includes("/" + rel + "</loc>") && !(rel === "index.html" && sm.includes("https://wafasmart.tech/</loc>"))) problems.push(`sitemap: missing ${rel}`);
+  const head = fs.readFileSync(f, "utf8").split("</head>", 1)[0];
+  if (/<meta name="(?:robots|googlebot)" content="[^"]*\b(?:noindex|none)\b/i.test(head)) continue;
+  const canonical = head.match(/rel="canonical" href="([^"]+)"/)?.[1];
+  const url = canonical || "https://wafasmart.tech/" + rel;
+  if (!sm.includes(`<loc>${url}</loc>`)) problems.push(`sitemap: missing ${rel}`);
 }
 // robots.txt must point at the exact sitemap
 const rb = fs.readFileSync(path.join(DIST, "robots.txt"), "utf8");
