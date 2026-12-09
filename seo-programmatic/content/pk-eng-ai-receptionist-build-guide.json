@@ -1,0 +1,227 @@
+{
+ "h1": "AI Receptionist Build Guide",
+ "aeo_answer": "AI Receptionist Build Guide from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "How a 24/7 AI receptionist is built: the WhatsApp and voice front, the knowledge base, the handoff rules and the daily report — end to end. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Chatbots that trap the customer in a loop",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "No handoff — the sale dies with the bot",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No report — nobody knows what was lost",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "design the receptionist architecture for a real business",
+   "desc": "You design the receptionist architecture for a real business"
+  },
+  {
+   "title": "build a knowledge base from real business content",
+   "desc": "You build a knowledge base from real business content"
+  },
+  {
+   "title": "set intent routing so only real work reaches a human",
+   "desc": "You set intent routing so only real work reaches a human"
+  },
+  {
+   "title": "implement handoff and escalation that protect sales",
+   "desc": "You implement handoff and escalation that protect sales"
+  },
+  {
+   "title": "read the daily report like an operator",
+   "desc": "You read the daily report like an operator, not a log"
+  },
+  {
+   "title": "map the build to a delivery plan with a live demo first",
+   "desc": "You map the build to a delivery plan with a live demo first"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "The receptionist architecture: WhatsApp, voice and the shared brain. You design the receptionist architecture: the WhatsApp front, the voice front and the shared brain behind both."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Building the knowledge base from your real content. You build the knowledge base from the business's real content, structured so the agent answers instead of guesses."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Intent routing: what the bot answers vs what goes to a human. You set the intent routing: what the bot answers and what goes to a human, decided in the first exchange."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Handoff and escalation: the rules that protect the sale. You implement the handoff and escalation rules that protect the sale when a call or message is urgent."
+  },
+  {
+   "step": "Module 5",
+   "desc": "The daily report: leads, bookings, misses and next actions. You build the daily report: leads, bookings, escalations and misses — the operator view, not a raw log."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For business owners deciding whether an AI receptionist fits them, and for the teams that will build one. It is the complete structure with the delivery plan, including the free demo before any build."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You get the full structure of a 24/7 receptionist: the WhatsApp and voice front, the knowledge base built from real content, the intent routing, the handoff rules that protect the sale, and the daily operator report."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Is this a course or a build guide?",
+   "a": "A build guide: the complete structure of a 24/7 AI receptionist, with the delivery plan including the free demo before any build."
+  },
+  {
+   "q": "Does it cover both WhatsApp and voice?",
+   "a": "Yes — both fronts share one knowledge base, and the guide covers the handoff between them and to a human."
+  },
+  {
+   "q": "How is the knowledge base built?",
+   "a": "From the business's real content: prices, services, hours, locations and the top questions — structured so the agent answers, not guesses."
+  },
+  {
+   "q": "What does the daily report show?",
+   "a": "Leads captured, bookings made, conversations escalated, misses and the next actions — the operator view, not a raw log."
+  },
+  {
+   "q": "Do you build receptionists for businesses?",
+   "a": "Yes — this guide is the structure we deliver; you get a free demo receptionist on a test number before committing."
+  }
+ ],
+ "cta": [
+  "Get the receptionist guide",
+  "Message us on WhatsApp for the guide, schedule and the fixed fee — the demo receptionist is free to test first."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "AI Receptionist Build Guide",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: 24/7 WhatsApp and voice receptionist with human handover. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

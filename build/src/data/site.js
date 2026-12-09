@@ -1,7 +1,9 @@
 // ============================================================
 // WAFA SMART TECH — central content model (v4 · 21 services + recovery)
-// Fixed rate card: website 14,000 · website + management 20,000
-// AI / voice 23,500 · Android / Windows 30,000 · iOS 35,000
+// Published rate card, flat 80% off + FREE shared hosting (offer prices,
+// standard rate = offer x 5): websites 14,000 (was 70,000) · management systems
+// and portals 20,000 (was 100,000: ERP, CRM, POS, travel, school, hospital,
+// property, logistics) · custom software, AI & automation 25,000 (was 125,000)
 // 3 demo designs before any project starts — client picks one
 // Emergency recovery: hacked website/PHP 7,000 · WhatsApp 5,000
 // ============================================================
@@ -11,10 +13,14 @@ const FIXED = "Fixed rates from PKR 14,000";
 const TIERS = {
   website: 14000,
   management: 20000,
-  ai: 23500,
-  android: 30000,
-  ios: 35000,
-  windows: 30000,
+  ai: 25000,
+  voice: 25000,
+  travelPortal: 20000,
+  school: 20000,
+  erp: 20000,
+  android: 20000,
+  ios: 25000,
+  windows: 17000,
   design: 14000
 };
 const SERVICE_PRICES = {
@@ -66,15 +72,15 @@ const brand = {
   taglineUr: "ای ڈبلیو ایس اور گوگل سرٹیفائیڈ · سعودی عرب (زاتکا) میں رجسٹرڈ · مقررہ ریٹ ۱۴,۰۰۰ سے۔",
   founded: "2023",
   city: "Lahore",
-  desc: "Wafa Smart Tech, Lahore — AWS & Google certified team · Engr. Jamshaid, Software Engineer · Saudi Arabia ZATCA-registered and KSA govt-affiliated ZATCA-compliant software company. Clear fixed rates: websites PKR 14,000, website + management 20,000, AI agents & voice 23,500, Android/Windows apps 30,000, iOS 35,000. FREE domain with site services, 3 demo designs before we build. Emergency recovery: hacked website/PHP PKR 7,000, hacked WhatsApp PKR 5,000.",
-  descUr: "وفا سمارٹ ٹیک لاہور — ای ڈبلیو ایس اور گوگل سرٹیفائیڈ ٹیم · انجینئر جمشید، سافٹ ویئر انجینئر · سعودی عرب میں زاتکا رجسٹرڈ اور کے ایس اے حکومتی الحاق والی زاتکا کمپلائنٹ سافٹ ویئر کمپنی۔ صاف مقررہ ریٹ: ویب سائٹ ۱۴,۰۰۰، ویب سائٹ + مینجمنٹ ۲۰,۰۰۰، اے آئی/وائس ۲۳,۵۰۰، اینڈرائیڈ/ونڈوز ۳۰,۰۰۰، آئی او ایس ۳۵,۰۰۰۔ سائٹ سروسز پر ڈومین فری، تعمیر سے پہلے تین ڈیمو ڈیزائن۔ ایمرجنسی ریکوری: ہیک ویب سائٹ/پی ایچ پی ۷,۰۰۰، ہیک واٹس ایپ ۵,۰۰۰۔"
+  desc: "Wafa Smart Tech, Lahore — AWS & Google certified team · Engr. Jamshaid, Software Engineer · Saudi Arabia ZATCA-registered and KSA govt-affiliated ZATCA-compliant software company. Fixed rates: any website PKR 14,000 with free shared hosting, website + management 25,000, AI and voice agents 25,000, travel portal 20,000, school system 20,000, Android 20,000, Windows 17,000, ERP modules from 20,000. 3 demo designs before we build. Emergency recovery: hacked website/PHP PKR 7,000, hacked WhatsApp PKR 5,000.",
+  descUr: "وفا سمارٹ ٹیک لاہور — ای ڈبلیو ایس اور گوگل سرٹیفائیڈ ٹیم · انجینئر جمشید، سافٹ ویئر انجینئر · سعودی عرب میں زاتکا رجسٹرڈ اور کے ایس اے حکومتی الحاق والی زاتکا کمپلائنٹ سافٹ ویئر کمپنی۔ صاف مقررہ ریٹ: ویب سائٹ ۱۴,۰۰۰، ERP/CRM/POS اور پورٹلز ۲۰,۰۰۰، کسٹم سوفٹ ویئر اور اے آئی ایجنٹس ۲۵,۰۰۰، اینڈرائیڈ ۲۰,۰۰۰، ونڈوز ۱۷,۰۰۰، آئی او ایس ۲۵,۰۰۰۔ ہر ویب سائٹ کے ساتھ فری شیڈ ہوسٹنگ، تعمیر سے پہلے تین ڈیمو ڈیزائن۔ ایمرجنسی ریکوری: ہیک ویب سائٹ/پی ایچ پی ۷,۰۰۰، ہیک واٹس ایپ ۵,۰۰۰۔"
 };
 
 const contact = {
   whatsapp: "923246627054",
   whatsappDisplay: "0324 6627054",
   phoneRaw: "+92 324 6627054",
-  email: "info@wafasmart.tech",
+  email: "devcommunitypk@gmail.com",
   address: "Lahore-Sharqpur Road, near 20 km, Lahore, Punjab, Pakistan",
   addressUr: "لاہور شہر پور روڈ، تقریباً 20 کلومیٹر، لاہور، پنجاب، پاکستان",
   hours: "Mon – Sat · 10:00 AM – 8:00 PM (PKT)",
@@ -92,7 +98,7 @@ const hero = {
   subUr: "کاروبار کے لیے جدید ویب سائٹس، اے آئی ایجنٹس اور ایپس — مقررہ قیمت ۱۴,۰۰۰ سے، ۳ مفت ڈیمو، ڈومین فری اور مکمل سورس کوڈ آپ کی ملکیت۔ لاہور اور سعودی عرب میں ۱۶۰+ پروجیکٹس مکمل۔ ہیک؟ ریکوری ۵,۰۰۰ سے۔",
   ctaMain: "Get Free Demo",
   ctaWa: "WhatsApp: 0324 6627054",
-  ur: "مقررہ ریٹ: ویب سائٹ ۱۴,۰۰۰ · اے آئی ۲۳,۵۰۰ · اینڈرائیڈ ۳۰,۰۰۰ · آئی او ایس ۳۵,۰۰۰۔"
+  ur: "مقررہ ریٹ: ویب سائٹ ۱۴,۰۰۰ · اے آئی ۲۵,۰۰۰ · اینڈرائیڈ ۲۰,۰۰۰ · آئی او ایس ۲۵,۰۰۰۔"
 };
 
 const stats = [
@@ -116,7 +122,7 @@ const trustBadges = [
 
 const whyUs = [
   { icon: "spark", t: "3 free demo designs", u: "تین مفت ڈیمو ڈیزائن", d: "Classic Blue, Golden Luxe or Modern Minimal — three complete demos of YOUR project. Pick one, we finish it. No design guesswork." },
-  { icon: "shield", t: "Fixed rate card, no surprises", u: "مقررہ ریٹ — کوئی چھپا چارج نہیں", d: "Website PKR 14,000 · website + management 20,000 · AI/voice 23,500 · apps 30,000/35,000. Written quote, domain free on site services, no shock invoices." },
+  { icon: "shield", t: "Fixed rate card, no surprises", u: "مقررہ ریٹ — کوئی چھپا چارج نہیں", d: "Any website PKR 14,000 with free shared hosting · management systems 20,000 · AI/voice 25,000 · Android 20,000 · Windows 17,000 · ERP 20,000 per module. Written quote, no shock invoices." },
   { icon: "brain", t: "Real AI, not hype", u: "اصلی اے آئی، ڈھکوسلا نہیں", d: "GPT-class LLMs, speech-to-text & telephony wired into WhatsApp, calls, admin panels and your database — trained on your business." },
   { icon: "phone", t: "WhatsApp-first support", u: "واٹس ایپ پر فوری رابطہ", d: "Talk to the actual developers on 0324 6627054. Urdu, English, Roman Urdu — your choice. Replies in minutes." },
   { icon: "chart", t: "SEO & speed baked in", u: "ایس او اور رفتار شامل", d: "Static-fast pages, schema markup, sitemap, local Lahore keywords — you get found, not just built." },
@@ -138,7 +144,7 @@ const services = [
     slug: "ai-agents", icon: "bot",
     name: "AI Agents & Automation", nameUr: "اے آئی ایجنٹس اور آٹومیشن",
     img: "service-ai-agents",
-    page: "Custom AI agents that research, reply, qualify leads and run daily operations on autopilot — wired into WhatsApp, email, sheets and your database. Your price: PKR 14,000 fixed, 3 demo dashboards first.",
+    page: "Custom AI agents that research, reply, qualify leads and run daily operations on autopilot — wired into WhatsApp, email, sheets and your database. Your price: PKR 25,000 fixed, 3 demo dashboards first.",
     pageUr: "حسبِ ضرورت اے آئی ایجنٹ جو ریسرچ کریں، جواب دیں، لیڈز چھانٹیں اور روزمرہ کام چلائیں — واٹس ایپ، ای میل اور ڈیٹابیس سے جڑے ہوئے۔ ایک قیمت چودہ ہزار، پہلے تین ڈیمو۔",
     short: "24/7 agents on WhatsApp, email & CRM", shortUr: "۲۴/۷ کام کرنے والے اے آئی ایجنٹ",
     days: "7–12", features: ["Lead qualification + auto follow-ups", "Multi-tool: browse, calculate, tickets", "Human handover with transcript", "English, Urdu & Roman Urdu", "Weekly report on WhatsApp"],
@@ -456,8 +462,8 @@ const services = [
   }
 ];
 
-const URDU_PRICE = { 14000: "چودہ ہزار", 20000: "بیس ہزار", 23500: "تئیس ہزار پانچ سو", 30000: "تیس ہزار", 35000: "پینتیس ہزار" };
-const PRICE_NOTE = { 14000: "Website", 20000: "Website + management", 23500: "AI / voice", 30000: "Android / Windows app", 35000: "iOS app" };
+const URDU_PRICE = { 14000: "چودہ ہزار", 17000: "سترہ ہزار", 20000: "بیس ہزار", 25000: "پچیس ہزار" };
+const PRICE_NOTE = { 14000: "Website — free shared hosting included", 17000: "Windows app", 20000: "Management system / portal", 25000: "Custom software · AI & automation" };
 services.forEach(s => {
   s.price = SERVICE_PRICES[s.slug] || PRICE;
   s.priceNote = PRICE_NOTE[s.price] || "Fixed rate";
@@ -518,20 +524,32 @@ const recovery = [
 
 const packages = [
   { n: "Website", nUr: "ویب سائٹ", price: 14000, tag: "Business · travel · hall · property · store · salon",
-    desc: "A complete fast website with 3D design, full SEO, WhatsApp ordering and a FREE domain for one year.",
+    desc: "Any website we build is PKR 14,000 — 3D design, full SEO, WhatsApp ordering and FREE shared hosting for the first year.",
     items: [["3 free demo designs (you pick one)", 1], ["FREE domain for 1 year", 1], ["On-page SEO + sitemap + schema", 1], ["WhatsApp order & quote buttons", 1], ["Source code + handover video", 1], ["30-day free support", 1]] },
-  { n: "Website + Management", nUr: "ویب سائٹ + مینجمنٹ", price: 20000, pop: true, tag: "ERP · admin panel · POS · custom portal",
-    desc: "Everything in Website plus a role-based admin panel to manage content, orders, students, properties or donations.",
+  { n: "Website + Management", nUr: "ویب سائٹ + مینجمنٹ", price: 25000, pop: true, tag: "Admin panel · POS · custom portal",
+    desc: "Everything in Website plus a role-based admin panel to manage content, orders, students, properties or donations — free shared hosting included.",
     items: [["Complete website included", 1], ["Admin / CMS panel", 1], ["Roles, dashboard & reports", 1], ["Database + secure login", 1], ["FREE domain for 1 year", 1], ["60-day free support", 1]] },
-  { n: "AI Agent / Voice", nUr: "اے آئی ایجنٹ / وائس", price: 23500, tag: "AI agent · voice bot · receptionist · WhatsApp",
+  { n: "AI Agent / Voice", nUr: "اے آئی ایجنٹ / وائس", price: 25000, tag: "AI agent · voice bot · receptionist · WhatsApp",
     desc: "An AI agent that replies, qualifies leads and books appointments on WhatsApp, calls, email or your CRM — 24/7.",
     items: [["AI agent or voice bot setup", 1], ["WhatsApp / call / email integration", 1], ["Lead qualification + human handover", 1], ["English, Urdu & Roman Urdu", 1], ["Admin dashboard & transcripts", 1], ["30-day free support", 1]] },
-  { n: "Android / Windows App", nUr: "اینڈرائیڈ / ونڈوز ایپ", price: 30000, tag: "Play Store · desktop software",
-    desc: "A native Android app or Windows desktop system with its own admin backend, push notifications and store publishing.",
+  { n: "Android App", nUr: "اینڈرائیڈ ایپ", price: 20000, tag: "Play Store · APK · push notifications",
+    desc: "A native Android app at PKR 20,000 with its own admin backend, push notifications and Play Store publishing.",
     items: [["Native Android or Windows app", 1], ["Matching admin backend", 1], ["Push notifications", 1], ["Play Store / installer publishing", 1], ["Source code handover", 1], ["30-day free support", 1]] },
-  { n: "iOS App", nUr: "آئی او ایس ایپ", price: 35000, tag: "App Store · iPhone & iPad",
-    desc: "A polished iOS app with TestFlight beta, App Store submission and a shared backend with your web or Android build.",
-    items: [["Native iOS app (iPhone & iPad)", 1], ["Shared backend + admin panel", 1], ["TestFlight beta testing", 1], ["App Store submission support", 1], ["Source code handover", 1], ["30-day free support", 1]] }
+  { n: "Windows App", nUr: "ونڈوز ایپ", price: 17000, tag: "Desktop software · installer · offline mode",
+    desc: "A Windows desktop system at PKR 17,000 — installer, offline mode, admin panel and updates delivered to your office PC.",
+    items: [["Native iOS app (iPhone & iPad)", 1], ["Shared backend + admin panel", 1], ["TestFlight beta testing", 1], ["App Store submission support", 1], ["Source code handover", 1], ["30-day free support", 1]] },
+  { n: "iOS App", nUr: "آئی او ایس ایپ", price: 25000, tag: "App Store · TestFlight · iPhone & iPad",
+    desc: "A polished iOS app at PKR 25,000 with TestFlight beta, App Store submission and a backend shared with your web or Android build.",
+    items: [["Native iOS app (iPhone & iPad)", 1], ["Shared backend + admin panel", 1], ["TestFlight beta testing", 1], ["App Store submission support", 1], ["Source code handover", 1], ["30-day free support", 1]] },
+  { n: "School Management System", nUr: "سکول مینجمنٹ سسٹم", price: 20000, tag: "Admissions · fees · attendance · results",
+    desc: "A complete school and academy system at PKR 20,000 — admissions, fees, attendance, exams, result cards and parent WhatsApp.",
+    items: [["Student + teacher records", 1], ["Fee vouchers and receipts", 1], ["Attendance + SMS alerts", 1], ["Exam and result cards", 1], ["Parent login", 1], ["30-day free support", 1]] },
+  { n: "Travel Booking Portal", nUr: "ٹریول بکنگ پورٹل", price: 20000, tag: "Search to book · supplier feeds · agent desk",
+    desc: "A travel portal at PKR 20,000 with destination search, booking workflow, agent commissions and supplier feed handling.",
+    items: [["Search-to-book workflow", 1], ["Umrah / tour packages", 1], ["Agent + supplier dashboard", 1], ["Booking and PNR management", 1], ["WhatsApp enquiry capture", 1], ["30-day free support", 1]] },
+  { n: "Full ERP System", nUr: "مکمل اے آر پی سسٹم", price: 20000, tag: "Accounts · inventory · HR · purchases · reporting",
+    desc: "A complete multi-department ERP, PKR 20,000 per module — accounts, purchases, inventory, HR, production and management reporting in one system.",
+    items: [["Multi-branch accounts + ledger", 1], ["Inventory and warehousing", 1], ["HR, payroll and attendance", 1], ["Purchases and vendor ledger", 1], ["Role-based management reports", 1], ["Training + handover, source code", 1]] }
 ];
 
 const addons = [
@@ -543,7 +561,11 @@ const addons = [
   ["Speed + SEO audit with fixes", "5,000"],
   ["Push notifications (Android / iOS)", "6,000"],
   ["Extra domain (another .com / .pk, 1 year)", "3,500"],
-  ["Monthly care plan (updates, backups, reports)", "5,000 / month"]
+  ["Shared hosting (first year with any website)", "FREE", null, "Included with every website build — domain, SSL, email and daily backups."],
+  ["Monthly care plan (updates, backups, reports)", "5,000 / month"],
+  ["SEO package — audit, content, technical + monthly reporting", "15,000 – 50,000"],
+  ["Hacked website recovery — any platform, any cause", "7,000 – 20,000"],
+  ["Website & software security retainer — scanning, patches, firewall, backups", "50 – 100 / month", "USD"]
 ];
 
 const portfolio = [
@@ -568,15 +590,15 @@ portfolio.forEach(p => {
 });
 
 const testimonials = [
-  { q: "Pehle main khud WhatsApp reply karta tha raat 2 baje tak. Ab AI receptionist sambhalta hai — bookings apne aap. Fixed 23,500, koi hidden charge nahi.", qEn: "The AI receptionist handles calls now; bookings come automatically. Fixed PKR 23,500 — no hidden charges.", n: "Dr. Ahsan Raza", r: "BrightSmile Dental Clinic", s: 5 },
+  { q: "Pehle main khud WhatsApp reply karta tha raat 2 baje tak. Ab AI receptionist sambhalta hai — bookings apne aap. Fixed 25,000, koi hidden charge nahi.", qEn: "The AI receptionist handles calls now; bookings come automatically. Fixed PKR 25,000 — no hidden charges.", n: "Dr. Ahsan Raza", r: "BrightSmile Dental Clinic", s: 5 },
   { q: "Teen demo designs bheje — main ne golden wala chuna. Website itni pyari bani ke clients taareef karte hain. Domain bhi free mila.", qEn: "They sent 3 demo designs, I picked the golden one. Clients praise the site — and the domain was free.", n: "Hina Tariq", r: "Raza Traders", s: 5 },
   { q: "School ka admission portal 9 din me live — documents upload, SMS notifications. Ab office me koi line nahi. Fixed 20 hazar!", qEn: "Our admission portal went live in 9 days — document uploads, SMS updates. No more queues, only PKR 20,000.", n: "Principal, Beacon Kids", r: "Bahria Town, Lahore", s: 5 },
   { q: "Property portal pe featured ads se mahine ka 60 hazar kamata hoon. Ek hi dafa 14 hazar diya tha.", qEn: "Featured ads on my property portal now earn me 60K/month — for a one-time PKR 14,000 build cost.", n: "Bilal Ahmed", r: "LahoreEstate founder", s: 5 },
-  { q: "Android app aur POS dono ek team se, source code pura diya. Fixed 30 hazar, emaandari se kaam.", qEn: "Android app and POS from one team, full source code handed over. Fixed PKR 30,000, honest work on time.", n: "Sana Malik", r: "GymFlow", s: 5 }
+  { q: "Android app aur POS dono ek team se, source code pura diya. Android 20 hazar aur Windows 17 hazar, emaandari se kaam.", qEn: "Android app and POS from one team, full source code handed over. Android PKR 20,000, Windows PKR 17,000 — honest work on time.", n: "Sana Malik", r: "GymFlow", s: 5 }
 ];
 
 const faqs = [
-  { q: "Aap ke rates kya hain?", qEn: "What are your fixed rates?", a: "Har qisam ki website PKR 14,000 — business, travel, hotel, school, hospital, restaurant, e-commerce, property, job portal, LMS, donation, salon, gym, car dealer, shaadi hall, event, courier, pharmacy, masjid, import-export, law firm. Alag admin panel / ERP / POS PKR 20,000 · AI agent, voice, receptionist ya WhatsApp bot PKR 23,500 · Android ya Windows app PKR 30,000 · iOS app PKR 35,000. Website packages par domain 1 saal free, 3 demo designs, source code aur 30 din support included.", aEn: "Every kind of website is PKR 14,000 — business, travel, hotel, school, hospital, restaurant, e-commerce, property, job portal, LMS, donation, salon, gym, car dealer, wedding hall, event, courier, pharmacy, masjid, import-export and law firm. A separate admin panel / ERP / POS is PKR 20,000 · AI agent, voice, receptionist or WhatsApp bot PKR 23,500 · Android or Windows app PKR 30,000 · iOS app PKR 35,000. Website packages include a free domain for one year, 3 demo designs, source code and 30-day support." },
+  { q: "Aap ke rates kya hain?", qEn: "What are your fixed rates?", a: "Har qisam ki website PKR 14,000 — business, travel, hotel, school, hospital, restaurant, e-commerce, property, job portal, LMS, donation, salon, gym, car dealer, shaadi hall, event, courier, pharmacy, masjid, import-export, law firm — aur har website ke sath pehle saal ki shared hosting FREE. Admin panel / POS / custom software PKR 25,000 · AI agent, voice, receptionist ya WhatsApp bot PKR 25,000 · travel booking portal PKR 25,000 · school management PKR 20,000 · Android app PKR 20,000 · Windows app PKR 17,000 · iOS app PKR 25,000 · ERP module PKR 20,000. 3 demo designs, source code aur 30 din support included.", aEn: "Every kind of website is PKR 14,000 — business, travel, hotel, school, hospital, restaurant, e-commerce, property, job portal, LMS, donation, salon, gym, car dealer, wedding hall, event, courier, pharmacy, masjid, import-export and law firm — and the first year of shared hosting is free with every website. An admin panel, POS or custom software is PKR 25,000 · AI agent, voice, receptionist or WhatsApp bot PKR 25,000 · travel booking portal PKR 25,000 · school management PKR 20,000 · Android app PKR 20,000 · Windows app PKR 17,000 · iOS app PKR 25,000 · ERP modules PKR 20,000 each. Every package includes 3 demo designs, source code and 30-day support." },
   { q: "Domain free — asli free hai?", qEn: "The free domain — really free?", a: "Bilkul. .com ya .pk (site wale packages me) pehla saal hamari taraf se. Renewal (~2,500/saal) aap direct registrar se karte hain — domain sirf aapke naam hota hai.", aEn: "Yes — .com or .pk for the first year, registered in YOUR name. Renewal afterwards is direct with the registrar (about PKR 2,500/year)." },
   { q: "3 demo designs kaise kaam karte hain?", qEn: "How do the 3 demo designs work?", a: "Advance ke baad hum aapke project ke 3 mukammal demo designs banate hain — Classic Blue, Golden Luxe, Modern Minimal. Aap koi bhi pasand karein, usi me live project banta hai. Sab pasand na aayein to rework free.", aEn: "After the 50% advance we build 3 complete demo designs of YOUR project (Blue / Gold / Minimal). You pick one and we finish it in that style. Hate all three? Unlimited free reworks until you smile." },
   { q: "Kitne din lagte hain?", qEn: "How long does it take?", a: "Site 4–10, AI receptionist 5–8, management system 8–14, apps 10–21 din. Date shuru me hi written milti hai.", aEn: "Sites 4–10 days, AI receptionist 5–8, management systems 8–14, apps 10–21. The schedule is written upfront." },
@@ -595,8 +617,8 @@ const blog = [
     slug: "ai-receptionist-pakistan-price", date: "2026-10-08", read: "6 min", img: "service-receptionist",
     title: "AI Receptionist in Pakistan: Real Prices & Numbers (2026)",
     titleUr: "پاکستان میں اے آئی ریسیپشنسٹ: اصل قیمت اور اعداد",
-    desc: "Fixed PKR 23,500 at Wafa Smart Tech — here is exactly what the AI receptionist answers, how booking works, and BrightSmile's real numbers.",
-    body: `<p>Most clinics, salons and firms in Lahore lose customers between 8 PM and 10 AM. Not because service is bad — because nobody picks up. An AI receptionist closes that gap 24/7.</p><h2>What it actually does</h2><ul><li>Answers every call &amp; WhatsApp in English, Urdu or Roman Urdu</li><li>Shares prices, timings, directions; takes structured messages</li><li>Books into your Google Calendar and sends day-before reminders</li><li>Escalates tricky customers to your staff with a summary</li></ul><h2>The 2026 price, honestly</h2><p>Agencies quote PKR 80K–200K for voice bots. Wafa Smart Tech charges a fixed <b>PKR 23,500</b> — 3 demo designs first, source code and 30-day support included. Only running cost is call/LLM usage, usually under PKR 4,000/month for one location.</p><h2>Case numbers — BrightSmile Dental</h2><p>47% more booked appointments, zero missed calls after 11 PM, payback in about 3 weeks.</p><p><a href="/ai-receptionist.html">See the AI Receptionist service →</a></p>`
+    desc: "Fixed PKR 25,000 at Wafa Smart Tech — here is exactly what the AI receptionist answers, how booking works, and BrightSmile's real numbers.",
+    body: `<p>Most clinics, salons and firms in Lahore lose customers between 8 PM and 10 AM. Not because service is bad — because nobody picks up. An AI receptionist closes that gap 24/7.</p><h2>What it actually does</h2><ul><li>Answers every call &amp; WhatsApp in English, Urdu or Roman Urdu</li><li>Shares prices, timings, directions; takes structured messages</li><li>Books into your Google Calendar and sends day-before reminders</li><li>Escalates tricky customers to your staff with a summary</li></ul><h2>The 2026 price, honestly</h2><p>Agencies quote PKR 80K–200K for voice bots. Wafa Smart Tech charges a fixed <b>PKR 25,000</b> — 3 demo designs first, source code and 30-day support included. Only running cost is call/LLM usage, usually under PKR 4,000/month for one location.</p><h2>Case numbers — BrightSmile Dental</h2><p>47% more booked appointments, zero missed calls after 11 PM, payback in about 3 weeks.</p><p><a href="/ai-receptionist.html">See the AI Receptionist service →</a></p>`
   },
   {
     slug: "ghar-beth-kamai-portal", date: "2026-09-21", read: "7 min", img: "service-job-portal",

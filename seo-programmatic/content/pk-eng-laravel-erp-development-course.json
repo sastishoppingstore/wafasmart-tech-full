@@ -1,0 +1,227 @@
+{
+ "h1": "Laravel ERP Development Course",
+ "aeo_answer": "Laravel ERP Development Course from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "Architect and build a multi-module ERP in Laravel and MySQL: modules, data model, permissions, audit logs — the structure real business software runs on. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Laravel tutorials that never scale past a blog",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "No real business data model practice",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No deployment and operations coverage",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "design a modular ERP that grows without rewrites",
+   "desc": "You design a modular ERP that grows without rewrites"
+  },
+  {
+   "title": "build role-based access and audit trails properly",
+   "desc": "You build role-based access and audit trails properly"
+  },
+  {
+   "title": "write the reports and dashboards owners trust",
+   "desc": "You write the reports and dashboards owners trust"
+  },
+  {
+   "title": "handle migrations",
+   "desc": "You handle migrations, backups and deployments safely"
+  },
+  {
+   "title": "structure a Laravel codebase for a team",
+   "desc": "You structure a Laravel codebase for a team, not one person"
+  },
+  {
+   "title": "deliver a working ERP module end to end",
+   "desc": "You deliver a working ERP module end to end"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "ERP architecture: modules, boundaries and the data model. An ERP is modules with boundaries. You draw the boundaries for a real business, decide what data crosses them, and design the data model around it."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Laravel fundamentals for large systems: services, jobs, queues. Large Laravel systems live on services, jobs and queues. You restructure a naive app into that shape and see the difference under load."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Role-based access, permissions and audit logs. You build role-based access and audit logs as first-class features, so every entry is dated, owned and checkable when a dispute appears."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Reporting: the screens owners actually read. The screens owners read are built from the data model, not from a dashboard template. You write the cash, stock and performance views."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Migrations, backups and safe deployments. You handle migrations, backups and a deployment you can roll back — the operations layer that separates a demo from a product."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For PHP/Laravel developers who want to move from site building to business software. You should be comfortable writing PHP; the course builds the large-system patterns on top."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You build the core modules of a real ERP: the data model, role-based access, audit logs, the owner's reports and a safe deployment. The result is a working module set, structured the way production ERPs are structured."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Do I need to know Laravel before joining?",
+   "a": "Basic PHP and an idea of what a framework does is enough; the course covers the Laravel patterns you will actually use in a large system from the start."
+  },
+  {
+   "q": "Will I build a full ERP?",
+   "a": "You build the core modules of a real ERP — the data model, permissions, reports and deployment — with the same structure used in production builds."
+  },
+  {
+   "q": "Is MySQL the only database?",
+   "a": "MySQL is the course database because it matches most Pakistan business deployments, but the data-model and query lessons carry to PostgreSQL as well."
+  },
+  {
+   "q": "Will I learn how to keep a large codebase healthy?",
+   "a": "Yes — migrations, backups, queues, audit logs and deployment steps are covered as first-class topics, not afterthoughts."
+  },
+  {
+   "q": "Can I use this for freelance or agency work?",
+   "a": "That is the point: the final module maps the structure to real client scoping, so you can quote and deliver ERP modules with confidence."
+  }
+ ],
+ "cta": [
+  "Start Laravel ERP",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "Laravel ERP Development Course",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Architect multi-module ERP with Laravel, MySQL and role-based access. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

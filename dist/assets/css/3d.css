@@ -623,7 +623,7 @@ footer{
     linear-gradient(180deg,rgba(10,16,34,.6),rgba(5,9,20,.98))
 }
 footer::before{height:2px;background:linear-gradient(90deg,var(--w3d-gold),var(--w3d-green) 55%,var(--w3d-gold-2));opacity:.85}
-footer .foot-grid h4{color:#8b99b6}
+footer .foot-grid h2,footer .foot-grid h4{color:#8b99b6}
 footer .foot-grid a{color:#b6c3db}
 footer .foot-grid a:hover{color:var(--w3d-gold)}
 footer .muted{color:#9dabc7}

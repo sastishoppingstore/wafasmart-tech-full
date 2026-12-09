@@ -123,6 +123,14 @@
     ],
     "rewrites": [
       {
+        "source": "/expertise",
+        "destination": "/expertise.html"
+      },
+      {
+        "source": "/team",
+        "destination": "/team.html"
+      },
+      {
         "source": "/fileen",
         "destination": "/fileen/company.html"
       },
@@ -219,6 +227,22 @@
         "destination": "/demo42.html"
       },
       {
+        "source": "/demo70",
+        "destination": "/demo70/index.html"
+      },
+      {
+        "source": "/demo71",
+        "destination": "/demo71/index.html"
+      },
+      {
+        "source": "/demo72",
+        "destination": "/demo72/index.html"
+      },
+      {
+        "source": "/demo73",
+        "destination": "/demo73/index.html"
+      },
+      {
         "source": "/demo9",
         "destination": "/demo9.html"
       },
@@ -237,6 +261,13 @@
       {
         "source": "/school2",
         "destination": "/school2.html"
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/index.html",
+        "destination": "/",
+        "type": 301
       }
     ]
   }

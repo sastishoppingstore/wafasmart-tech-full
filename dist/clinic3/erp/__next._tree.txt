@@ -1,0 +1,6 @@
+:HL["/clinic3/_next/static/chunks/1toq1w8rvpszj.css","style"]
+:HL["/clinic3/_next/static/chunks/3k_a98osay57l.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"erp","h":96,"c":"$Q2"}]]
+0:{"b":"2PaER0zkEbXqJDT9O5i48","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

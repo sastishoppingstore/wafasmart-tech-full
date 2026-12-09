@@ -66,7 +66,7 @@
 
   function init() {
     const btn = D.querySelector("#lang-toggle");
-    if (btn) { btn.addEventListener("click", toggle); btn.setAttribute("aria-label", "Switch language / زبان بدلیں"); }
+    if (btn) { btn.addEventListener("click", toggle); btn.setAttribute("aria-label", "Switch language — اردو / English"); }
     if (lang === "ur") swap();
     else { D.documentElement.lang = "en"; D.body.setAttribute("dir", "ltr"); const b = D.querySelector("#lang-toggle"); if (b) b.textContent = "اردو"; }
   }

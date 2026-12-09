@@ -1,0 +1,213 @@
+{
+ "h1": "ERP Software Company in Lahore",
+ "aeo_answer": "Lahore businesses choose Wafa Smart Tech for custom ERP and CRM: fixed PKR rates from PKR 20,000, 3 free demo designs before any build, and 100% source-code handover. Delivery runs in weekly sprints with a live preview link, and support is WhatsApp-first. WhatsApp +92 324 6627054 for the written quote.",
+ "intro": "Lahore's Gulberg, DHA and Johar Town host the province's densest mix of retail chains, clinics and export firms, most of them still running on phone calls and spreadsheets. Most of them already have a phone number and a Facebook page; what they do not have is the system that answers, books, bills and reports while the owner is away. Wafa Smart Tech builds custom ERP and CRM for Lahore from Lahore on a fixed written rate card — no discovery sprint, no invoice surprises, and a free demo on your own brand before any money moves.",
+ "pains": [
+  {
+   "problem": "Numbers live in 10 different places",
+   "solution": "An ERP module per function — stock, sales, purchases, accounting — with one login, one data set, one report."
+  },
+  {
+   "problem": "Month-end is a weekend of panic",
+   "solution": "Automated sales tax and Punjab Revenue Authority (PRA) summaries, so the numbers are ready when the return is due."
+  },
+  {
+   "problem": "You cannot trust what you cannot see",
+   "solution": "Role-based access with audit trails means every entry is dated, owned and checkable."
+  }
+ ],
+ "features": [
+  {
+   "title": "One source of truth",
+   "desc": "Stock, sales, receivables and cash move from scattered notebooks and spreadsheets into one system your Lahore team checks every morning."
+  },
+  {
+   "title": "Built around your workflow",
+   "desc": "We map how Lahore businesses actually bill and stock first, then configure the modules — not the other way around."
+  },
+  {
+   "title": "Punjab Revenue Authority (PRA) ready billing",
+   "desc": "Invoices, sales reports and tax summaries are formatted for Punjab Revenue Authority (PRA) filing, so month-end stops being a crisis."
+  },
+  {
+   "title": "Reports the owner actually reads",
+   "desc": "Cash position, top sellers, slow stock and staff performance on one screen, on your phone, in the morning."
+  },
+  {
+   "title": "Staff trained in their language",
+   "desc": "Training sessions in Urdu/English with a written manual, so the system survives after we leave."
+  },
+  {
+   "title": "Source code is yours",
+   "desc": "Full source handover at the end. Your accountants or any developer can maintain it — no lock-in."
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Freelancer",
+   "Big agency"
+  ],
+  "rows": [
+   {
+    "label": "Starting price",
+    "wafa": "Published fixed rate, written before we start",
+    "freelancer": "Quoted per project — often rises mid-build",
+    "agency": "Retainer-heavy; quotes take weeks"
+   },
+   {
+    "label": "Demo before you pay",
+    "wafa": "3 free demo designs on your own brand",
+    "freelancer": "Rarely offered; portfolio only",
+    "agency": "Sometimes — on a long sales cycle"
+   },
+   {
+    "label": "Source code",
+    "wafa": "100% handover, yours in your name",
+    "freelancer": "Usually held by the freelancer",
+    "agency": "Often licensed, not owned"
+   },
+   {
+    "label": "Delivery commitment",
+    "wafa": "Dated milestones in the written quote",
+    "freelancer": "Depends on one person's schedule",
+    "agency": "Phases, but with change-order risk"
+   },
+   {
+    "label": "Support after launch",
+    "wafa": "30 days free + WhatsApp-first",
+    "freelancer": "Often none after handover",
+    "agency": "Paid support contracts only"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Process walkthrough",
+   "desc": "One WhatsApp call and a short survey of how you bill, stock and pay — we map the workflow before touching code."
+  },
+  {
+   "step": "3 free demo screens",
+   "desc": "You see a working demo with your own data shape before committing."
+  },
+  {
+   "step": "Module build, weekly",
+   "desc": "One module per sprint with a live preview link; you test with real staff each week."
+  },
+  {
+   "step": "Data migration",
+   "desc": "Your existing ledgers and stock lists are imported and reconciled with you line by line."
+  },
+  {
+   "step": "Go-live + training",
+   "desc": "Staff training in Urdu/English, written manual, 30 days of free support and full source handover."
+  }
+ ],
+ "pricing": [
+  {
+   "tier": "Core ERP (per module)",
+   "price": "PKR 20,000",
+   "includes": [
+    "Pick the modules you need: inventory, sales, purchases, accounting",
+    "Role-based logins for your staff",
+    "Daily and monthly reports on one screen",
+    "Built in 2–4 weeks per module"
+   ]
+  },
+  {
+   "tier": "ERP + CRM bundle",
+   "price": "PKR 25,000",
+   "includes": [
+    "Everything in Core, plus customer records and follow-ups",
+    "Lead-to-invoice tracking",
+    "WhatsApp alerts for overdue payments and low stock",
+    "Multi-branch ready"
+   ]
+  },
+  {
+   "tier": "Full multi-module system",
+   "price": "Custom",
+   "includes": [
+    "Production, payroll, HR or transport modules added to your core",
+    "Custom reports and dashboards for your owners",
+    "Staff training in Urdu/English included",
+    "Dated milestones, fixed total before start"
+   ]
+  }
+ ],
+ "pricing_note": "ERP and CRM builds in Lahore start at PKR 20,000 per core module on the published rate card. Milestones are dated in the written quote; the total is fixed before the first invoice.",
+ "faqs": [
+  {
+   "q": "Do you work with Lahore-based clients?",
+   "a": "Yes — we serve Lahore from our Lahore studio with WhatsApp-first project management, weekly live preview links and on-site visits to Gulberg or your office when the project needs it. Most Lahore clients start with a free demo built on their own brand, then approve the build from their phone."
+  },
+  {
+   "q": "Which Lahore areas do you cover?",
+   "a": "Our build system serves all of Lahore remotely; for meetings, on-site setup or handover we cover Gulberg, DHA and Johar Town and the surrounding commercial belt. Everything else runs on WhatsApp and video calls, which is how most Lahore projects are actually managed end to end."
+  },
+  {
+   "q": "Can the system handle JazzCash, EasyPaisa and Raast?",
+   "a": "Yes — billing, payments and order flows are configured for JazzCash, EasyPaisa and Raast, plus bank transfer and cash-on-delivery where the market uses it. Gateway setup is part of the build scope, not a separate invoice."
+  },
+  {
+   "q": "How is Punjab Revenue Authority (PRA) compliance handled?",
+   "a": "Where it applies to your business, invoicing and reporting are structured for Punjab Revenue Authority (PRA) — the format of the invoice, the sales summaries and the period-end numbers are built so month-end filing is a review, not a crisis. We state the compliance scope in the written quote so nothing is assumed."
+  },
+  {
+   "q": "How much does it cost and how fast is delivery?",
+   "a": "Published fixed rates, not a negotiation: this build type starts at PKR 20,000 in PKR. A standard scope runs in weekly sprints with dated milestones in the written quote — the number we quote on WhatsApp is the number on the invoice, and you see the free demo before committing."
+  }
+ ],
+ "cta": [
+  "Ready to start in Lahore?",
+  "Send your requirement on WhatsApp — the fixed quote, the delivery date and the free demo come back in minutes. If the build is not right for your business in Lahore, we will say so."
+ ],
+ "internal_links": [
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "pricing",
+   "href": "/pricing.html"
+  },
+  {
+   "label": "software-house-pakistan",
+   "href": "/software-house-pakistan.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "ERP / CRM Software",
+  "area": "Lahore"
+ },
+ "local_block": {
+  "title": "How we serve Lahore",
+  "text": "Lahore (Gulberg, DHA and Johar Town): Punjab Revenue Authority (PRA) compliance, local JazzCash, EasyPaisa and Raast payments, Urdu/English staff training and on-site onboarding.",
+  "note": "Our Lahore studio serves Lahore remotely with WhatsApp-first updates, and visits on request for meetings, hardware setup or handover."
+ },
+ "scope": {
+  "title": "What the build includes",
+  "items": [
+   {
+    "title": "Modules built in delivery order",
+    "desc": "The core modules ship in the order your business needs them first, each with its own dated milestone in the written quote."
+   },
+   {
+    "title": "The reports the owner reads",
+    "desc": "Cash position, top sellers, stock movement and staff performance on one screen, viewable from a phone each morning."
+   },
+   {
+    "title": "Data migration, reconciled with you",
+    "desc": "Existing ledgers, stock and customer lists are imported line by line and reconciled with your team before go-live."
+   },
+   {
+    "title": "A written manual and training",
+    "desc": "Staff are trained in Urdu/English and get a written manual, so the system runs after we leave."
+   }
+  ]
+ }
+}

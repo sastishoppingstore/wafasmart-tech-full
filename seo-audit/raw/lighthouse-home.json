@@ -1,0 +1,5 @@
+{
+  "source": "local-mobile",
+  "requested_url": "https://wafasmart.tech/",
+  "error": "Local Lighthouse exited with code 1 without writing JSON: npm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm error A complete log of this run can be found in: /home/ubuntu/.npm/_logs/2026-12-03T12_58_06_244Z-debug-0.log"
+}

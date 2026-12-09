@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a2540">
+<title>TAF Electronics Store | Solar Inverters, Lithium Batteries, Breakers & DBs</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a2540;--bg:#eef3f8;--sun:#ffb400;--blue:#1769ff;--wa:#1fa855;--mu:#5b6b82;--w:#fff}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer;border:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+section{padding:44px 0}
+h2{font-size:1.5rem;font-weight:800;margin-bottom:6px}
+.sub{color:var(--mu);font-size:.9rem;margin-bottom:22px}
+/* app bar */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--ink);color:#fff;padding:env(safe-area-inset-top) 0 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}
+.logo b{background:var(--sun);color:var(--ink);border-radius:10px;padding:4px 9px;font-size:1.05rem}
+.logo small{display:block;font-weight:400;font-size:.62rem;opacity:.7;line-height:1}
+.dn{display:none;gap:22px;font-size:.85rem}
+.hw{background:var(--wa);color:#fff;border-radius:20px;padding:8px 14px;font-size:.8rem;font-weight:600}
+/* hero */
+.hero{background:linear-gradient(160deg,#0a2540 0%,#12447a 70%,#1769ff 130%);color:#fff;padding:92px 0 56px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;right:-80px;top:40px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#ffb400 0%,rgba(255,180,0,0) 68%);opacity:.55}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:2rem;line-height:1.15;font-weight:800;max-width:560px}
+.hero p{margin:14px 0 22px;max-width:480px;opacity:.85;font-size:.95rem}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:14px;font-weight:600;font-size:.9rem;display:inline-block}
+.bs{background:var(--sun);color:var(--ink)}.bg{background:rgba(255,255,255,.14);color:#fff}
+.stats{display:flex;gap:22px;margin-top:30px}
+.stats div{font-size:.72rem;opacity:.85}.stats b{display:block;font-size:1.3rem;color:var(--sun)}
+/* chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:14px;scrollbar-width:none}
+.chips button{white-space:nowrap;padding:8px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:.8rem;font-weight:600;box-shadow:0 2px 8px rgba(10,37,64,.08)}
+.chips .on{background:var(--ink);color:#fff}
+/* 3D cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;perspective:1000px}
+.card{perspective:700px;animation:up .6s both}
+@keyframes up{from{opacity:0;transform:translateY(26px) rotateX(-18deg)}}
+.tl{background:#fff;border-radius:20px;padding:10px;height:100%;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .18s ease-out,box-shadow .2s;box-shadow:0 10px 24px rgba(10,37,64,.1),0 2px 0 #fff inset}
+.tl:hover{box-shadow:0 22px 40px rgba(10,37,64,.22)}
+.im{border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#dbe8f7,#fff3cf);aspect-ratio:4/3;transform:translateZ(34px);animation:fl 4.5s ease-in-out infinite;box-shadow:0 14px 20px -8px rgba(10,37,64,.35)}
+.im img{width:100%;height:100%;object-fit:cover}
+@keyframes fl{50%{transform:translateZ(34px) translateY(-5px)}}
+.tag{position:absolute;margin:8px;background:var(--sun);color:var(--ink);font-size:.62rem;font-weight:800;border-radius:8px;padding:2px 8px;transform:translateZ(60px);z-index:2}
+.tl h3{font-size:.86rem;margin:12px 4px 2px;transform:translateZ(22px)}
+.tl p{font-size:.7rem;color:var(--mu);margin:0 4px 8px;flex:1}
+.pr{font-weight:800;color:var(--blue);margin:0 4px 8px;font-size:.92rem;transform:translateZ(26px)}
+.bt{display:grid;gap:6px;transform:translateZ(18px)}
+.b1{background:var(--blue);color:#fff;padding:10px;border-radius:12px;font-weight:600;font-size:.78rem}
+.b2{background:#e7f7ed;color:var(--wa);padding:10px;border-radius:12px;font-weight:600;font-size:.78rem}
+.b1:active,.b2:active{transform:scale(.96)}
+/* sections */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft{background:#fff;border-radius:18px;padding:16px;box-shadow:0 6px 16px rgba(10,37,64,.07)}
+.ft i{font-style:normal;font-size:1.6rem}.ft h4{font-size:.9rem;margin:6px 0 2px}.ft p{font-size:.74rem;color:var(--mu)}
+.about{background:var(--ink);color:#fff}
+.about p{opacity:.85;font-size:.92rem;max-width:620px;margin-bottom:12px}
+.about .stats b{font-size:1.5rem}
+.rv{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rc{flex:0 0 80%;max-width:320px;scroll-snap-align:start;background:#fff;border-radius:18px;padding:16px;box-shadow:0 6px 16px rgba(10,37,64,.07);font-size:.82rem}
+.rc b{display:block;margin-top:10px}.rc small{color:var(--mu)}.st{color:var(--sun);letter-spacing:2px}
+.ct{display:grid;gap:12px}
+.cb{background:#fff;border-radius:18px;padding:16px;font-size:.88rem;box-shadow:0 6px 16px rgba(10,37,64,.07)}
+input,textarea,select{width:100%;font:inherit;font-size:.9rem;padding:12px;border:1.5px solid #d5deea;border-radius:12px;margin-bottom:10px;background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+footer{background:#06192e;color:#b8c4d6;text-align:center;padding:30px 16px;font-size:.8rem}
+footer b{color:#fff}
+/* bottom app nav */
+nav{position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;display:flex;justify-content:space-around;padding:6px 0 calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(10,37,64,.12);border-radius:20px 20px 0 0}
+nav a{display:flex;flex-direction:column;align-items:center;font-size:.64rem;color:var(--mu);font-weight:600;padding:4px 10px}
+nav a span{font-size:1.3rem}
+/* checkout sheet */
+.ov{position:fixed;inset:0;z-index:100;background:rgba(6,25,46,.6);display:none;align-items:flex-end;justify-content:center}
+.ov.on{display:flex}
+.sh{background:var(--bg);width:100%;max-width:520px;max-height:94vh;overflow:auto;border-radius:24px 24px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom));animation:sl .3s ease-out}
+@keyframes sl{from{transform:translateY(100%)}}
+.sh-h{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sh-h button{background:#fff;border-radius:50%;width:38px;height:38px;font-size:1.1rem}
+.stp{display:flex;gap:6px;margin-bottom:16px}.stp i{flex:1;height:5px;border-radius:5px;background:#cdd8e6}.stp i.on{background:var(--blue)}
+.sm{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:10px;margin-bottom:14px;font-size:.85rem}
+.sm img{width:64px;height:64px;border-radius:12px;object-fit:cover}.sm div{flex:1}
+.q{display:flex;align-items:center;gap:8px;margin-top:4px}.q button{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff}
+.pm{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid #fff;border-radius:14px;padding:12px;margin-bottom:8px;font-size:.88rem}
+.pm input{width:auto;margin:0}.pm:has(input:checked){border-color:var(--blue)}
+.pd{background:#fff7dc;border-radius:14px;padding:12px;font-size:.82rem;margin-bottom:12px}
+.full{width:100%;padding:14px;border-radius:14px;font-weight:700;background:var(--blue);color:#fff}
+.ok{text-align:center;padding:12px 0}.ok h3{font-size:1.3rem}.ok .big{font-size:3rem}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}.feat{grid-template-columns:repeat(4,1fr)}.ct{grid-template-columns:1fr 1fr}.dn{display:flex}nav{display:none}body{padding-bottom:0}.hero h1{font-size:3rem}.rc{flex-basis:320px}.ov{align-items:center}.sh{border-radius:24px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#home" class="logo"><b>TAF</b><span>Electronics Store<small>Solar &amp; Electrical Parts</small></span></a>
+<div class="dn"><a href="#products">Products</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+<a class="hw" href="#" onclick="wa();return false">WhatsApp</a>
+</div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+<h1>Complete solar power parts, one trusted store.</h1>
+<p>Hybrid inverters, lithium batteries, panels, breakers and DBs. Genuine stock, fair prices, fast delivery.</p>
+<div class="cta"><a class="btn bs" href="#products">Shop products</a><a class="btn bg" href="#contact">Get a quote</a></div>
+<div class="stats"><div><b>12+</b>Years</div><div><b>5,000+</b>Customers</div><div><b>1 Year</b>Warranty</div></div>
+</div></div>
+
+<section id="products"><div class="wrap">
+<h2>Our Products</h2><p class="sub">Choose Order Now to checkout, or order directly on WhatsApp.</p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="why" style="background:#fff"><div class="wrap">
+<h2>Why Choose Us</h2><p class="sub">Everything you need for a safe solar setup.</p>
+<div class="feat">
+<div class="ft"><i>✅</i><h4>100% Genuine</h4><p>Original branded products with warranty card.</p></div>
+<div class="ft"><i>💰</i><h4>Best Prices</h4><p>Direct stock means honest, competitive rates.</p></div>
+<div class="ft"><i>🚚</i><h4>Fast Delivery</h4><p>Quick, safe delivery to your door across Pakistan.</p></div>
+<div class="ft"><i>🛠️</i><h4>Expert Advice</h4><p>Free system sizing and installation guidance.</p></div>
+</div></div></section>
+
+<section id="about" class="about"><div class="wrap">
+<h2>About TAF Electronics</h2>
+<p>TAF Electronics Store supplies solar and electrical equipment to homes, shops and factories. From a 3kW home system to a full commercial setup, we help you pick the right inverter, battery, protection and cabling, so your system runs safely for years.</p>
+<p>Our team tests every product before dispatch and stands behind it after the sale.</p>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>Customer Reviews</h2><p class="sub">What our buyers say.</p>
+<div class="rv">
+<div class="rc"><span class="st">★★★★★</span><p>Bought a 6kW hybrid inverter with lithium battery. Setup advice was clear and delivery was quick.</p><b>Ahmed Raza</b><small>Lahore</small></div>
+<div class="rc"><span class="st">★★★★★</span><p>Genuine breakers and DB at a fair price. Packing was very safe. Will order again.</p><b>Usman Ali</b><small>Faisalabad</small></div>
+<div class="rc"><span class="st">★★★★★</span><p>Whole solar kit from one place, and WhatsApp support answered every question.</p><b>Bilal Khan</b><small>Sheikhupura</small></div>
+</div></div></section>
+
+<section id="contact" style="background:#fff"><div class="wrap">
+<h2>Contact Us</h2><p class="sub">Visit the store or message us for a quote.</p>
+<div class="ct">
+<div class="cb"><b>📍 Store</b><br>Lahore, Sharqpur Road<br><br><b>📞 Phone</b><br><a href="tel:+923246627054">0324-6627054</a><br><br><b>🕘 Hours</b><br>Mon to Sat, 9am to 8pm</div>
+<div class="cb"><input id="cn" placeholder="Your name"><textarea id="cm" rows="3" placeholder="What do you need?"></textarea><button class="full" style="background:var(--wa)" onclick="wa(null,$('#cn').value,$('#cm').value)">Send on WhatsApp</button></div>
+</div></div></section>
+</main>
+
+<footer><b>TAF Electronics Store</b><br>Solar inverters, lithium batteries, breakers, DBs and accessories.<br>© 2026 TAF Electronics. All rights reserved.</footer>
+
+<nav>
+<a href="#home"><span>🏠</span>Home</a><a href="#products"><span>🛒</span>Shop</a><a href="#why"><span>⭐</span>Why Us</a><a href="#" onclick="wa();return false"><span>💬</span>Chat</a><a href="#contact"><span>📞</span>Contact</a>
+</nav>
+
+<div class="ov" id="co"><div class="sh">
+<div class="sh-h"><button onclick="cl()" aria-label="Back">←</button><b id="ct">Checkout</b></div>
+<div class="stp"><i class="on"></i><i></i><i></i></div>
+<div id="s1">
+<div class="sm" id="sm"></div>
+<input id="fn" placeholder="Full name"><input id="fp" type="tel" placeholder="Phone (03xx xxxxxxx)"><input id="fc" placeholder="City"><textarea id="fa" rows="2" placeholder="Full delivery address"></textarea>
+<button class="full" onclick="nx()">Continue to payment</button>
+</div>
+<div id="s2" hidden>
+<div class="sm" id="sm2"></div>
+<label class="pm"><input type="radio" name="pay" value="JazzCash / Easypaisa" checked onchange="pi()">JazzCash / Easypaisa</label>
+<label class="pm"><input type="radio" name="pay" value="Bank Transfer" onchange="pi()">Bank Transfer</label>
+<label class="pm"><input type="radio" name="pay" value="Cash on Delivery" onchange="pi()">Cash on Delivery</label>
+<div class="pd" id="pd"></div>
+<button class="full" onclick="pay()">Confirm order</button>
+</div>
+<div id="s3" hidden><div class="ok"><div class="big">🎉</div><h3>Order placed!</h3><p id="oid" style="color:var(--mu);margin:6px 0 16px"></p>
+<button class="full" style="background:var(--wa)" onclick="sw()">Send order on WhatsApp</button></div></div>
+</div></div>
+
+<script>
+/* ===== EDIT THESE ===== */
+const WA='923246627054';              // store WhatsApp number, country code, no + or spaces
+const ACC={'JazzCash / Easypaisa':'Send to 0324-6627054 (TAF Electronics)','Bank Transfer':'Meezan Bank | A/C 0123456789 | Title: TAF Electronics','Cash on Delivery':'Pay cash when the parcel arrives. Our team will call to confirm.'};
+/* ===== PRODUCTS: [name, category, price PKR, image keyword, description, optional own image URL] ===== */
+const T={inv:'Inverter',bat:'Battery',pro:'Protection',acc:'Accessory'};
+const P=[
+['Hybrid Inverter 6kW','inv',265000,'solar,inverter','Dual MPPT, WiFi monitor, 48V, works with or without battery.'],
+['Hybrid Inverter 3.6kW','inv',165000,'inverter,power','Ideal for homes. Pure sine wave, solar and grid charging.'],
+['Lithium Battery 51.2V 100Ah','bat',289000,'lithium,battery','LiFePO4, 6000+ cycles, built-in BMS, rack mount.'],
+['Lithium Battery 12.8V 200Ah','bat',139000,'battery,energy','LiFePO4 deep cycle battery, light weight, long life.'],
+['Solar Panel 590W Mono','acc',31500,'solar,panel','High efficiency N-type mono panel, 25-year output warranty.'],
+['MPPT Charge Controller 60A','acc',24500,'solar,charger','Smart MPPT tracking, LCD display, 12/24/48V auto.'],
+['DC Circuit Breaker 2P 63A','pro',2800,'circuit,breaker','Solar DC rated breaker for safe panel to inverter lines.'],
+['AC MCB Breaker 3P 63A','pro',1900,'electric,switch','Overload and short circuit protection for AC side.'],
+['Solar DC Distribution Box (DB)','pro',14500,'electrical,panel','Pre-wired with DC breakers, SPD and fuses. Weatherproof.'],
+['Solar DC Cable 6mm (100m)','acc',21000,'electric,cable','Double insulated, UV resistant, tinned copper.'],
+['MC4 Connector Set (10 pairs)','acc',2400,'electrical,connector','Waterproof IP67 connectors, easy lock fit.'],
+['Panel Mounting Structure','acc',18500,'steel,metal','Galvanized rust-proof frame for roof or ground install.']
+];
+const FB='https://images.unsplash.com/photo-1509391366360-2e959784a276?w=480&q=70';
+const $=s=>document.querySelector(s),f=n=>'Rs '+n.toLocaleString('en-PK');
+const im=i=>P[i][5]||`https://loremflickr.com/480/360/${P[i][3]}?lock=${i+21}`;
+const IE=`onerror="this.onerror=null;this.src='${FB}'"`;
+const g=$('#grid');
+function R(c){
+  g.innerHTML=P.map((p,i)=>c&&p[1]!=c?'':`<div class="card" style="animation-delay:${i*50}ms"><div class="tl"><span class="tag">${T[p[1]]}</span><div class="im"><img loading="lazy" alt="${p[0]}" src="${im(i)}" ${IE}></div><h3>${p[0]}</h3><p>${p[4]}</p><div class="pr">${f(p[2])}</div><div class="bt"><button class="b1" onclick="co(${i})">Order Now</button><button class="b2" onclick="wa(${i})">Order via WhatsApp</button></div></div></div>`).join('');
+}
+$('#chips').innerHTML=[['','All'],['inv','Inverters'],['bat','Batteries'],['pro','Breakers & DBs'],['acc','Accessories']].map((c,k)=>`<button class="${k?'':'on'}" data-c="${c[0]}">${c[1]}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#chips button').forEach(x=>x.classList.toggle('on',x==b));R(b.dataset.c)};
+R();
+/* 3D tilt (mouse and touch) */
+g.addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.firstChild.style.transform=`rotateY(${x*20}deg) rotateX(${-y*20}deg)`});
+['pointerout','pointerup','pointercancel'].forEach(t=>g.addEventListener(t,e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget))c.firstChild.style.transform=''}));
+/* WhatsApp */
+function wa(i,n,m){
+  let t=i==null?(m?`Hello TAF Electronics, I am ${n||''}. ${m}`:'Hello TAF Electronics, I need help with solar products.'):`Hello TAF Electronics, I want to order:\n${P[i][0]}\nPrice: ${f(P[i][2])}\nPlease confirm availability.`;
+  open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank');
+}
+/* checkout */
+let cur=0,q=1,oid='';
+const sum=()=>{const p=P[cur];return `<img src="${im(cur)}" ${IE} alt=""><div><b>${p[0]}</b><br><small>${f(p[2])} each</small><div class="q"><button onclick="qt(-1)">−</button><b>${q}</b><button onclick="qt(1)">+</button></div></div><b>${f(p[2]*q)}</b>`};
+function upd(){$('#sm').innerHTML=sum();$('#sm2').innerHTML=sum().replace(/<div class="q">.*?<\/div>/,`<small>Qty: ${q}</small>`)}
+function qt(d){q=Math.max(1,q+d);upd()}
+function co(i){cur=i;q=1;$('#co').classList.add('on');document.body.style.overflow='hidden';st(1);upd()}
+function cl(){$('#co').classList.remove('on');document.body.style.overflow=''}
+function st(n){[1,2,3].forEach(k=>{$('#s'+k).hidden=k!=n;document.querySelectorAll('.stp i')[k-1].classList.toggle('on',k<=n)});$('#ct').textContent=['','Your details','Payment','Done'][n];$('.sh').scrollTop=0;if(n==2)pi()}
+function nx(){
+  if(!$('#fn').value.trim()||$('#fp').value.replace(/\D/g,'').length<10||!$('#fc').value.trim()||!$('#fa').value.trim()){alert('Please fill in name, a valid phone, city and address.');return}
+  upd();st(2);
+}
+const pm=()=>document.querySelector('input[name=pay]:checked').value;
+function pi(){$('#pd').textContent=ACC[pm()]}
+function pay(){oid='TAF-'+Date.now().toString().slice(-6);$('#oid').textContent='Order ID: '+oid+'. We will confirm shortly.';st(3)}
+function sw(){
+  const p=P[cur],t=`New Order ${oid}\n${p[0]} x ${q} = ${f(p[2]*q)}\nPayment: ${pm()}\nName: ${$('#fn').value}\nPhone: ${$('#fp').value}\nCity: ${$('#fc').value}\nAddress: ${$('#fa').value}`;
+  open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+{
+ "h1": "POS Software in Mirpur",
+ "aeo_answer": "Mirpur businesses choose Wafa Smart Tech for FBR-ready POS software: fixed PKR rates from PKR 20,000, 3 free demo designs before any build, and 100% source-code handover. Delivery runs in weekly sprints with a live preview link, and support is WhatsApp-first. WhatsApp +92 324 6627054 for the written quote.",
+ "intro": "Mirpur's Sector F-1, Allama Iqbal Road and Bhimber Road businesses, tied closely to the UK diaspora trade, take orders and remittance-linked payments across two countries. Most of them already have a phone number and a Facebook page; what they do not have is the system that answers, books, bills and reports while the owner is away. Wafa Smart Tech builds FBR-ready POS software for Mirpur from Lahore on a fixed written rate card — no discovery sprint, no invoice surprises, and a free demo on your own brand before any money moves.",
+ "pains": [
+  {
+   "problem": "End of day: nobody knows the real number",
+   "solution": "A daily close report splits cash, digital and tax so the owner sees the truth in two minutes."
+  },
+  {
+   "problem": "Stock loss nobody can point to",
+   "solution": "Automatic stock movement on every sale, with adjustment entries that show who changed what."
+  },
+  {
+   "problem": "Cashiers slow, customers queue",
+   "solution": "Barcode-first billing and quick keys bring the billing time down to seconds."
+  }
+ ],
+ "features": [
+  {
+   "title": "Counter that closes in seconds",
+   "desc": "Barcode scanning, quick keys and thermal receipts keep Mirpur queues short even at the daily peak."
+  },
+  {
+   "title": "FBR POS invoice ready",
+   "desc": "Invoice structure follows FBR POS requirements, with the POS ID wiring and QR-ready output where your business is covered."
+  },
+  {
+   "title": "Stock that counts itself",
+   "desc": "Every sale deducts stock; purchases and adjustments are logged, so the shelf and the screen always agree."
+  },
+  {
+   "title": "Daily close in 2 minutes",
+   "desc": "Cash, card, JazzCash/EasyPaisa and sales tax in one end-of-day report you can forward on WhatsApp."
+  },
+  {
+   "title": "Works on slow connections",
+   "desc": "The terminal keeps billing offline and syncs when the connection returns — built for real Mirpur shop conditions."
+  },
+  {
+   "title": "Hardware that fits your counter",
+   "desc": "We select and set up thermal printers, scanners and cash drawers that match the budget, not the showroom."
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Freelancer",
+   "Big agency"
+  ],
+  "rows": [
+   {
+    "label": "Starting price",
+    "wafa": "Published fixed rate, written before we start",
+    "freelancer": "Quoted per project — often rises mid-build",
+    "agency": "Retainer-heavy; quotes take weeks"
+   },
+   {
+    "label": "Demo before you pay",
+    "wafa": "3 free demo designs on your own brand",
+    "freelancer": "Rarely offered; portfolio only",
+    "agency": "Sometimes — on a long sales cycle"
+   },
+   {
+    "label": "Source code",
+    "wafa": "100% handover, yours in your name",
+    "freelancer": "Usually held by the freelancer",
+    "agency": "Often licensed, not owned"
+   },
+   {
+    "label": "Delivery commitment",
+    "wafa": "Dated milestones in the written quote",
+    "freelancer": "Depends on one person's schedule",
+    "agency": "Phases, but with change-order risk"
+   },
+   {
+    "label": "Support after launch",
+    "wafa": "30 days free + WhatsApp-first",
+    "freelancer": "Often none after handover",
+    "agency": "Paid support contracts only"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Counter walkthrough",
+   "desc": "We see your counter, items and billing flow on one WhatsApp call and write the scope."
+  },
+  {
+   "step": "Free demo on your products",
+   "desc": "A working POS demo with your own item list before you pay."
+  },
+  {
+   "step": "Build + FBR checks",
+   "desc": "Terminal build, receipt layout and invoice structure checked against FBR POS requirements."
+  },
+  {
+   "step": "Hardware setup",
+   "desc": "Printers, scanners and cash drawers installed and tested at your counter or by video."
+  },
+  {
+   "step": "Staff training + support",
+   "desc": "Cashiers trained in Urdu/English, written manual, 30 days of free support."
+  }
+ ],
+ "pricing": [
+  {
+   "tier": "Counter POS (1 terminal)",
+   "price": "PKR 20,000",
+   "includes": [
+    "Fast billing, barcode support, receipts on thermal printer",
+    "Stock deducted automatically on every sale",
+    "FBR-ready invoice structure",
+    "Daily sales close report"
+   ]
+  },
+  {
+   "tier": "POS + Inventory",
+   "price": "PKR 25,000",
+   "includes": [
+    "Everything in Counter, plus purchase and stock management",
+    "Expiry and low-stock alerts",
+    "Supplier and batch tracking",
+    "Multi-shop comparison reports"
+   ]
+  },
+  {
+   "tier": "Multi-outlet POS",
+   "price": "Custom",
+   "includes": [
+    "All outlets on one central dashboard",
+    "Central stock transfer between outlets",
+    "Owner app: sales on your phone, any time",
+    "Cashier roles with permissions"
+   ]
+  }
+ ],
+ "pricing_note": "POS builds in Mirpur start at PKR 20,000 for a single terminal on the published rate card. Hardware is quoted at cost — we never add margin on the printer or scanner.",
+ "faqs": [
+  {
+   "q": "Do you work with Mirpur-based clients?",
+   "a": "Yes — we serve Mirpur from our Lahore studio with WhatsApp-first project management, weekly live preview links and on-site visits to Sector F-1 or your office when the project needs it. Most Mirpur clients start with a free demo built on their own brand, then approve the build from their phone."
+  },
+  {
+   "q": "Which Mirpur areas do you cover?",
+   "a": "Our build system serves all of Mirpur remotely; for meetings, on-site setup or handover we cover Sector F-1, Allama Iqbal Road and Bhimber Road and the surrounding commercial belt. Everything else runs on WhatsApp and video calls, which is how most Mirpur projects are actually managed end to end."
+  },
+  {
+   "q": "Can the system handle JazzCash and EasyPaisa?",
+   "a": "Yes — billing, payments and order flows are configured for JazzCash and EasyPaisa, plus bank transfer and cash-on-delivery where the market uses it. Gateway setup is part of the build scope, not a separate invoice."
+  },
+  {
+   "q": "How is AJK Revenue compliance handled?",
+   "a": "Where it applies to your business, invoicing and reporting are structured for AJK Revenue — the format of the invoice, the sales summaries and the period-end numbers are built so month-end filing is a review, not a crisis. We state the compliance scope in the written quote so nothing is assumed."
+  },
+  {
+   "q": "How much does it cost and how fast is delivery?",
+   "a": "Published fixed rates, not a negotiation: this build type starts at PKR 20,000 in PKR. A standard scope runs in weekly sprints with dated milestones in the written quote — the number we quote on WhatsApp is the number on the invoice, and you see the free demo before committing."
+  }
+ ],
+ "cta": [
+  "Ready to start in Mirpur?",
+  "Send your requirement on WhatsApp — the fixed quote, the delivery date and the free demo come back in minutes. If the build is not right for your business in Mirpur, we will say so."
+ ],
+ "internal_links": [
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "pricing",
+   "href": "/pricing.html"
+  },
+  {
+   "label": "software-house-pakistan",
+   "href": "/software-house-pakistan.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "POS / Billing Software",
+  "area": "Mirpur"
+ },
+ "local_block": {
+  "title": "How we serve Mirpur",
+  "text": "Mirpur (Sector F-1, Allama Iqbal Road and Bhimber Road): AJK Revenue compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+  "note": "Our Lahore studio serves Mirpur remotely with WhatsApp-first updates, and visits on request for meetings, hardware setup or handover."
+ },
+ "scope": {
+  "title": "What the build includes",
+  "items": [
+   {
+    "title": "The counter flow, first",
+    "desc": "Billing, barcode and receipt layout are built around your counter's actual items and peak hours, not a generic demo."
+   },
+   {
+    "title": "Stock that moves on every sale",
+    "desc": "Every sale deducts stock automatically; purchases and adjustments are logged so the shelf and the screen agree."
+   },
+   {
+    "title": "FBR-ready invoice structure",
+    "desc": "The invoice format follows FBR POS requirements where your business is covered, with the POS ID wiring included in scope."
+   },
+   {
+    "title": "Hardware setup at cost",
+    "desc": "Thermal printer, scanner and cash drawer are selected and installed at cost price — no margin added on hardware."
+   }
+  ]
+ }
+}

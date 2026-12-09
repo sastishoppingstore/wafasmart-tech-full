@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wafasmart.tech/schemas/seo-page-content.schema.json",
+  "title": "Wafa Smart Tech SEO page content",
+  "description": "One JSON object returned by a model for one row of seo-master-plan.json. The renderer merges this with the plan row to produce a static HTML page. Do not add fields; do not omit required fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["h1", "aeo_answer", "intro", "pains", "features", "comparison", "process", "pricing", "faqs", "cta", "internal_links", "schema"],
+  "properties": {
+    "h1": { "type": "string", "minLength": 20, "maxLength": 90 },
+    "aeo_answer": { "type": "string", "minLength": 220, "maxLength": 420, "description": "45-55 words, answer-first, contains the primary keyword." },
+    "intro": { "type": "string", "minLength": 120, "maxLength": 700 },
+    "pains": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["problem", "solution"],
+        "properties": {
+          "problem": { "type": "string", "minLength": 20 },
+          "solution": { "type": "string", "minLength": 20 }
+        }
+      }
+    },
+    "features": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["title", "desc"],
+        "properties": {
+          "title": { "type": "string", "minLength": 3, "maxLength": 60 },
+          "desc": { "type": "string", "minLength": 20 }
+        }
+      }
+    },
+    "comparison": {
+      "type": "object", "additionalProperties": false,
+      "required": ["columns", "rows"],
+      "properties": {
+        "columns": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string" } },
+        "rows": {
+          "type": "array", "minItems": 5, "maxItems": 5,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["label", "wafa", "freelancer", "agency"],
+            "properties": {
+              "label": { "type": "string" },
+              "wafa": { "type": "string" },
+              "freelancer": { "type": "string" },
+              "agency": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "process": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["step", "desc"],
+        "properties": {
+          "step": { "type": "string" },
+          "desc": { "type": "string" }
+        }
+      }
+    },
+    "pricing": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["tier", "price", "includes"],
+        "properties": {
+          "tier": { "type": "string" },
+          "price": { "type": "string" },
+          "includes": { "type": "array", "minItems": 2, "items": { "type": "string" } }
+        }
+      }
+    },
+    "faqs": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["q", "a"],
+        "properties": {
+          "q": { "type": "string", "minLength": 10 },
+          "a": { "type": "string", "minLength": 80 }
+        }
+      }
+    },
+    "cta": {
+      "type": "object", "additionalProperties": false,
+      "required": ["heading", "body"],
+      "properties": {
+        "heading": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "internal_links": {
+      "type": "array", "minItems": 2, "maxItems": 4,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["label", "href"],
+        "properties": {
+          "label": { "type": "string" },
+          "href": { "type": "string", "pattern": "^/" }
+        }
+      }
+    },
+    "schema": {
+      "type": "object", "additionalProperties": false,
+      "required": ["service_type", "area"],
+      "properties": {
+        "service_type": { "type": "string" },
+        "area": { "type": "string" }
+      }
+    }
+  }
+}

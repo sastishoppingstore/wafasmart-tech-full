@@ -129,4 +129,4 @@ document.querySelectorAll(".rv").forEach(x=>io.observe(x));
 document.querySelectorAll(".cards[data-k] .card").forEach(x=>{x.classList.add("rv");io.observe(x)});
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target,n=+el.dataset.c;let v=0;const s=setInterval(()=>{v+=Math.ceil(n/60);if(v>=n){v=n;clearInterval(s)}el.textContent=v.toLocaleString()+(n>=500?"+":"")},25);cio.unobserve(el)}}));
 document.querySelectorAll("[data-c]").forEach(x=>cio.observe(x));
-</script></body></html>
+</script><script src="/assets/js/celebrate.079cf558.js" defer></script><script src="/assets/js/celebrate.079cf558.js" defer></script></body></html>

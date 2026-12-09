@@ -59,7 +59,39 @@ const PHOTOS = {
   "passport-tracking-online-pakistan": { q: ["passport", "passport document"], accent: "#ffc83d" },
   "ptcl-internet-bill-check-online": { q: ["wifi router", "internet router"], accent: "#5aa2ff" },
   "sui-gas-bill-check-online": { q: ["gas stove flame", "gas meter"], accent: "#ff4d5e" },
-  "domicile-certificate-check-online-punjab": { q: ["diploma certificate"], file: "File:Storer College Diploma.jpg", accent: "#25d366" }
+  "domicile-certificate-check-online-punjab": { q: ["diploma certificate"], file: "File:Storer College Diploma.jpg", accent: "#25d366" },
+
+  /* Batch 2 — citizen/finance/life + dev/security guides. Every file below was
+     resolved on Wikimedia Commons and checked against OK_LIC (CC0 / PD / CC BY)
+     plus the same size + aspect window searchPhoto() enforces, so each hero is
+     a real photograph of the guide's subject rather than a generic hit. */
+  "police-character-certificate-punjab-online": { file: "File:Delhi Tourist Police India.jpg", accent: "#5aa2ff" },
+  "punjab-land-record-fard-online-check": { file: "File:WHEAT SEASON, field in Timanwala, Punjab, Pakistan - panoramio.jpg", accent: "#25d366" },
+  /* Commons indexes no Pakistani registration plate at hero resolution, so this
+     uses a licensed photo of a number-plate maker's shop in Amritsar, Punjab —
+     the closest free-license match to MTMIS vehicle registration. */
+  "vehicle-registration-check-punjab-mtmis": { file: "File:Ladakh, India (14500765648).jpg", accent: "#ffc83d" },
+  "nadra-marriage-certificate-registration": { file: "File:Bournemouth Marriage certificate a.jpg", accent: "#ff4d5e" },
+  "nts-roll-number-slip-check": { file: "File:Smiling Student Working on Assignments at Desk.jpg", accent: "#5aa2ff" },
+  "ocas-punjab-college-admission-online": { file: "File:Aitchison Old building side.jpg", accent: "#8b3dff" },
+  "fbr-iris-registration-online": { file: "File:Man vult belastingaangiftebiljet in, nrs. 8, 9 tellende vingers, nr. 10, 11, Bestanddeelnr 918-0850.jpg", accent: "#5aa2ff" },
+  "nicop-card-online-apply": { file: "File:Heathrow Terminal 5 ePassport gates.jpg", accent: "#25d366" },
+  "oec-overseas-employment-online-apply": { file: "File:Airplane taking off at Zurich Airport (53076971424).jpg", accent: "#ffc83d" },
+  "akhuwat-loan-apply-online": { file: "File:Seamstress at work (Unsplash).jpg", accent: "#25d366" },
+  "send-money-to-pakistan-from-uae": { file: "File:Exchange Money Conversion to Foreign Currency.jpg", accent: "#ffc83d" },
+  "secp-company-registration-online": { file: "File:Ledger.png", accent: "#8b3dff" },
+  "ptv-sports-live-streaming-apps": { file: "File:Gaddafi Stadium during PSL 2026.jpg", accent: "#ff4d5e" },
+  "matric-result-check-bise-online": { file: "File:Exam Hall.jpeg", accent: "#ffc83d" },
+  "pakistan-passport-online-apply": { file: "File:Four Different Passports.jpg", accent: "#ffc83d" },
+  "mobile-phone-tax-check-imei-dirbs": { file: "File:Mobile phone IMEI.jpg", accent: "#5aa2ff" },
+
+  /* Dev/security cluster: dark code/server imagery with accents that match the
+     existing engineering palette. */
+  "wordpress-site-keeps-getting-hacked-hardening": { file: "File:Cable racks at grid computing center, Fermilab with blue lights.jpg", accent: "#ff4d5e" },
+  "error-establishing-database-connection-fix": { file: "File:Terminal Running Top on macOS Sonoma.png", accent: "#25d366" },
+  "white-screen-of-death-php-error-fix": { file: "File:PHP Code (49919079151).jpg", accent: "#5aa2ff" },
+  "internal-server-error-500-fix": { file: "File:Safari 17 on macOS Monterey.png", accent: "#ffc83d" },
+  "html-template-to-live-website": { file: "File:Spokes America Planning a Website.png", accent: "#8b3dff" }
 };
 
 /* ---- licenses we accept for photos ---- */
@@ -194,14 +226,21 @@ function photoCard(raw, out, accent) {
   let ok = 0, fail = 0;
   const photosOnly = process.argv.includes("--photos-only");
   const logosOnly = process.argv.includes("--logos-only");
+  const force = process.argv.includes("--force");
+  /* --only=a,b : restrict the run to these slugs (existing files are still
+     skipped unless --force is passed, so this never rewrites published heroes). */
+  const onlyArg = (process.argv.find(a => a.startsWith("--only=")) || "").slice(7);
+  const only = onlyArg ? new Set(onlyArg.split(",").map(s => s.trim()).filter(Boolean)) : null;
   for (const [slug, spec] of Object.entries(LOGOS)) {
     if (photosOnly) break;
+    if (only && !only.has(slug)) continue;
     try {
+      const out = path.join(OUT, "blog-" + slug + ".webp");
+      if (!force && fs.existsSync(out)) { console.log(`SKIP ${slug} (exists)`); continue; }
       const ii = await resolveFile(spec.host, spec.file);
       if (!ii) throw new Error("file not found");
       const raw = path.join(TMP, slug + ".logo");
       await download((ii.thumburl || ii.url).split("?")[0], raw);
-      const out = path.join(OUT, "blog-" + slug + ".webp");
       logoCard(raw, out, spec.accent, spec.trimWhite);
       variants(out, "logo");
       const md = ii.extmetadata || {};
@@ -221,7 +260,11 @@ function photoCard(raw, out, accent) {
 
   for (const [slug, spec] of Object.entries(PHOTOS)) {
     if (logosOnly) break;
+    if (only && !only.has(slug)) continue;
     try {
+      const out = path.join(OUT, "blog-" + slug + ".webp");
+      /* Never touch an existing hero: skip unless the caller forces a rebuild. */
+      if (!force && fs.existsSync(out)) { console.log(`SKIP ${slug} (exists)`); continue; }
       let win;
       if (spec.file) {
         const ii = await resolveFile("commons", spec.file);
@@ -233,7 +276,6 @@ function photoCard(raw, out, accent) {
       if (!win) throw new Error("no licensed photo");
       const raw = path.join(TMP, slug + ".src");
       await download((win.ii.thumburl || win.ii.url).split("?")[0], raw);
-      const out = path.join(OUT, "blog-" + slug + ".webp");
       photoCard(raw, out, spec.accent);
       variants(out, "photo");
       const md = win.md || {};

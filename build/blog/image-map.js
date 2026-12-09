@@ -1,0 +1,143 @@
+"use strict";
+/* Topic cover for every blog article. One cover per topic so the blog reads as
+   a designed system instead of a mix of unrelated stock images. */
+module.exports = {
+  /* bills & documents */
+  "domicile-certificate-check-online-punjab": "certificates",
+  "driving-licence-check-online-punjab": "documents-id",
+  "electricity-bill-check-online-pakistan": "utility-bills",
+  "fbr-tax-return-check-online-2026": "tax-fbr",
+  "nadra-cnic-status-check-online": "documents-id",
+  "passport-tracking-online-pakistan": "documents-id",
+  "ptcl-internet-bill-check-online": "utility-bills",
+  "sui-gas-bill-check-online": "utility-bills",
+  /* BISP & Ehsaas */
+  "benazir-income-support-payment-check": "bisp-payment",
+  "benazir-nashonuma-program-check": "edu-stipend",
+  "benazir-taleemi-wazaif-check-online": "edu-stipend",
+  "bisp-13500-qist-status-check": "bisp-payment",
+  "bisp-8171-check-online-cnic": "bisp-payment",
+  "bisp-complaint-helpline-0800-26477": "bisp-registration",
+  "bisp-eligibility-check-2026": "bisp-registration",
+  "bisp-new-qist-november-2026": "bisp-payment",
+  "bisp-registration-online-2026": "bisp-registration",
+  "ehsaas-program-check-online": "gov-welfare",
+  /* business software */
+  "erp-software-small-business-pakistan-2026": "erp",
+  "outlook-not-working-fixes-outage-status": "email",
+  "pos-software-price-pakistan-2026": "pos",
+  "property-dealer-website-pakistan-2026": "property",
+  "restaurant-ordering-pos-system-pakistan-2026": "pos",
+  "school-management-software-pakistan-2026": "school-soft",
+  "travel-agency-website-pakistan-2026": "travel",
+  /* citizen services */
+  "matric-result-check-bise-online": "certificates",
+  "nadra-marriage-certificate-registration": "certificates",
+  "nicop-card-online-apply": "documents-id",
+  "nts-roll-number-slip-check": "documents-id",
+  "ocas-punjab-college-admission-online": "edu-stipend",
+  "pakistan-passport-online-apply": "documents-id",
+  "police-character-certificate-punjab-online": "certificates",
+  "punjab-land-record-fard-online-check": "property",
+  "vehicle-registration-check-punjab-mtmis": "vehicle",
+  /* construction */
+  "building-material-calculator-guide": "construction",
+  "building-material-cost-dubai-sharjah-2026": "construction",
+  "house-construction-cost-lahore-karachi-2026": "construction",
+  /* domain & hosting */
+  "domain-vs-hosting-explained": "hosting",
+  "free-domain-name-guide": "hosting",
+  "free-hosting-static-website": "hosting",
+  "free-ssl-certificate-guide": "security",
+  "free-website-for-small-business-pakistan": "crm-web",
+  "how-to-host-website-free-pakistan": "hosting",
+  /* govt schemes */
+  "benazir-hunar-program-check": "hunar-skills",
+  "cm-punjab-solar-panel-scheme-check": "gov-solar",
+  "himmat-card-check-online-2026": "gov-welfare",
+  "kisan-card-check-online-punjab": "gov-farmer",
+  "punjab-laptop-scheme-check-2026": "gov-laptop",
+  "punjab-sehat-card-check-online": "gov-welfare",
+  /* money & jobs */
+  "akhuwat-loan-apply-online": "finance",
+  "fbr-iris-registration-online": "tax-fbr",
+  "oec-overseas-employment-online-apply": "jobs",
+  "secp-company-registration-online": "company",
+  "send-money-to-pakistan-from-uae": "finance",
+  /* pakistan tools */
+  "compress-image-to-50kb-pakistan": "pdf-tools",
+  "pakistan-bmi-calculator-guide": "calculators",
+  "pakistan-freelancer-tax-guide": "tax-fbr",
+  "pakistan-salary-tax-calculator-guide": "calculators",
+  "pakistan-zakat-calculator-guide": "calculators",
+  "pdf-tools-for-pakistani-students": "pdf-tools",
+  /* SIM & telecom */
+  "jazz-sim-number-check-code": "sim-network",
+  "mobile-balance-data-check-codes-pakistan": "mobile-codes",
+  "sim-owner-details-check-cnic-pakistan": "sim-network",
+  "telenor-sim-number-check-code": "sim-network",
+  "ufone-sim-number-check-code": "sim-network",
+  "zong-sim-number-check-code": "sim-network",
+  /* sports & apps */
+  "ptv-sports-live-streaming-apps": "sports",
+  /* telecom & mobile */
+  "mobile-phone-tax-check-imei-dirbs": "mobile-tax",
+  /* trending 2026 */
+  "cm-punjab-apna-ghar-scheme-2026": "gov-housing",
+  "cm-punjab-youth-loan-scheme-2026": "gov-youth-loan",
+  "maryam-nawaz-10000-scheme-check-online-2026": "gov-scheme",
+  "nigehban-ramadan-package-2026-registration": "gov-scheme",
+  "pm-fuel-relief-scheme-2026-registration": "fuel",
+  "punjab-laptop-scheme-2026-eligibility": "gov-laptop",
+  "punjab-sehat-card-check-eligibility-2026": "gov-welfare",
+  /* UAE VAT */
+  "remove-vat-from-price-uae": "uae-vat",
+  "uae-tax-invoice-requirements": "uae-vat",
+  "uae-vat-calculator-guide": "uae-vat",
+  "uae-vat-rates-2026": "uae-vat",
+  "uae-vat-registration-threshold-small-business": "uae-vat",
+  "uae-vat-return-filing-common-mistakes": "uae-vat",
+  "vat-inclusive-vs-vat-exclusive-uae": "uae-vat",
+  /* web & hosting */
+  "free-vs-paid-hosting-pakistan-2026": "hosting",
+  "freelancer-portfolio-website-pakistan-2026": "crm-web",
+  /* website recovery */
+  "hacked-website-recovery-pakistan": "security",
+  "seo-spam-injection-google-rankings": "security",
+  "wordpress-malware-removal-cleanup": "security",
+  /* real estate digital growth */
+  "real-estate-website-no-calls-lead-pipeline-pakistan": "property",
+  "property-website-riyadh-conversion": "property",
+  "virtual-tour-3d-property-saudi-pakistan": "property",
+  "property-crm-72-hour-follow-up-rules": "crm-web",
+  "overseas-pakistani-property-investor-portal": "property",
+  "builder-construction-company-website-leads": "construction",
+  /* travel & booking systems */
+  "travel-agency-whatsapp-hidden-costs": "travel",
+  "flight-api-integration-travel-agency-pakistan": "travel",
+  "umrah-booking-portal-packages-payments-visa": "travel",
+  "b2b-hotel-portal-wholesale-bed-bank-travel": "crm-web",
+  "travel-website-google-discover-rank-fixes": "crm-web",
+  "visa-assistance-online-tracking-pakistan": "travel",
+  /* retail, e-commerce & erp */
+  "excel-register-to-erp-inventory-pakistan": "erp",
+  "multi-branch-pos-one-dashboard-retail": "pos",
+  "pakistan-ecommerce-store-pre-ad-stack": "crm-web",
+  "pharmacy-herbal-store-software-batch-expiry": "pos",
+  "fbr-compliant-invoicing-small-shops-2026": "tax-fbr",
+  "whatsapp-cod-checkout-pakistan-stores": "automation",
+  /* ai agents & automation */
+  "whatsapp-business-ai-jobs-automation-pakistan": "automation",
+  "ai-lead-qualification-stop-repeated-questions": "ai",
+  "automation-roi-7-workflows-pay-first": "automation",
+  "ai-support-agent-vs-night-shift-math": "ai",
+  "ai-voice-agents-booking-followup-recovery": "ai",
+  "manual-to-automated-30-day-migration-plan": "automation",
+  /* web, seo & ads strategy */
+  "facebook-ads-not-a-strategy-3-channels": "crm-web",
+  "why-ranking-beats-running-ads-forever": "crm-web",
+  "slow-website-conversion-tax-4g-pakistan": "security",
+  "free-ranking-lever-local-seo-ignored": "crm-web",
+  "measure-roi-track-every-rupee": "finance",
+  "cheap-website-trap-5000-rupee": "crm-web"
+};

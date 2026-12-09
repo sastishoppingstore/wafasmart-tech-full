@@ -1,0 +1,165 @@
+2026-11-24 17:13:58,985 - INFO - ============================================================
+2026-11-24 17:13:58,985 - INFO - 🚀 Wafa Smart Tech - SEO Automation Engine Starting
+2026-11-24 17:13:58,985 - INFO - ============================================================
+2026-11-24 17:13:58,986 - INFO - 🔍 Checking Pinterest API scopes...
+2026-11-24 17:13:59,413 - INFO - Pinterest scopes: []
+2026-11-24 17:13:59,414 - WARNING - ⚠️ Pinterest 'pins:write' scope NOT available. Current scopes: 
+2026-11-24 17:13:59,415 - WARNING -    Pins will be queued to pinterest_ready_queue.json for later upload
+2026-11-24 17:13:59,415 - INFO - 📝 Generating 10 unique SEO-optimized articles...
+2026-11-24 17:13:59,415 - INFO - ✅ Generated 10 articles
+2026-11-24 17:13:59,415 - INFO - 
+============================================================
+2026-11-24 17:13:59,415 - INFO - 📄 Processing Article 1/10: Why Real Estate Agencies in Pakistan & GCC Need Custom Property Portals in 2025
+2026-11-24 17:13:59,415 - INFO - ============================================================
+2026-11-24 17:13:59,416 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:13:59,911 - INFO - ✅ Dev.to: Published - https://dev.to/sasti_shopping_624ee6064a/why-real-estate-agencies-in-pakistan-gcc-need-custom-property-portals-in-2025-3a9h
+2026-11-24 17:14:14,913 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:14:15,347 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:14:30,349 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:14:30,350 - INFO - 📌 Pinterest: Queued - Why Real Estate Agencies in Pakistan & GCC Need Custom Property Portals in 2025
+2026-11-24 17:14:45,350 - INFO - 
+============================================================
+2026-11-24 17:14:45,351 - INFO - 📄 Processing Article 2/10: Travel Agency Booking Portals: Building Scalable B2B/B2C Platforms for the Modern Traveler
+2026-11-24 17:14:45,351 - INFO - ============================================================
+2026-11-24 17:14:45,351 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:14:45,723 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:15:00,725 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:15:01,014 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:15:16,017 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:15:16,017 - INFO - 📌 Pinterest: Queued - Travel Agency Booking Portals: Building Scalable B2B/B2C Platforms for the Modern Traveler
+2026-11-24 17:15:31,018 - INFO - 
+============================================================
+2026-11-24 17:15:31,018 - INFO - 📄 Processing Article 3/10: Retail ERP & POS Software: Why Off-the-Shelf Solutions Fail Growing Businesses in MENA
+2026-11-24 17:15:31,018 - INFO - ============================================================
+2026-11-24 17:15:31,018 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:15:31,325 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:15:46,326 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:15:46,585 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:16:01,587 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:16:01,588 - INFO - 📌 Pinterest: Queued - Retail ERP & POS Software: Why Off-the-Shelf Solutions Fail Growing Businesses in MENA
+2026-11-24 17:16:16,589 - INFO - 
+============================================================
+2026-11-24 17:16:16,589 - INFO - 📄 Processing Article 4/10: Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-24 17:16:16,589 - INFO - ============================================================
+2026-11-24 17:16:16,589 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:16:16,903 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:16:31,905 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:16:32,206 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:16:47,208 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:16:47,211 - INFO - 📌 Pinterest: Queued - Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-24 17:17:02,211 - INFO - 
+============================================================
+2026-11-24 17:17:02,211 - INFO - 📄 Processing Article 5/10: WhatsApp AI Chatbots for Business: Automating Sales & Support in Pakistan & UAE
+2026-11-24 17:17:02,212 - INFO - ============================================================
+2026-11-24 17:17:02,212 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:17:02,564 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:17:17,566 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:17:17,822 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:17:32,824 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:17:32,826 - INFO - 📌 Pinterest: Queued - WhatsApp AI Chatbots for Business: Automating Sales & Support in Pakistan & UAE
+2026-11-24 17:17:47,826 - INFO - 
+============================================================
+2026-11-24 17:17:47,826 - INFO - 📄 Processing Article 6/10: Local SEO Mastery: Dominating Google Maps & Search for Service Businesses in Karachi, Dubai & Riyadh
+2026-11-24 17:17:47,826 - INFO - ============================================================
+2026-11-24 17:17:47,827 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:17:48,311 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:18:03,313 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:18:03,575 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:18:18,577 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:18:18,578 - INFO - 📌 Pinterest: Queued - Local SEO Mastery: Dominating Google Maps & Search for Service Businesses in Karachi, Dubai & Riyadh
+2026-11-24 17:18:33,579 - INFO - 
+============================================================
+2026-11-24 17:18:33,579 - INFO - 📄 Processing Article 7/10: Cloud Hosting Decoded: Choosing the Right Infrastructure for High-Traffic Business Applications
+2026-11-24 17:18:33,580 - INFO - ============================================================
+2026-11-24 17:18:33,580 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:18:33,901 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:18:48,903 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:18:49,319 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:19:04,321 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:19:04,322 - INFO - 📌 Pinterest: Queued - Cloud Hosting Decoded: Choosing the Right Infrastructure for High-Traffic Business Applications
+2026-11-24 17:19:19,322 - INFO - 
+============================================================
+2026-11-24 17:19:19,322 - INFO - 📄 Processing Article 8/10: Multi-Vendor Marketplace Development: Building the Next Daraz or Noon for Your Niche
+2026-11-24 17:19:19,323 - INFO - ============================================================
+2026-11-24 17:19:19,323 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:19:19,633 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:19:34,635 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:19:34,926 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:19:49,928 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:19:49,929 - INFO - 📌 Pinterest: Queued - Multi-Vendor Marketplace Development: Building the Next Daraz or Noon for Your Niche
+2026-11-24 17:20:04,930 - INFO - 
+============================================================
+2026-11-24 17:20:04,930 - INFO - 📄 Processing Article 9/10: Digital Transformation for SMEs: From Legacy Systems to Integrated Digital Ecosystems
+2026-11-24 17:20:04,931 - INFO - ============================================================
+2026-11-24 17:20:04,931 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:20:05,268 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:20:20,270 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:20:20,528 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:20:35,530 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:20:35,531 - INFO - 📌 Pinterest: Queued - Digital Transformation for SMEs: From Legacy Systems to Integrated Digital Ecosystems
+2026-11-24 17:20:50,531 - INFO - 
+============================================================
+2026-11-24 17:20:50,531 - INFO - 📄 Processing Article 10/10: AI Agents in Business: Practical Use Cases Beyond Chatbots for Pakistani & GCC Enterprises
+2026-11-24 17:20:50,531 - INFO - ============================================================
+2026-11-24 17:20:50,532 - INFO - 📤 Publishing to Dev.to...
+2026-11-24 17:20:50,847 - ERROR - ❌ Dev.to: HTTP 422: {"error":"Canonical url has already been taken. Email support@dev.to for further details.","status":422}
+2026-11-24 17:21:05,850 - INFO - 📤 Publishing to Tumblr...
+2026-11-24 17:21:06,104 - ERROR - ❌ Tumblr: HTTP 401: {"meta":{"status":401,"msg":"Unauthorized"},"errors":[{"title":"Unauthorized","code":1016,"detail":"Unable to authorize"}],"response":[]}
+2026-11-24 17:21:21,106 - INFO - 📤 Queueing for Pinterest...
+2026-11-24 17:21:21,107 - INFO - 📌 Pinterest: Queued - AI Agents in Business: Practical Use Cases Beyond Chatbots for Pakistani & GCC Enterprises
+2026-11-24 17:21:36,107 - INFO - 
+============================================================
+2026-11-24 17:21:36,107 - INFO - 📊 EXECUTION SUMMARY
+2026-11-24 17:21:36,107 - INFO - ============================================================
+2026-11-24 17:21:36,107 - INFO - DEVTO: 1/10 successful
+2026-11-24 17:21:36,108 - INFO - TUMBLR: 0/10 successful
+2026-11-24 17:21:36,108 - INFO - PINTEREST: 0/10 successful
+2026-11-24 17:21:36,108 - INFO - 
+📋 Full log saved to: published_backlinks_log.csv
+2026-11-24 17:21:36,108 - INFO - 📌 Pinterest queue saved to: pinterest_ready_queue.json
+2026-11-24 17:21:36,108 - INFO - 
+🔗 LIVE BACKLINK URLS:
+2026-11-24 17:21:36,108 - INFO -   [DEVTO] https://dev.to/sasti_shopping_624ee6064a/why-real-estate-agencies-in-pakistan-gcc-need-custom-property-portals-in-2025-3a9h
+2026-11-24 17:21:36,108 - INFO - 
+✅ Automation complete!
+2026-11-26 08:36:32,633 - INFO - ==================================================
+Publishing [2/10] Travel Agency Booking Portals: Building Scalable B2B/B2C Platforms for the Modern Traveler
+2026-11-26 08:36:33,111 - INFO -   ✅ LIVE: https://dev.to/sasti_shopping_624ee6064a/travel-agency-booking-portals-building-scalable-b2bb2c-platforms-for-the-modern-traveler-1952
+2026-11-26 08:36:48,111 - INFO - ==================================================
+Publishing [3/10] Retail ERP & POS Software: Why Off-the-Shelf Solutions Fail Growing Businesses in MENA
+2026-11-26 08:36:48,623 - INFO -   ✅ LIVE: https://dev.to/sasti_shopping_624ee6064a/retail-erp-pos-software-why-off-the-shelf-solutions-fail-growing-businesses-in-mena-840
+2026-11-26 08:37:03,623 - INFO - ==================================================
+Publishing [4/10] Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-26 08:37:03,871 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:37:18,871 - INFO - ==================================================
+Publishing [5/10] WhatsApp AI Chatbots for Business: Automating Sales & Support in Pakistan & UAE
+2026-11-26 08:37:19,130 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:37:34,131 - INFO - ==================================================
+Publishing [6/10] Local SEO Mastery: Dominating Google Maps & Search for Service Businesses in Karachi, Dubai & Riyadh
+2026-11-26 08:37:34,377 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:37:49,377 - INFO - ==================================================
+Publishing [7/10] Cloud Hosting Decoded: Choosing the Right Infrastructure for High-Traffic Business Applications
+2026-11-26 08:37:49,820 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:38:04,820 - INFO - ==================================================
+Publishing [8/10] Multi-Vendor Marketplace Development: Building the Next Daraz or Noon for Your Niche
+2026-11-26 08:38:05,100 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:38:20,100 - INFO - ==================================================
+Publishing [9/10] Digital Transformation for SMEs: From Legacy Systems to Integrated Digital Ecosystems
+2026-11-26 08:38:20,367 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:38:35,367 - INFO - ==================================================
+Publishing [10/10] AI Agents in Business: Practical Use Cases Beyond Chatbots for Pakistani & GCC Enterprises
+2026-11-26 08:38:35,655 - ERROR -   ❌ HTTP 401: {"error":"unauthorized","status":401}
+2026-11-26 08:38:35,655 - INFO - Done. See published_backlinks_log.csv
+2026-11-26 08:51:17,045 - INFO - Daily publisher started. Live so far: [1, 2, 3]
+2026-11-26 08:51:17,045 - INFO - [4/10] Trying: Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-26 08:51:17,305 - WARNING -   ⏳ daily limit hit (401) — stopping this wave, retrying in 8h
+2026-11-26 08:51:17,305 - INFO - Wave done. 0/10 live total, 7 pending.
+2026-11-26 08:51:17,305 - INFO - Sleeping 8h until next wave...
+2026-11-26 16:51:17,445 - INFO - [4/10] Trying: Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-26 16:51:18,795 - WARNING -   ⏳ daily limit hit (401) — stopping this wave, retrying in 8h
+2026-11-26 16:51:18,796 - INFO - Wave done. 0/10 live total, 7 pending.
+2026-11-26 16:51:18,796 - INFO - Sleeping 8h until next wave...
+2026-11-27 00:51:18,941 - INFO - [4/10] Trying: Custom E-commerce vs Social Media Shops: The ROI Reality Check for 2025
+2026-11-27 00:51:20,201 - WARNING -   ⏳ daily limit hit (401) — stopping this wave, retrying in 8h
+2026-11-27 00:51:20,201 - INFO - Wave done. 0/10 live total, 7 pending.
+2026-11-27 00:51:20,202 - INFO - Sleeping 8h until next wave...

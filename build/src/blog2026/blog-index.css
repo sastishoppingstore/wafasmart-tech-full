@@ -1,0 +1,137 @@
+/* ============================================================
+   WAFA SMART TECH — BLOG INDEX stylesheet (2026 redesign)
+   Index-only rules. Article pages never load this file, and the
+   article stylesheet (/assets/css/blog-themes.css) is never linked
+   from the index, so nothing here can leak into a guide page.
+   Topic accents repeat the same colours as blog-themes.css so the
+   index and its articles feel connected.
+   ============================================================ */
+
+/* ---------- topic accents (mirrors build/src/blog-themes.css) ---------- */
+.bi{
+  --biA:#438BFF;--biA2:#a9c6ff;--biTint:rgba(67,139,255,.10);--biLine:rgba(67,139,255,.30);
+}
+.bi[data-topic="gov"]{--biA:#34c07b;--biA2:#8bf0b6;--biTint:rgba(52,192,123,.10);--biLine:rgba(52,192,123,.30)}
+.bi[data-topic="property"]{--biA:#9dbb3f;--biA2:#cfe28a;--biTint:rgba(157,187,63,.10);--biLine:rgba(157,187,63,.30)}
+.bi[data-topic="identity"]{--biA:#20b8a8;--biA2:#84eadf;--biTint:rgba(32,184,168,.10);--biLine:rgba(32,184,168,.30)}
+.bi[data-topic="transport"]{--biA:#f0a531;--biA2:#ffd08a;--biTint:rgba(240,165,49,.10);--biLine:rgba(240,165,49,.30)}
+.bi[data-topic="education"]{--biA:#9b6bff;--biA2:#cdb2ff;--biTint:rgba(155,107,255,.10);--biLine:rgba(155,107,255,.30)}
+.bi[data-topic="jobs"]{--biA:#4c8dff;--biA2:#ffd166;--biTint:rgba(76,141,255,.10);--biLine:rgba(76,141,255,.30)}
+.bi[data-topic="tax"]{--biA:#3f7be0;--biA2:#9dc0ff;--biTint:rgba(63,123,224,.10);--biLine:rgba(63,123,224,.30)}
+.bi[data-topic="telecom"]{--biA:#22c3e6;--biA2:#9aeaf9;--biTint:rgba(34,195,230,.10);--biLine:rgba(34,195,230,.30)}
+.bi[data-topic="money"]{--biA:#2ed09a;--biA2:#ffd166;--biTint:rgba(46,208,154,.10);--biLine:rgba(46,208,154,.30)}
+.bi[data-topic="sports"]{--biA:#ffb020;--biA2:#8cf0a8;--biTint:rgba(255,176,32,.10);--biLine:rgba(255,176,32,.32)}
+.bi[data-topic="security"]{--biA:#ff5f6d;--biA2:#ffb3a8;--biTint:rgba(255,95,109,.10);--biLine:rgba(255,95,109,.30)}
+.bi[data-topic="code"]{--biA:#7c8cff;--biA2:#b6f06a;--biTint:rgba(124,140,255,.10);--biLine:rgba(124,140,255,.30)}
+/* un-themed clusters keep the home accent pair */
+.bi[data-topic="software"],.bi[data-topic="web"]{--biA:#825BFF;--biA2:#cdb2ff;--biTint:rgba(130,91,255,.10);--biLine:rgba(130,91,255,.30)}
+.bi[data-topic="build"]{--biA:#F2C879;--biA2:#ffe3ab;--biTint:rgba(242,200,121,.10);--biLine:rgba(242,200,121,.30)}
+
+/* ---------- hero band ---------- */
+.bi-hero{position:relative;padding:clamp(34px,5vw,64px) 0 clamp(22px,3vw,34px);text-align:center}
+.bi-hero h1{font-size:clamp(1.95rem,4.4vw,3.4rem);letter-spacing:-.035em;margin-top:16px;max-width:22ch;margin-inline:auto}
+.bi-lead{margin:16px auto 0;max-width:660px;color:var(--txt2);font-size:clamp(.98rem,1.4vw,1.1rem);line-height:1.7}
+.bi-stats{display:flex;flex-wrap:wrap;gap:8px 10px;justify-content:center;margin:22px auto 0;padding:0;list-style:none}
+.bi-stats li{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt2)}
+.bi-stats li b{color:var(--cyan);font-weight:700}
+.bi-stats li svg{width:14px;height:14px;color:var(--cyan)}
+
+/* ---------- search + topic chips ---------- */
+.bi-tools{position:relative;z-index:20;margin:26px auto 0;max-width:900px}
+.bi-search{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:14px;border:1px solid var(--border2);background:linear-gradient(160deg,rgba(17,27,48,.92),rgba(9,15,30,.9));box-shadow:0 18px 44px rgba(2,6,18,.45);transition:border-color .25s,box-shadow .25s}
+.bi-search:focus-within{border-color:rgba(37,230,213,.6);box-shadow:0 0 0 3px rgba(37,230,213,.14),0 18px 44px rgba(2,6,18,.5)}
+.bi-search .si{flex:0 0 auto;display:grid;place-items:center;width:22px;height:22px;color:var(--cyan)}
+.bi-search .si svg{width:19px;height:19px}
+.bi-search input{flex:1;min-width:0;border:0;background:transparent;color:var(--txt);font-family:inherit;font-size:1rem;line-height:1.4;padding:8px 0}
+.bi-search input::placeholder{color:#8b9ab6}
+.bi-search input:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:8px}
+.bi-clear{flex:0 0 auto;display:none;align-items:center;gap:6px;height:38px;padding:0 12px;border-radius:10px;border:1px solid var(--border2);background:rgba(255,255,255,.04);color:var(--txt2);font-size:.78rem;font-weight:700}
+.bi-clear:hover{border-color:var(--cyan);color:var(--cyan)}
+.js .bi-search.has-val .bi-clear{display:inline-flex}
+.bi-count{margin:12px 2px 0;text-align:start;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--txt3);min-height:1.2em}
+.js .bi-count{display:block}
+.bi-count[hidden]{display:none}
+.bi-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px auto 0;padding:0;border:0}
+.bi-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid var(--biLine,var(--border2));background:var(--biTint,rgba(255,255,255,.03));color:var(--txt2);font-size:.79rem;font-weight:700;letter-spacing:.01em;transition:border-color .2s,color .2s,background .2s,transform .2s var(--ease)}
+.bi-chip .dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--biA,var(--cyan));box-shadow:0 0 10px var(--biA,var(--cyan))}
+.bi-chip em{font-family:var(--mono);font-style:normal;font-size:.66rem;letter-spacing:.06em;color:var(--txt3)}
+.bi-chip:hover{transform:translateY(-2px);border-color:var(--biA,var(--cyan));color:#fff}
+.bi-chip.on{background:linear-gradient(120deg,var(--biA,var(--cyan)),rgba(67,139,255,.85));border-color:transparent;color:#06121f}
+.bi-chip.on em{color:rgba(6,18,31,.72)}
+.bi-chip.on .dot{background:#06121f;box-shadow:none}
+
+/* no-JS: the chips are plain links, so they must never look "active" */
+.bi-chips a.bi-chip{cursor:pointer}
+html:not(.js) .bi-chip.on{background:rgba(255,255,255,.03);border-color:var(--biLine,var(--border2));color:var(--txt2)}
+html:not(.js) .bi-chip.on em{color:var(--txt3)}
+html:not(.js) .bi-chip.on .dot{background:var(--biA,var(--cyan));box-shadow:0 0 10px var(--biA,var(--cyan))}
+
+/* ---------- group heads ---------- */
+.bi-ghead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.bi-ghead h2{font-size:clamp(1.28rem,2.4vw,1.9rem);margin-top:8px}
+.bi-ghead .w-kicker{color:var(--biA2);margin-bottom:0}
+.bi-ghead .w-kicker::before{background:var(--biA);box-shadow:0 0 12px var(--biA)}
+.bi-gcount{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);white-space:nowrap}
+.bi-gcount .dot{width:8px;height:8px;border-radius:50%;background:var(--biA);box-shadow:0 0 10px var(--biA)}
+
+/* ---------- topic cards ---------- */
+.bi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bi-card{position:relative;display:flex;flex-direction:column;border-radius:19px;border:1px solid var(--border);background:linear-gradient(168deg,rgba(21,34,57,.9),rgba(8,14,28,.92));overflow:hidden;transform-style:preserve-3d;transition:transform .38s var(--ease),border-color .3s,box-shadow .38s;box-shadow:0 18px 40px rgba(2,6,18,.4)}
+.bi-card:hover,.bi-card:focus-visible{border-color:var(--biLine);box-shadow:0 30px 66px rgba(2,6,18,.58)}
+.js .bi-card:hover{transform:translateY(-7px)}
+html:not(.js) .bi-card:hover{transform:translateY(-5px)}
+.bi-media{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#0a1120}
+.bi-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.bi-card:hover .bi-media img{transform:scale(1.05)}
+.bi-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,22,.05) 42%,rgba(9,15,30,.72) 88%,rgba(9,15,30,.95));box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.bi-ribbon{position:absolute;z-index:2;left:12px;top:12px;display:inline-flex;align-items:center;gap:7px;max-width:calc(100% - 24px);padding:5px 11px;border-radius:999px;border:1px solid var(--biLine);background:rgba(7,11,22,.82);color:var(--biA2);font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.bi-ribbon .dot{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:var(--biA);box-shadow:0 0 10px var(--biA)}
+.bi-body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1;transform:translateZ(14px)}
+.bi-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--mono);font-size:.6rem;letter-spacing:.09em;text-transform:uppercase;color:var(--txt3)}
+.bi-meta .read{display:inline-flex;align-items:center;gap:6px;color:var(--biA2)}
+.bi-meta .read svg{width:13px;height:13px}
+.bi-title{font-size:1.01rem;line-height:1.3;letter-spacing:-.02em;color:var(--txt);font-weight:700}
+.bi-sum{font-size:.8rem;line-height:1.6;color:var(--txt2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bi-go{margin-top:auto;padding-top:6px;display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--biA2)}
+.bi-go svg{width:14px;height:14px;transition:transform .25s}
+.bi-card:hover .bi-go svg{transform:translateX(4px)}
+[dir="rtl"] .bi-card:hover .bi-go svg{transform:scaleX(-1) translateX(4px)}
+[dir="rtl"] .bi-ribbon{left:auto;right:12px}
+
+/* ---------- search results panel (JS only) ---------- */
+.bi-hits{margin-bottom:clamp(30px,4vw,52px)}
+.bi-hits[hidden]{display:none}
+.bi-empty{margin:0;padding:26px 22px;border-radius:16px;border:1px dashed var(--border2);background:rgba(255,255,255,.025);color:var(--txt2);font-size:.92rem;text-align:center}
+.bi-empty b{color:var(--txt)}
+
+/* ---------- hidden states: JS-gated so no-JS shows every guide ---------- */
+.js .bi-group[hidden],.js .bi-card[hidden],.js #bi-latest[hidden]{display:none}
+
+/* ---------- measured group skipping (heights from the previous build) ---------- */
+.bi-group[data-cv]{content-visibility:auto;contain-intrinsic-size:auto var(--ci-h,700px)}
+
+/* ---------- footer CTA ---------- */
+.bi-footcta{text-align:center}
+.bi-footcta p{margin:14px auto 0;max-width:620px;color:var(--txt2);font-size:.98rem}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){.bi-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:980px){.bi-ghead{align-items:flex-start}}
+@media(max-width:620px){
+  .bi-grid{grid-template-columns:1fr;gap:14px}
+  .bi-hero h1{max-width:none}
+  .bi-lead{font-size:.98rem}
+  .bi-search{padding:6px 6px 6px 12px;gap:8px}
+  .bi-search input{font-size:.95rem}
+  .bi-chip{padding:6px 11px;font-size:.74rem}
+  .bi-chip em{font-size:.6rem}
+  .bi-stats li{font-size:.62rem;padding:6px 11px}
+  .bi-title{font-size:.96rem}
+  .bi-sum{-webkit-line-clamp:2;font-size:.78rem}
+}
+@media(max-width:430px){
+  .bi-ghead{flex-direction:column;gap:6px}
+  .bi-ribbon{font-size:.53rem;padding:4px 9px;letter-spacing:.07em}
+  .bi-body{padding:14px 15px 16px}
+}
+@media print{.bi{background:none}}

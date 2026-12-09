@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brothers Law Company | Premier Legal Advocates & Consultants Pakistan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --emerald-deep: #06281e;
+      --emerald-mid: #0b4635;
+      --gold-bright: #f59e0b;
+      --gold-light: #fde68a;
+      --royal-teal: #0d9488;
+      --crimson-accent: #e11d48;
+      --indigo-accent: #4f46e5;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #041510;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-serif-law {
+      font-family: 'Cinzel', serif;
+    }
+
+    /* Animated Colorful Gradient Mesh Background */
+    .hero-mesh {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.28), transparent 40%),
+        radial-gradient(circle at 85% 25%, rgba(245, 158, 11, 0.25), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(79, 70, 229, 0.22), transparent 45%),
+        linear-gradient(135deg, #03140f 0%, #07291f 50%, #0c192c 100%);
+    }
+
+    /* 3D Box & Tilt Card System */
+    .perspective-wrap {
+      perspective: 1200px;
+    }
+
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+      box-shadow:
+        0 14px 0 rgba(2, 12, 9, 0.85),
+        0 24px 40px -12px rgba(0, 0, 0, 0.65);
+    }
+
+    .card-3d:hover {
+      transform: translateY(-10px) rotateX(4deg) rotateY(-4deg);
+      box-shadow:
+        0 22px 0 rgba(245, 158, 11, 0.35),
+        0 34px 55px -10px rgba(16, 185, 129, 0.35);
+    }
+
+    .card-3d-inner {
+      transform: translateZ(24px);
+    }
+
+    /* Floating Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-12px) rotate(1.5deg); }
+    }
+
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(10px) rotate(-1.5deg); }
+    }
+
+    .animate-float {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .animate-float-reverse {
+      animation: floatReverse 7s ease-in-out infinite;
+    }
+
+    /* Reveal on Scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Glass Effect */
+    .glass-box {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #03140f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #10b981, #f59e0b);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- =========================================================
+       SECTION 1: STICKY SMART HEADER & NAVIGATION
+  ========================================================== -->
+  <header class="sticky top-0 z-50 border-b border-emerald-500/20 bg-[#03140f]/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500 via-teal-500 to-amber-500 p-[2px] shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition">
+            <div class="w-full h-full bg-[#041b14] rounded-2xl flex items-center justify-center text-2xl">
+              ⚖️
+            </div>
+          </div>
+          <div>
+            <span class="font-serif-law text-lg sm:text-xl font-extrabold tracking-wide bg-gradient-to-r from-amber-300 via-white to-emerald-300 bg-clip-text text-transparent block leading-none">
+              BROTHERS LAW
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-emerald-300/90 font-semibold">
+              Company • Pakistan
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-200">
+          <a href="#about" class="hover:text-amber-400 transition">About</a>
+          <a href="#services" class="hover:text-amber-400 transition">Practice Areas</a>
+          <a href="#why-us" class="hover:text-amber-400 transition">Why Us</a>
+          <a href="#specialists" class="hover:text-amber-400 transition">Specialists</a>
+          <a href="#cases" class="hover:text-amber-400 transition">Case Wins</a>
+          <a href="#reviews" class="hover:text-amber-400 transition">Reviews</a>
+          <a href="#chambers" class="hover:text-amber-400 transition">Chambers</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="https://wa.me/923001234567" target="_blank" class="px-4 py-2.5 rounded-xl bg-emerald-600/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold hover:bg-emerald-600 hover:text-white transition">
+            WhatsApp Desk
+          </a>
+          <a href="#consultation" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 text-xs font-extrabold uppercase tracking-wider shadow-lg shadow-amber-500/30 hover:brightness-110 transition">
+            Book Consultation
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl glass-box text-amber-300" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-emerald-500/20 bg-[#041a13] px-5 py-5 space-y-3">
+      <a href="#about" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">About Firm</a>
+      <a href="#services" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">3D Practice Areas</a>
+      <a href="#why-us" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">Why Choose Us</a>
+      <a href="#specialists" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">Legal Specialists</a>
+      <a href="#reviews" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">Client Reviews</a>
+      <a href="#chambers" class="block py-2 text-slate-200 hover:text-amber-400 font-medium">Chambers & Locations</a>
+      <div class="pt-3 flex gap-3">
+        <a href="#consultation" class="flex-1 text-center py-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-extrabold text-sm">
+          Free Case Review
+        </a>
+        <a href="https://wa.me/923001234567" target="_blank" class="flex-1 text-center py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       SECTION 2: HERO SECTION WITH 3D LAYERED IMAGES & VISUALS
+  ========================================================== -->
+  <section id="home" class="hero-mesh relative pt-12 pb-20 lg:py-24 overflow-hidden">
+    <!-- Decorative Glowing Orbs -->
+    <div class="absolute -top-24 -left-24 w-80 h-80 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-32 -right-24 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-500/20 to-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            High Court & Supreme Court Advocates • Pakistan
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight">
+            Unshakable Justice.
+            <span class="block mt-2 bg-gradient-to-r from-amber-300 via-yellow-200 to-emerald-400 bg-clip-text text-transparent">
+              Fearless Advocacy.
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
+            <strong class="text-white">Brothers Law Company</strong> delivers strategic, result-driven legal representation across Pakistan in Civil Litigation, Corporate Law, Property Disputes, Criminal Defense, Family Law, and Overseas Pakistani Legal Affairs.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#consultation" class="px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 text-slate-950 font-extrabold text-sm uppercase tracking-wider shadow-xl shadow-amber-500/30 hover:-translate-y-1 transition">
+              Free Case Evaluation →
+            </a>
+            <a href="#services" class="px-7 py-4 rounded-2xl glass-box text-white font-bold text-sm hover:border-emerald-400/60 hover:-translate-y-1 transition">
+              Explore 3D Services
+            </a>
+          </div>
+
+          <!-- Quick Trust Badges -->
+          <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg">
+            <div class="p-3.5 rounded-2xl glass-box border-l-4 border-emerald-400">
+              <p class="text-xl sm:text-2xl font-extrabold text-white">18+</p>
+              <p class="text-xs text-slate-300">Years Experience</p>
+            </div>
+            <div class="p-3.5 rounded-2xl glass-box border-l-4 border-amber-400">
+              <p class="text-xl sm:text-2xl font-extrabold text-amber-300">2,400+</p>
+              <p class="text-xs text-slate-300">Cases Handled</p>
+            </div>
+            <div class="p-3.5 rounded-2xl glass-box border-l-4 border-cyan-400">
+              <p class="text-xl sm:text-2xl font-extrabold text-cyan-300">96%</p>
+              <p class="text-xs text-slate-300">Client Trust</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3D Multi-Image Visual Collage -->
+        <div class="lg:col-span-6 perspective-wrap">
+          <div class="relative mx-auto max-w-lg">
+            <!-- Main 3D Image Card -->
+            <div class="card-3d rounded-3xl overflow-hidden border-2 border-amber-400/40 bg-slate-900 relative">
+              <img
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80"
+                alt="Lady Justice and Gavel at Brothers Law Company"
+                class="w-full h-[380px] sm:h-[430px] object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#03140f] via-[#03140f]/30 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 p-4 rounded-2xl glass-box border border-amber-400/30">
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <span class="text-[11px] uppercase tracking-widest text-amber-300 font-bold">Licensed Bar Council Panel</span>
+                    <h3 class="text-base sm:text-lg font-bold text-white">Lahore • Islamabad • Karachi • Rawalpindi</h3>
+                  </div>
+                  <span class="px-3 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-extrabold text-xs">24/7 Urgent Bail</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Secondary Image Card Top-Left -->
+            <div class="hidden sm:block absolute -top-6 -left-8 w-44 rounded-2xl overflow-hidden border-2 border-emerald-400/60 shadow-2xl animate-float bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=500&q=80"
+                alt="Law Library"
+                class="w-full h-24 object-cover"
+              />
+              <div class="p-2.5 bg-[#06281e] text-xs font-bold text-emerald-200">
+                📚 Constitutional & Statutory Research
+              </div>
+            </div>
+
+            <!-- Floating Secondary Image Card Bottom-Right -->
+            <div class="hidden sm:block absolute -bottom-7 -right-6 w-52 rounded-2xl overflow-hidden border-2 border-amber-400/60 shadow-2xl animate-float-reverse bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=500&q=80"
+                alt="Corporate Legal Advisory"
+                class="w-full h-24 object-cover"
+              />
+              <div class="p-2.5 bg-[#1e1b4b] text-xs font-bold text-amber-200">
+                🤝 SECP, FBR & Corporate Deals
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: CREDIBILITY & CASE METRICS STRIP
+  ========================================================== -->
+  <section class="py-10 bg-gradient-to-r from-emerald-950 via-teal-950 to-indigo-950 border-y border-amber-400/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="card-3d rounded-2xl p-6 bg-gradient-to-br from-emerald-900/70 to-emerald-950 border border-emerald-400/30 text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-amber-300 counter" data-target="2450">0</div>
+          <p class="text-xs sm:text-sm text-emerald-100 mt-1 font-semibold">Successful Filings & Settlements</p>
+        </div>
+        <div class="card-3d rounded-2xl p-6 bg-gradient-to-br from-amber-900/50 to-slate-950 border border-amber-400/30 text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-300 counter" data-target="32">0</div>
+          <p class="text-xs sm:text-sm text-amber-100 mt-1 font-semibold">Senior Advocates & Legal Experts</p>
+        </div>
+        <div class="card-3d rounded-2xl p-6 bg-gradient-to-br from-indigo-900/60 to-slate-950 border border-indigo-400/30 text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-cyan-300 counter" data-target="480">0</div>
+          <p class="text-xs sm:text-sm text-indigo-100 mt-1 font-semibold">Corporate & Overseas Clients</p>
+        </div>
+        <div class="card-3d rounded-2xl p-6 bg-gradient-to-br from-rose-900/50 to-slate-950 border border-rose-400/30 text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-rose-300 counter" data-target="14">0</div>
+          <p class="text-xs sm:text-sm text-rose-100 mt-1 font-semibold">Cities Covered Across Pakistan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: ABOUT BROTHERS LAW COMPANY
+  ========================================================== -->
+  <section id="about" class="py-20 relative reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Image 3D Box -->
+        <div class="lg:col-span-5 perspective-wrap">
+          <div class="card-3d rounded-3xl overflow-hidden border-2 border-emerald-400/40 relative">
+            <img
+              src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"
+              alt="Managing Partners of Brothers Law Company"
+              class="w-full h-[420px] object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#03140f] via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#041d15]/90 border border-amber-400/30">
+              <p class="text-amber-300 font-bold text-sm">“Justice delayed is justice denied — we move with precision, ethics, and speed.”</p>
+              <p class="text-xs text-slate-300 mt-1">— Founding Partners, Brothers Law Company</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Text -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest">
+            About Our Firm
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+            Built on Brotherhood, Integrity &amp; Deep Command of Pakistani Law
+          </h2>
+          <p class="text-slate-300 leading-relaxed">
+            Founded by seasoned litigators and corporate legal advisors, <strong class="text-white">Brothers Law Company</strong> stands as a trusted legal shield for families, entrepreneurs, real estate developers, and overseas Pakistanis. From District &amp; Session Courts to High Courts and the Supreme Court of Pakistan, our chambers combine courtroom mastery with modern case tracking.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl glass-box border-l-4 border-emerald-400">
+              <h4 class="font-bold text-white text-base">🏛️ Courtroom Excellence</h4>
+              <p class="text-xs text-slate-300 mt-1">Decisive pleadings, writ petitions, stay orders, and appellate advocacy.</p>
+            </div>
+            <div class="p-4 rounded-2xl glass-box border-l-4 border-amber-400">
+              <h4 class="font-bold text-white text-base">🌍 Overseas Pakistani Desk</h4>
+              <p class="text-xs text-slate-300 mt-1">Special power of attorney, land grabbing protection, NADRA &amp; succession matters.</p>
+            </div>
+            <div class="p-4 rounded-2xl glass-box border-l-4 border-cyan-400">
+              <h4 class="font-bold text-white text-base">📑 Transparent Fee Structure</h4>
+              <p class="text-xs text-slate-300 mt-1">Clear written retainers with zero hidden surprises at any stage.</p>
+            </div>
+            <div class="p-4 rounded-2xl glass-box border-l-4 border-rose-400">
+              <h4 class="font-bold text-white text-base">🔒 100% Client Confidentiality</h4>
+              <p class="text-xs text-slate-300 mt-1">Strict attorney-client privilege and encrypted digital case files.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5: 3D PRACTICE AREAS / SERVICE CARDS SHOWCASE
+  ========================================================== -->
+  <section id="services" class="py-20 bg-[#051d16] border-y border-emerald-500/20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="px-4 py-1.5 rounded-full bg-emerald-400/15 border border-emerald-400/40 text-emerald-300 text-xs font-bold uppercase tracking-widest">
+          3D Legal Practice Areas
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+          Comprehensive Legal Services in 3D Depth
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base">
+          Hover or tap any 3D service box to inspect how our specialist counsels protect your rights, assets, and business.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 perspective-wrap">
+        <!-- Service 1 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-emerald-900/80 via-[#07291f] to-slate-950 border border-emerald-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-2xl shadow-lg">
+              🏢
+            </div>
+            <h3 class="text-xl font-bold text-white">Corporate &amp; SECP Law</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Private Limited / SMC registration, shareholder agreements, mergers, joint ventures, contract vetting, and regulatory compliance.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-amber-300">
+              <span>SECP • IPO • Contracts</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-amber-900/60 via-[#231807] to-slate-950 border border-amber-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center text-2xl shadow-lg">
+              🏠
+            </div>
+            <h3 class="text-xl font-bold text-white">Property, Land &amp; Revenue</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Title verification, Fard/Registry transfers, illegal possession (Qabza) recovery, DHA/LDA disputes, and partition suits.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-emerald-300">
+              <span>Civil &amp; Revenue Courts</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-rose-900/60 via-[#260914] to-slate-950 border border-rose-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center text-2xl shadow-lg">
+              ⚖️
+            </div>
+            <h3 class="text-xl font-bold text-white">Criminal Defense &amp; Bail</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Pre-arrest &amp; post-arrest bail, FIR quashment, FIA cybercrime defense, NAB/Anti-Corruption trials, and criminal appeals.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-amber-300">
+              <span>24/7 Emergency Bail</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-indigo-900/70 via-[#101338] to-slate-950 border border-indigo-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-400 to-violet-600 flex items-center justify-center text-2xl shadow-lg">
+              👨‍👩‍👧‍👦
+            </div>
+            <h3 class="text-xl font-bold text-white">Family, Nikah &amp; Succession</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Khula, divorce decrees, child custody (Guardian Court), maintenance, NADRA FRC/CRC issues, and Succession Certificates.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-cyan-300">
+              <span>Family &amp; Guardian Courts</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-cyan-900/70 via-[#08242e] to-slate-950 border border-cyan-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-2xl shadow-lg">
+              📊
+            </div>
+            <h3 class="text-xl font-bold text-white">FBR Tax, Customs &amp; Banking</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Income tax &amp; sales tax appeals (ATIR), FBR audit notices, banking recovery suits, and financial dispute resolution.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-amber-300">
+              <span>Tax Tribunals &amp; Banking</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-br from-purple-900/70 via-[#1e0b2e] to-slate-950 border border-purple-400/40">
+          <div class="card-3d-inner space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-fuchsia-500 to-purple-600 flex items-center justify-center text-2xl shadow-lg">
+              📜
+            </div>
+            <h3 class="text-xl font-bold text-white">Constitutional Writ Petitions</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Article 199 High Court writs against unlawful administrative actions, service matters, licensing, and fundamental rights.
+            </p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold text-emerald-300">
+              <span>High Courts &amp; Supreme Court</span>
+              <a href="#consultation" class="underline hover:text-white">Consult →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 6: WHY CHOOSE US (3D FEATURE GRID)
+  ========================================================== -->
+  <section id="why-us" class="py-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+        <div>
+          <span class="px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest">
+            Why Choose Brothers Law
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+            Six Pillars That Set Our Chambers Apart
+          </h2>
+        </div>
+        <p class="text-slate-300 max-w-md text-sm">
+          We treat every case file like a mission—combining senior courtroom strategy with proactive client updates after every hearing.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 perspective-wrap">
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-emerald-400">
+          <span class="text-3xl">⚡</span>
+          <h3 class="text-lg font-bold text-white mt-3">Rapid Stay &amp; Injunction Action</h3>
+          <p class="text-sm text-slate-300 mt-2">Urgent drafting and same-day filing for stay orders to freeze unlawful dispossession or bank actions.</p>
+        </div>
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-amber-400">
+          <span class="text-3xl">📱</span>
+          <h3 class="text-lg font-bold text-white mt-3">WhatsApp Hearing Updates</h3>
+          <p class="text-sm text-slate-300 mt-2">Receive scanned court orders, next hearing dates (Peshi), and case progress directly on your phone.</p>
+        </div>
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-cyan-400">
+          <span class="text-3xl">🧠</span>
+          <h3 class="text-lg font-bold text-white mt-3">Multi-Lawyer Case Strategy</h3>
+          <p class="text-sm text-slate-300 mt-2">Every complex suit is reviewed jointly by civil, corporate, and appellate specialists before filing.</p>
+        </div>
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-rose-400">
+          <span class="text-3xl">🌐</span>
+          <h3 class="text-lg font-bold text-white mt-3">Video Consultations Worldwide</h3>
+          <p class="text-sm text-slate-300 mt-2">Clients in UK, UAE, Saudi Arabia, USA &amp; Canada can consult and track cases without traveling.</p>
+        </div>
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-indigo-400">
+          <span class="text-3xl">🤝</span>
+          <h3 class="text-lg font-bold text-white mt-3">Mediation &amp; Out-of-Court Deals</h3>
+          <p class="text-sm text-slate-300 mt-2">Where settlement saves years of litigation, we negotiate watertight, court-enforceable compromise deeds.</p>
+        </div>
+        <div class="card-3d p-6 rounded-3xl glass-box border-t-4 border-teal-400">
+          <span class="text-3xl">🛡️</span>
+          <h3 class="text-lg font-bold text-white mt-3">Honest Merit Assessment</h3>
+          <p class="text-sm text-slate-300 mt-2">We give realistic legal opinions upfront—never making false promises just to open a file.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 7: OUR PROVEN LEGAL PROCESS (4 STEPS)
+  ========================================================== -->
+  <section class="py-20 bg-gradient-to-b from-[#041510] via-[#07261d] to-[#041510] border-y border-emerald-500/20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="px-4 py-1.5 rounded-full bg-cyan-400/15 border border-cyan-400/40 text-cyan-300 text-xs font-bold uppercase tracking-widest">
+          How We Work
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          From First Call to Final Decree
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 perspective-wrap">
+        <div class="card-3d rounded-3xl p-6 bg-[#06231a] border border-emerald-400/30 relative">
+          <span class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center mb-4">01</span>
+          <h3 class="text-lg font-bold text-white">Confidential Case Intake</h3>
+          <p class="text-sm text-slate-300 mt-2">Share your documents in chamber or online via encrypted WhatsApp/Email for initial review.</p>
+        </div>
+        <div class="card-3d rounded-3xl p-6 bg-[#06231a] border border-amber-400/30 relative">
+          <span class="w-10 h-10 rounded-xl bg-emerald-400 text-slate-950 font-extrabold flex items-center justify-center mb-4">02</span>
+          <h3 class="text-lg font-bold text-white">Legal Audit &amp; Roadmap</h3>
+          <p class="text-sm text-slate-300 mt-2">We identify statutory remedies, jurisdiction, limitation periods, and a clear fee plan.</p>
+        </div>
+        <div class="card-3d rounded-3xl p-6 bg-[#06231a] border border-cyan-400/30 relative">
+          <span class="w-10 h-10 rounded-xl bg-cyan-400 text-slate-950 font-extrabold flex items-center justify-center mb-4">03</span>
+          <h3 class="text-lg font-bold text-white">Drafting &amp; Court Filing</h3>
+          <p class="text-sm text-slate-300 mt-2">Precision drafting of plaints, petitions, replies, and evidence bundles with immediate court institution.</p>
+        </div>
+        <div class="card-3d rounded-3xl p-6 bg-[#06231a] border border-rose-400/30 relative">
+          <span class="w-10 h-10 rounded-xl bg-rose-400 text-slate-950 font-extrabold flex items-center justify-center mb-4">04</span>
+          <h3 class="text-lg font-bold text-white">Advocacy &amp; Execution</h3>
+          <p class="text-sm text-slate-300 mt-2">Vigorous arguments through final judgment and complete execution of court decrees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 8: FEATURED LANDMARK CASE OUTCOMES
+  ========================================================== -->
+  <section id="cases" class="py-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="px-4 py-1.5 rounded-full bg-rose-400/15 border border-rose-400/40 text-rose-300 text-xs font-bold uppercase tracking-widest">
+          Track Record
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Representative Legal Victories
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7 perspective-wrap">
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-b from-slate-900 to-[#06231a] border border-amber-400/30">
+          <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">Property &amp; Overseas Dispute</span>
+          <h3 class="text-xl font-bold text-white mt-4">PKR 180M Commercial Plot Recovery</h3>
+          <p class="text-sm text-slate-300 mt-3">
+            Secured immediate status-quo stay and cancellation of forged power of attorney for a UK-based Pakistani investor within 9 months.
+          </p>
+          <p class="text-xs text-amber-300 font-bold mt-4">Outcome: Full Possession Restored</p>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-b from-slate-900 to-[#141738] border border-indigo-400/30">
+          <span class="px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300 text-xs font-bold">Corporate &amp; FBR Tax</span>
+          <h3 class="text-xl font-bold text-white mt-4">PKR 65M Tax Demand Quashed</h3>
+          <p class="text-sm text-slate-300 mt-3">
+            Challenged unlawful bank account attachment via High Court Writ Petition and won complete relief at Appellate Tribunal.
+          </p>
+          <p class="text-xs text-cyan-300 font-bold mt-4">Outcome: Demand Set Aside</p>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 bg-gradient-to-b from-slate-900 to-[#290b18] border border-rose-400/30">
+          <span class="px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 text-xs font-bold">Criminal &amp; FIA Defense</span>
+          <h3 class="text-xl font-bold text-white mt-4">False Business FIR Quashment</h3>
+          <p class="text-sm text-slate-300 mt-3">
+            Obtained pre-arrest bail and subsequent quashment of a mala fide commercial dispute disguised as a criminal FIR.
+          </p>
+          <p class="text-xs text-rose-300 font-bold mt-4">Outcome: Client Honorably Exonerated</p>
+        </div>
+      </div>
+      <p class="text-center text-xs text-slate-400 mt-6">
+        *Note: Each legal matter depends on its unique facts and applicable law; past outcomes do not guarantee identical results.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 9: LEGAL SPECIALISTS / ADVOCATES
+  ========================================================== -->
+  <section id="specialists" class="py-20 bg-[#051d16] border-y border-emerald-500/20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest">
+          Our Legal Specialists
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Meet the Advocates Leading Your Defense
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7 perspective-wrap">
+        <!-- Specialist 1 -->
+        <div class="card-3d rounded-3xl overflow-hidden bg-slate-900 border border-amber-400/30">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Advocate Tariq Mehmood" class="w-full h-60 object-cover" />
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase text-amber-300">Advocate Supreme Court</span>
+            <h3 class="text-lg font-bold text-white mt-1">Barrister Tariq Mehmood</h3>
+            <p class="text-xs text-slate-300 mt-1">Constitutional, Civil &amp; Property Litigation • 20 Yrs Exp.</p>
+          </div>
+        </div>
+
+        <!-- Specialist 2 -->
+        <div class="card-3d rounded-3xl overflow-hidden bg-slate-900 border border-emerald-400/30">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Advocate Ayesha Siddiqui" class="w-full h-60 object-cover" />
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase text-emerald-300">Advocate High Court</span>
+            <h3 class="text-lg font-bold text-white mt-1">Ayesha Siddiqui, LL.M</h3>
+            <p class="text-xs text-slate-300 mt-1">Corporate, SECP, Banking &amp; IP Law • 14 Yrs Exp.</p>
+          </div>
+        </div>
+
+        <!-- Specialist 3 -->
+        <div class="card-3d rounded-3xl overflow-hidden bg-slate-900 border border-rose-400/30">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="Advocate Kamran Gillani" class="w-full h-60 object-cover" />
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase text-rose-300">Advocate High Court</span>
+            <h3 class="text-lg font-bold text-white mt-1">Kamran Raza Gillani</h3>
+            <p class="text-xs text-slate-300 mt-1">Criminal Defense, Bail &amp; FIA Cyber Law • 16 Yrs Exp.</p>
+          </div>
+        </div>
+
+        <!-- Specialist 4 -->
+        <div class="card-3d rounded-3xl overflow-hidden bg-slate-900 border border-cyan-400/30">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Advocate Hina Farooq" class="w-full h-60 object-cover" />
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase text-cyan-300">Senior Family &amp; Tax Counsel</span>
+            <h3 class="text-lg font-bold text-white mt-1">Hina Farooq, Advocate</h3>
+            <p class="text-xs text-slate-300 mt-1">Family, Custody, Succession &amp; Overseas Desk • 12 Yrs Exp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 10: INDUSTRIES & SECTORS WE SERVE
+  ========================================================== -->
+  <section class="py-16 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Sectors &amp; Communities We Protect</h2>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-amber-400 transition">
+          <div class="text-2xl mb-1">🏗️</div>
+          <p class="text-xs font-bold text-white">Real Estate &amp; Builders</p>
+        </div>
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-emerald-400 transition">
+          <div class="text-2xl mb-1">💻</div>
+          <p class="text-xs font-bold text-white">IT, SaaS &amp; Startups</p>
+        </div>
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-cyan-400 transition">
+          <div class="text-2xl mb-1">✈️</div>
+          <p class="text-xs font-bold text-white">Overseas Pakistanis</p>
+        </div>
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-rose-400 transition">
+          <div class="text-2xl mb-1">🏥</div>
+          <p class="text-xs font-bold text-white">Healthcare &amp; Pharma</p>
+        </div>
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-indigo-400 transition">
+          <div class="text-2xl mb-1">🚢</div>
+          <p class="text-xs font-bold text-white">Import, Export &amp; Trade</p>
+        </div>
+        <div class="p-4 rounded-2xl glass-box text-center hover:border-purple-400 transition">
+          <div class="text-2xl mb-1">🏡</div>
+          <p class="text-xs font-bold text-white">Families &amp; Individuals</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 11: CLIENT REVIEWS & TESTIMONIALS
+  ========================================================== -->
+  <section id="reviews" class="py-20 bg-gradient-to-br from-[#06281e] via-[#041510] to-[#131636] border-y border-amber-400/20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="px-4 py-1.5 rounded-full bg-emerald-400/15 border border-emerald-400/40 text-emerald-300 text-xs font-bold uppercase tracking-widest">
+          Client Reviews
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Trusted by Families &amp; Businesses Across Pakistan
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7 perspective-wrap">
+        <div class="card-3d rounded-3xl p-7 glass-box border border-amber-400/30">
+          <div class="text-amber-400 text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-slate-200 mt-4 leading-relaxed">
+            “Living in Manchester, I was worried about our ancestral land dispute in Lahore. Brothers Law Company handled everything transparently and sent court updates on WhatsApp after every date.”
+          </p>
+          <div class="mt-5 pt-4 border-t border-white/10">
+            <p class="font-bold text-white text-sm">Chaudhry Usman Tariq</p>
+            <p class="text-xs text-emerald-300">Overseas Client • UK / Lahore</p>
+          </div>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 glass-box border border-emerald-400/30">
+          <div class="text-amber-400 text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-slate-200 mt-4 leading-relaxed">
+            “Their corporate team drafted our software company’s shareholder agreements, SECP filings, and client MSAs cleanly. Highly professional and responsive advocates.”
+          </p>
+          <div class="mt-5 pt-4 border-t border-white/10">
+            <p class="font-bold text-white text-sm">Zeeshan Ahmed</p>
+            <p class="text-xs text-amber-300">CEO, TechVenture Pvt Ltd • Islamabad</p>
+          </div>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 glass-box border border-cyan-400/30">
+          <div class="text-amber-400 text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-slate-200 mt-4 leading-relaxed">
+            “Advocate Hina Farooq guided me through my custody and maintenance case with empathy and strength. We achieved a fair settlement without unnecessary delay.”
+          </p>
+          <div class="mt-5 pt-4 border-t border-white/10">
+            <p class="font-bold text-white text-sm">Sadia Mahmood</p>
+            <p class="text-xs text-cyan-300">Family Law Client • Rawalpindi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 12: LEGAL INSIGHTS & INTERACTIVE FAQ HUB
+  ========================================================== -->
+  <section class="py-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <!-- Legal Guides -->
+        <div class="lg:col-span-5 space-y-5">
+          <span class="px-4 py-1.5 rounded-full bg-indigo-400/15 border border-indigo-400/40 text-indigo-300 text-xs font-bold uppercase tracking-widest">
+            Legal Knowledge Desk
+          </span>
+          <h2 class="text-3xl font-extrabold text-white">Essential Legal Guides</h2>
+          <div class="space-y-4">
+            <div class="p-5 rounded-2xl glass-box border-l-4 border-amber-400">
+              <span class="text-[11px] text-amber-300 font-bold uppercase">Property Checklist</span>
+              <h4 class="font-bold text-white mt-1">5 Documents to Verify Before Buying a Plot in Pakistan</h4>
+              <p class="text-xs text-slate-300 mt-1">Fard Malkiat, Registry chain, NOC status, mutation entry &amp; litigation search.</p>
+            </div>
+            <div class="p-5 rounded-2xl glass-box border-l-4 border-emerald-400">
+              <span class="text-[11px] text-emerald-300 font-bold uppercase">Overseas Guide</span>
+              <h4 class="font-bold text-white mt-1">How to Attest Special Power of Attorney from Abroad</h4>
+              <p class="text-xs text-slate-300 mt-1">Pakistani Embassy attestation and MOFA counter-verification procedure explained.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Accordion FAQs -->
+        <div class="lg:col-span-7 space-y-4">
+          <h3 class="text-2xl font-bold text-white mb-4">Frequently Asked Questions</h3>
+
+          <div class="faq-item rounded-2xl glass-box border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-bold text-white">
+              <span>How is consultation and case fee decided?</span>
+              <span class="text-amber-300 text-xl">+</span>
+            </button>
+            <div class="faq-body hidden px-5 pb-5 text-sm text-slate-300">
+              Initial 15-minute case triage is free. For full representation, we provide a transparent written fee proposal based on court forum (District, High Court, or Supreme Court) and case complexity.
+            </div>
+          </div>
+
+          <div class="faq-item rounded-2xl glass-box border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-bold text-white">
+              <span>Can Overseas Pakistanis file cases without visiting Pakistan?</span>
+              <span class="text-amber-300 text-xl">+</span>
+            </button>
+            <div class="faq-body hidden px-5 pb-5 text-sm text-slate-300">
+              Yes. Through a legally attested Special Power of Attorney (Mukhtar Nama Khas) verified by the Pakistan High Commission/Embassy and MOFA, our firm can institute and pursue your civil, family, or property case.
+            </div>
+          </div>
+
+          <div class="faq-item rounded-2xl glass-box border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-bold text-white">
+              <span>How quickly can you file for urgent stay order or pre-arrest bail?</span>
+              <span class="text-amber-300 text-xl">+</span>
+            </button>
+            <div class="faq-body hidden px-5 pb-5 text-sm text-slate-300">
+              For emergency bail and injunctive stay matters, our urgent litigation desk prepares and files petitions within 24 hours of receiving complete certified documents.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 13: INTERACTIVE CASE EVALUATION & CONSULTATION FORM
+  ========================================================== -->
+  <section id="consultation" class="py-20 bg-[#051d16] border-y border-amber-400/20 reveal">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="card-3d rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#072b20] via-[#041812] to-[#111636] border-2 border-amber-400/40">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="px-4 py-1.5 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-widest">
+            Confidential Case Review
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+            Schedule Your Legal Consultation
+          </h2>
+          <p class="text-sm text-slate-300 mt-2">
+            Submit your case summary below or connect immediately on WhatsApp with our duty advocate.
+          </p>
+        </div>
+
+        <form id="caseForm" class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-bold uppercase text-emerald-300 mb-2">Full Name *</label>
+            <input type="text" id="clientName" required placeholder="e.g. Muhammad Bilal" class="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-emerald-300 mb-2">Phone / WhatsApp *</label>
+            <input type="tel" id="clientPhone" required placeholder="+92 300 1234567" class="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-emerald-300 mb-2">City / Country</label>
+            <input type="text" id="clientCity" placeholder="Lahore / Islamabad / UK / UAE" class="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-emerald-300 mb-2">Practice Area *</label>
+            <select id="practiceArea" class="w-full px-4 py-3.5 rounded-xl bg-[#07241b] border border-white/15 text-white focus:outline-none focus:border-amber-400">
+              <option>Property &amp; Land Dispute</option>
+              <option>Corporate &amp; SECP Registration</option>
+              <option>Criminal Defense &amp; Bail</option>
+              <option>Family, Custody &amp; Succession</option>
+              <option>FBR Tax &amp; Banking Dispute</option>
+              <option>High Court Writ Petition</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold uppercase text-emerald-300 mb-2">Brief Case Summary *</label>
+            <textarea id="caseSummary" rows="4" required placeholder="Briefly describe your legal issue, court city, or urgent deadline..." class="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400"></textarea>
+          </div>
+          <div class="sm:col-span-2 flex flex-col sm:flex-row gap-4 pt-2">
+            <button type="submit" class="flex-1 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-extrabold text-sm uppercase tracking-wider shadow-lg shadow-amber-500/30 hover:brightness-110 transition">
+              Submit for Free Advocate Review
+            </button>
+            <a href="https://wa.me/923001234567" target="_blank" class="py-4 px-7 rounded-2xl bg-emerald-600 text-white font-bold text-sm text-center hover:bg-emerald-500 transition">
+              Send via WhatsApp →
+            </a>
+          </div>
+        </form>
+
+        <div id="formSuccess" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/20 border border-emerald-400 text-emerald-200 text-sm font-semibold text-center">
+          ✅ JazakAllah! Your confidential case inquiry has been logged. A Senior Advocate from Brothers Law Company will contact you shortly.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 14: OFFICE LOCATIONS & CHAMBERS
+  ========================================================== -->
+  <section id="chambers" class="py-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="px-4 py-1.5 rounded-full bg-emerald-400/15 border border-emerald-400/40 text-emerald-300 text-xs font-bold uppercase tracking-widest">
+          Our Chambers
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+          Visit Our Law Chambers Across Pakistan
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7 perspective-wrap">
+        <div class="card-3d rounded-3xl p-7 glass-box border border-amber-400/30">
+          <span class="text-xs font-bold text-amber-300 uppercase">Principal Chamber</span>
+          <h3 class="text-xl font-bold text-white mt-1">Lahore High Court Chamber</h3>
+          <p class="text-sm text-slate-300 mt-3">Suite 14, Turner Road, Near Lahore High Court, Lahore</p>
+          <p class="text-xs text-emerald-300 mt-3 font-semibold">Mon – Sat: 9:00 AM – 7:00 PM</p>
+          <p class="text-xs text-slate-300 mt-1">Tel: +92 42 3721 0000</p>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 glass-box border border-emerald-400/30">
+          <span class="text-xs font-bold text-emerald-300 uppercase">Federal Capital Desk</span>
+          <h3 class="text-xl font-bold text-white mt-1">Islamabad Blue Area Office</h3>
+          <p class="text-sm text-slate-300 mt-3">3rd Floor, Jinnah Avenue, F-7/G-7 Blue Area, Islamabad</p>
+          <p class="text-xs text-amber-300 mt-3 font-semibold">Mon – Sat: 9:30 AM – 6:30 PM</p>
+          <p class="text-xs text-slate-300 mt-1">Tel: +92 51 2800 000</p>
+        </div>
+
+        <div class="card-3d rounded-3xl p-7 glass-box border border-cyan-400/30">
+          <span class="text-xs font-bold text-cyan-300 uppercase">Commercial &amp; Port Desk</span>
+          <h3 class="text-xl font-bold text-white mt-1">Karachi Clifton Chambers</h3>
+          <p class="text-sm text-slate-300 mt-3">Office 402, Shahrah-e-Faisal / Clifton Block 4, Karachi</p>
+          <p class="text-xs text-cyan-300 mt-3 font-semibold">Mon – Sat: 10:00 AM – 7:00 PM</p>
+          <p class="text-xs text-slate-300 mt-1">Tel: +92 21 3580 000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 15: CHAMBER VISUAL SHOWCASE
+  ========================================================== -->
+  <section class="py-16 bg-[#051d16] border-y border-emerald-500/20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-3xl overflow-hidden border border-white/15 relative h-64 group">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" alt="Contract Drafting" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
+            <p class="font-bold text-white text-sm">Watertight Commercial Contract Drafting</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-white/15 relative h-64 group">
+          <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=700&q=80" alt="Courtroom Preparation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
+            <p class="font-bold text-white text-sm">High Court &amp; Appellate Preparation</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-white/15 relative h-64 group">
+          <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=80" alt="Tax and Corporate Advisory" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
+            <p class="font-bold text-white text-sm">FBR Tax &amp; Corporate Compliance Desk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 16: NEWSLETTER & LEGAL ALERTS BANNER
+  ========================================================== -->
+  <section class="py-14 reveal">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-8 glass-box border border-emerald-400/30 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 class="text-xl font-bold text-white">Pakistan Legal &amp; FBR Tax Alerts</h3>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">Get monthly updates on property laws, SECP rules, and High Court landmark judgments.</p>
+        </div>
+        <form onsubmit="event.preventDefault(); this.innerHTML='<span class=\'text-emerald-300 font-bold text-sm\'>✓ Subscribed to Brothers Law Alerts!</span>';" class="flex w-full md:w-auto gap-2">
+          <input type="email" required placeholder="Enter your email" class="px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400 flex-1" />
+          <button type="submit" class="px-5 py-3 rounded-xl bg-emerald-500 text-slate-950 font-extrabold text-xs uppercase tracking-wider hover:bg-emerald-400 transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 17: HIGH-IMPACT FINAL CALL-TO-ACTION BANNER
+  ========================================================== -->
+  <section class="py-16 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-10 sm:p-14 bg-gradient-to-r from-emerald-700 via-teal-700 to-amber-600 text-center shadow-2xl relative overflow-hidden">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white max-w-3xl mx-auto">
+          Don’t Leave Your Rights, Property, or Business Unprotected
+        </h2>
+        <p class="text-white/90 text-sm sm:text-base max-w-xl mx-auto mt-3">
+          Speak directly with a Senior Advocate at Brothers Law Company today for clear legal direction.
+        </p>
+        <div class="mt-7 flex flex-wrap justify-center gap-4">
+          <a href="#consultation" class="px-8 py-4 rounded-2xl bg-slate-950 text-amber-300 font-extrabold text-sm uppercase tracking-wider hover:scale-105 transition">
+            Book Chamber / Online Meeting
+          </a>
+          <a href="tel:+923001234567" class="px-8 py-4 rounded-2xl bg-white text-slate-950 font-extrabold text-sm uppercase tracking-wider hover:scale-105 transition">
+            Call Now: +92 300 1234567
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 18: COMPREHENSIVE MEGA FOOTER
+  ========================================================== -->
+  <footer class="bg-[#020d0a] border-t border-emerald-500/20 pt-16 pb-10 text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="text-2xl">⚖️</span>
+            <span class="font-serif-law text-lg font-extrabold text-white">BROTHERS LAW COMPANY</span>
+          </div>
+          <p class="text-xs leading-relaxed text-slate-400">
+            Full-service Pakistani law firm and legal consultancy representing clients before District Courts, High Courts, Tribunals, and the Supreme Court of Pakistan.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-amber-300 uppercase tracking-wider mb-4">Practice Areas</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#services" class="hover:text-white">Corporate &amp; SECP Law</a></li>
+            <li><a href="#services" class="hover:text-white">Property &amp; Revenue Litigation</a></li>
+            <li><a href="#services" class="hover:text-white">Criminal Defense &amp; Bail</a></li>
+            <li><a href="#services" class="hover:text-white">Family, Custody &amp; Succession</a></li>
+            <li><a href="#services" class="hover:text-white">FBR Tax &amp; Banking Suits</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-emerald-300 uppercase tracking-wider mb-4">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#about" class="hover:text-white">About Brothers Law</a></li>
+            <li><a href="#why-us" class="hover:text-white">Why Choose Us</a></li>
+            <li><a href="#specialists" class="hover:text-white">Our Advocates</a></li>
+            <li><a href="#reviews" class="hover:text-white">Client Testimonials</a></li>
+            <li><a href="#consultation" class="hover:text-white">Free Case Evaluation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-cyan-300 uppercase tracking-wider mb-4">Contact Chambers</h4>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li>📍 Lahore • Islamabad • Karachi</li>
+            <li>📞 +92 300 1234567</li>
+            <li>✉️ info@brotherslawcompany.pk</li>
+            <li>🕒 Mon – Sat: 9:00 AM – 7:00 PM PKT</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-400">
+        <p>© 2026 Brothers Law Company Pakistan. All Rights Reserved.</p>
+        <p class="text-center sm:text-right max-w-xl">
+          Bar Council Compliance Notice: Information on this website is for general informational purposes and does not constitute unsolicited legal advertising or an attorney-client relationship until formally retained.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a href="https://wa.me/923001234567" target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-green-600 text-slate-950 font-extrabold text-2xl flex items-center justify-center shadow-2xl shadow-emerald-500/40 hover:scale-110 transition">
+    💬
+  </a>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Scroll Reveal Animation
+    const reveals = document.querySelectorAll('.reveal');
+    const revealOnScroll = () => {
+      const windowHeight = window.innerHeight;
+      reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < windowHeight - 80) {
+          el.classList.add('active');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+    // Animated Counters
+    const counters = document.querySelectorAll('.counter');
+    let counterStarted = false;
+    const startCounters = () => {
+      if (counterStarted) return;
+      const firstCounter = counters[0];
+      if (!firstCounter) return;
+      if (firstCounter.getBoundingClientRect().top < window.innerHeight) {
+        counterStarted = true;
+        counters.forEach(counter => {
+          const target = +counter.getAttribute('data-target');
+          let current = 0;
+          const step = Math.max(1, Math.ceil(target / 60));
+          const timer = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              counter.innerText = target.toLocaleString() + '+';
+              clearInterval(timer);
+            } else {
+              counter.innerText = current.toLocaleString();
+            }
+          }, 25);
+        });
+      }
+    };
+    window.addEventListener('scroll', startCounters);
+    startCounters();
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('span:last-child');
+        body.classList.toggle('hidden');
+        icon.textContent = body.classList.contains('hidden') ? '+' : '−';
+      });
+    });
+
+    // Interactive Mouse-Move 3D Tilt on Cards
+    document.querySelectorAll('.card-3d').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        if (window.innerWidth < 768) return;
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -6;
+        const rotateY = ((x - centerX) / centerX) * 6;
+        card.style.transform = `translateY(-8px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+
+    // Consultation Form Submit
+    document.getElementById('caseForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

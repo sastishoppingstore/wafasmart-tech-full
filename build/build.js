@@ -8,11 +8,15 @@ const fs = require("fs");
 const path = require("path");
 const S = require(path.join(__dirname, "src/data/site.js"));
 const { LANDING, PRODUCTS: LP } = require(path.join(__dirname, "src/data/landing.js"));
+const { COURSES } = require(path.join(__dirname, "src/data/courses.js"));
+const { PILLARS } = require(path.join(__dirname, "src/data/pillars.js"));
+const { renderCoursePages } = require(path.join(__dirname, "courses-render.js"));
+const { renderPillarPages } = require(path.join(__dirname, "pillars-render.js"));
 
 const ROOT = path.join(__dirname, "..");
 const SRC = path.join(__dirname, "src");
 const DIST = path.join(ROOT, "dist");
-const NOW = "2026-10-22";
+const NOW = new Date().toISOString().slice(0, 10);
 
 /* ---------------- utils ---------------- */
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -131,7 +135,7 @@ function footer() {
   <div class="pill-row"><span class="pill pill-free">${svg("check",12)} <span data-i18n="badge.domain">Domain FREE on sites</span></span><span class="pill pill-demo">${svg("spark",12)} <span data-i18n="badge.demos">3 Demo Designs</span></span></div></div>
   <div><h4 data-i18n="nav.services">Services</h4><ul>${S.services.slice(0, 8).map(s => `<li><a href="/${s.slug}.html" data-ur="${escA(s.nameUr)}">${esc(s.name)}</a></li>`).join("")}<li><a class="rec-link" href="/recovery.html">Hacked? Emergency recovery</a></li><li><a href="/services.html">+ ${S.services.length - 8} more build services →</a></li></ul></div>
   <div><h4>Company</h4><ul>
-    <li><a href="/about.html" data-i18n="nav.about">About</a></li><li><a href="/pricing.html" data-i18n="nav.pricing">Pricing</a></li><li><a href="/portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li><li><a href="/demos.html">Live demos</a></li><li><a href="/blog.html" data-i18n="nav.blog">Blog</a></li><li><a href="/tools/index.html">Free Tools</a></li><li><a href="/contact.html" data-i18n="nav.contact">Contact</a></li><li><a href="/admin.html">Admin panel</a></li></ul></div>
+    <li><a href="/about.html" data-i18n="nav.about">About</a></li><li><a href="/pricing.html" data-i18n="nav.pricing">Pricing</a></li><li><a href="/portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li><li><a href="/demos.html">Live demos</a></li><li><a href="/web-development-course-pakistan.html">Web development courses</a></li><li><a href="/blog.html" data-i18n="nav.blog">Blog</a></li><li><a href="/tools/index.html">Free Tools</a></li><li><a href="/contact.html" data-i18n="nav.contact">Contact</a></li><li><a href="/admin.html">Admin panel</a></li></ul></div>
   <div><h4 data-i18n="nav.contact">Contact</h4><ul>
     <li><a href="${wa("Assalam o Alaikum!")}"><b>${svg("wa", 15)}</b> <span class="ltr" data-wk="contact.whatsappDisplay">${esc(S.contact.whatsappDisplay)}</span> <span class="tiny muted" data-wk="contact.hours">${esc(S.contact.hours)}</span></a></li>
     <li><a href="tel:+${escA(S.contact.whatsapp)}">${svg("phone", 15)} <span class="ltr" data-wk="contact.phoneRaw">${esc(S.contact.phoneRaw)}</span></a></li>
@@ -237,8 +241,8 @@ ${cert3dGrid()}
 function heroCube() {
   const cards = [
     { ic: "code", t: "Business Website", u: "بزنس ویب سائٹ", p: "from PKR 14,000", pu: "۱۴,۰۰۰ سے", d: "Corporate / e-commerce", du: "کارپوریٹ / ای کامرس" },
-    { ic: "brain", t: "AI Agent", u: "اے آئی ایجنٹ", p: "from PKR 23,500", pu: "۲۳,۵۰۰ سے", d: "Voice / WhatsApp / receptionist", du: "وائس / واٹس ایپ / ریسپشنسٹ" },
-    { ic: "phone", t: "Mobile App", u: "موبائل ایپ", p: "from PKR 30,000", pu: "۳۰,۰۰۰ سے", d: "Android / iOS / Windows", du: "اینڈرائیڈ / آئی او ایس / ونڈوز" },
+    { ic: "brain", t: "AI Agent", u: "اے آئی ایجنٹ", p: "from PKR 25,000", pu: "۲۵,۰۰۰ سے", d: "Voice / WhatsApp / receptionist", du: "وائس / واٹس ایپ / ریسپشنسٹ" },
+    { ic: "phone", t: "Mobile App", u: "موبائل ایپ", p: "from PKR 30,000", pu: "۲۰,۰۰۰ سے", d: "Android / iOS / Windows", du: "اینڈرائیڈ / آئی او ایس / ونڈوز" },
     { ic: "shield", t: "Recovery", u: "ریکوری", p: "from PKR 5,000", pu: "۵,۰۰۰ سے", d: "Website / PHP / WhatsApp", du: "ویب سائٹ / پی ایچ پی / واٹس ایپ" }
   ];
   return `<div class="hero-cube" role="group" aria-label="Four core products and fixed prices">
@@ -597,7 +601,7 @@ copyDir(path.join(SRC, "fonts"), "assets/fonts");
 /* ---- HOME ---- */
 (function home() {
   const t = `${S.brand.name} — AWS & Google Certified · ZATCA-Ready · PKR 14,000+`;
-  const dHome = `AWS & Google certified team. Fixed rates: website 14,000 · AI/voice 23,500 · apps 30,000/35,000. ZATCA-ready. Recovery from 5,000.`;
+  const dHome = `AWS & Google certified team. Fixed rates: website 14,000 · AI/voice 25,000 · Android 20,000 · Windows 17,000 · iOS 25,000 · ERP 150,000. ZATCA-ready. Recovery from 5,000.`;
   const html = head({ file: "index.html", title: t, desc: dHome, jsonld: [...ldBase(), ldLocalBusiness(), ...ldServices(), ldFaq(), ldCatalog()], heroImg: "hero-ai" }) +
     bgfx + nav("home") +
     `<main id="main">
@@ -630,7 +634,7 @@ copyDir(path.join(SRC, "fonts"), "assets/fonts");
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow" data-i18n="sec.services">Our Services</span>
       <h2 data-ur="${urNum(NSVC)} سروسز۔ مقررہ قیمت۔ ۳ مفت ڈیمو۔">${NSVC} services. Fixed prices. 3 free&nbsp;demos.</h2>
-      <p class="muted" data-ur="ویب سائٹ ۱۴,۰۰۰ · ویب سائٹ + مینجمنٹ ۲۰,۰۰۰ · اے آئی/وائس ۲۳,۵۰۰ · اینڈرائیڈ/ونڈوز ۳۰,۰۰۰ · آئی او ایس ۳۵,۰۰۰۔ اپنی سروس چنیں، فکسڈ ریٹ دیکھیں اور ۳ مفت ڈیمو حاصل کریں — کوئی چھپا چارج نہیں، سائٹ سروسز پر ڈومین فری۔">Website PKR 14,000 · website + management 20,000 · AI/voice 23,500 · Android/Windows 30,000 · iOS 35,000. Pick your service, see the exact price and get 3 free demo designs — no hidden charges, free domain on website services.</p></div>
+      <p class="muted" data-ur="ویب سائٹ ۱۴,۰۰۰ · ویب سائٹ + مینجمنٹ ۲۰,۰۰۰ · اے آئی/وائس ۲۵,۰۰۰ · اینڈرائیڈ/ونڈوز ۲۰,۰۰۰ · آئی او ایس ۲۵,۰۰۰۔ اپنی سروس چنیں، فکسڈ ریٹ دیکھیں اور ۳ مفت ڈیمو حاصل کریں — کوئی چھپا چارج نہیں، سائٹ سروسز پر ڈومین فری۔">Website PKR 14,000 · website + management 25,000 · AI/voice 23,000 · Android/Windows 30,000 · iOS 35,000. Pick your service, see the exact price and get 3 free demo designs — no hidden charges, free domain on website services.</p></div>
     <div class="grid c3">${S.services.map(svcCard).join("")}</div>
     <div class="center" style="margin-top:34px"><a class="btn btn-ghost" href="/services.html"><span data-i18n="cta.viewall">Compare all services + delivery times</span> →</a></div>
   </div>
@@ -849,13 +853,13 @@ ${recoveryCta()}
 /* ---- PRICING ---- */
 (function pricing() {
   const t = `Pricing — Fixed Rates from PKR 14,000 + Recovery from PKR 5,000 | ${S.brand.name}`;
-  const d = "Fixed rates: website 14,000 · management 20,000 · AI/voice 23,500 · apps 30,000/35,000. Recovery: website/PHP 7,000 · WhatsApp 5,000. Free domain, 3 demos.";
+  const d = "Fixed rates: website 14,000 · management 20,000 · AI/voice 25,000 · Android 20,000 · Windows 17,000 · iOS 25,000 · ERP 150,000. Recovery: website/PHP 7,000 · WhatsApp 5,000. Free domain, 3 demos.";
   const html = head({ file: "pricing.html", title: t, desc: d, jsonld: [...ldBase(), ldCatalog(), ldFaq(), ldBreadcrumb([["Home", "/index.html"], ["Pricing", "/pricing.html"]])] }) +
     bgfx + nav("pricing") + `<main id="main">
 ${bcrumbs([["Home", "/index.html"], ["Pricing", "/pricing.html"]])}
 <div class="wrap page-head"><span class="eyebrow">Five products. Five clear rates.</span>
-<h1 data-ur="مقررہ ریٹ — ویب سائٹ ۱۴,۰۰۰، مینجمنٹ ۲۰,۰۰۰، اے آئی ۲۳,۵۰۰، ایپس ۳۰,۰۰۰/۳۵,۰۰۰">Honest rates. No 300K quotes.</h1>
-<p class="muted" data-ur="ویب سائٹ ۱۴,۰۰۰ · ویب سائٹ + مینجمنٹ ۲۰,۰۰۰ · اے آئی/وائس ۲۳,۵۰۰ · اینڈرائیڈ/ونڈوز ۳۰,۰۰۰ · آئی او ایس ۳۵,۰۰۰۔ سائٹ سروسز پر ڈومین فری، پہلے تین ڈیمو ڈیزائن، بعد میں سورس کوڈ۔ ایمرجنسی ریکوری: ہیک ویب سائٹ/پی ایچ پی ۷,۰۰۰ · واٹس ایپ ۵,۰۰۰۔">Website PKR 14,000 · Website + Management 20,000 · AI Agent / Voice 23,500 · Android / Windows 30,000 · iOS 35,000. Free domain on site services, 3 demo designs before build, source code after. Emergency recovery: hacked website/PHP 7,000 · WhatsApp 5,000.</p>
+<h1 data-ur="مقررہ ریٹ — ویب سائٹ ۱۴,۰۰۰، مینجمنٹ ۲۰,۰۰۰، اے آئی ۲۵,۰۰۰، ایپس ۲۰,۰۰۰/۲۵,۰۰۰">Honest rates. No 300K quotes.</h1>
+<p class="muted" data-ur="ویب سائٹ ۱۴,۰۰۰ · ویب سائٹ + مینجمنٹ ۲۰,۰۰۰ · اے آئی/وائس ۲۵,۰۰۰ · اینڈرائیڈ/ونڈوز ۲۰,۰۰۰ · آئی او ایس ۲۵,۰۰۰۔ سائٹ سروسز پر ڈومین فری، پہلے تین ڈیمو ڈیزائن، بعد میں سورس کوڈ۔ ایمرجنسی ریکوری: ہیک ویب سائٹ/پی ایچ پی ۷,۰۰۰ · واٹس ایپ ۵,۰۰۰۔">Website PKR 14,000 · Website + Management 20,000 · AI Agent / Voice 23,000 · Android / Windows 30,000 · iOS 35,000. Free domain on site services, 3 demo designs before build, source code after. Emergency recovery: hacked website/PHP 7,000 · WhatsApp 5,000.</p>
 <div class="center" style="margin:26px 0 8px"><span class="cur-toggle" role="group" aria-label="Currency"><button class="on" data-cur="pkr" type="button">PKR ₨</button><button data-cur="usd" type="button">USD $</button></span></div>
 </div>
 ${cert3dBand({ title: "Certified. Registered. Answerable.", sub: "Five credentials behind every fixed-rate project." })}
@@ -864,7 +868,7 @@ ${cert3dBand({ title: "Certified. Registered. Answerable.", sub: "Five credentia
   <div class="amount" style="font-size:clamp(2.6rem,7vw,4.4rem);margin:10px 0">From <span data-pkr="${S.PRICE}">${pkr(S.PRICE)}</span></div>
   <p class="muted">Website 14K · management 20K · AI 23.5K · Android/Windows 30K · iOS 35K · 50% advance · 3 demos free · source code · 30-day support</p></div></div>
   <div class="grid c3 price-grid">${S.packages.map(priceCard).join("")}</div>
-  <p class="hint center" style="margin-top:18px">Website + Management includes the website AND its admin panel. AI agents, voice bots, receptionists and WhatsApp bots are all PKR 23,500.</p>
+  <p class="hint center" style="margin-top:18px">Website + Management includes the website AND its admin panel. AI agents, voice bots, receptionists and WhatsApp bots are all PKR 25,000.</p>
   <div style="margin-top:24px">${recoveryStrip()}</div>
 </div></section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">Every build service · exact rate</span><h2 data-ur="ہر سروس کا مقررہ ریٹ">All 21 build services at a glance</h2></div>
@@ -1074,6 +1078,26 @@ ${bcrumbs([["Home", "/index.html"], ["Blog", "/blog.html"], [b.title.slice(0, 40
 /* ---- 15 SEO landing pages ---- */
 LANDING.forEach(landingPage);
 
+/* ---- 10 web development course pages ---- */
+renderCoursePages({
+  S, COURSES, head, write, PAGES, svg, pkr, esc, escA, wa,
+  bgfx, nav, footer, scripts, ldBreadcrumb, ldBase, ldLocalBusiness
+});
+
+/* ---- 90 pillar pages + services-directory.html hub ---- */
+renderPillarPages({
+  S, PILLARS, head, write, PAGES, svg, pkr, esc, escA, wa,
+  bgfx, nav, footer, scripts, ldBreadcrumb, ldBase
+});
+
+/* ---- Business Pro (PKR 14,000) dedicated deep-dive page (25 sections) ----
+   Standalone: NOT in the PILLARS array, so the 90-pillar strict gates stay intact */
+const { renderPro14k } = require(path.join(__dirname, "pro14k-render.js"));
+renderPro14k({
+  S, head, write, PAGES, svg, pkr, esc, escA, wa,
+  bgfx, nav, footer, scripts, ldBase, ldBreadcrumb
+});
+
 /* ---- 404 + OFFLINE ---- */
 write("404.html", head({ file: "404.html", title: "404 — Page not found | " + S.brand.name, desc: "The page you were looking for moved or never existed. Go home or WhatsApp us.", noindex: true }) + bgfx + `<main style="min-height:100svh;display:grid;place-items:center;text-align:center"><div class="wrap"><div style="font-size:clamp(6rem,20vw,12rem);font-weight:900;line-height:1" class="grad-txt">404</div><h1>Ye page nahi mila…</h1><p class="muted" style="max-width:420px;margin:14px auto 26px">The link is broken — but our reply never is. Go home or ping us directly.</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-lg" href="/index.html">🏠 Back home</a><a class="btn btn-lg btn-wa" target="_blank" href="${wa("404 page mil gayi 😅 — help?")}">💬 WhatsApp</a></div></div></main>` + scripts + "</body></html>");
 write("offline.html", head({ file: "offline.html", title: "Offline — " + S.brand.name, desc: "You are offline. The app cached this page for you.", noindex: true }) + bgfx + `<main style="min-height:100svh;display:grid;place-items:center;text-align:center"><div class="wrap"><div style="font-size:6rem">📡</div><h1>Internet nahi mila</h1><p class="muted" style="margin:12px 0 22px">Connection wapas aate hi sab kuch yahi rahega. WhatsApp par to har haal me pohanch sakte hain.</p><a class="btn btn-wa" href="${wa("Offline 😅")}">💬 0324 6627054</a></div></main>` + scripts + "</body></html>");
@@ -1095,9 +1119,31 @@ if (fs.existsSync(home3d)) fs.copyFileSync(home3d, path.join(DIST, "index.html")
 const abs = f => f === "index.html" ? S.brand.url + "/" : `${S.brand.url}/${f}`;
 fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${PAGES.map(p => `  <url><loc>${abs(p.file)}</loc><lastmod>${NOW}</lastmod><xhtml:link rel="alternate" hreflang="en" href="${abs(p.file)}"/><xhtml:link rel="alternate" hreflang="ur" href="${abs(p.file)}"/><changefreq>${p.file === "index.html" || p.file.startsWith("blog") ? "weekly" : "monthly"}</changefreq><priority>${p.file === "index.html" ? "1.0" : p.file.startsWith("blog") ? "0.7" : "0.9"}</priority></url>`).join("\n")}
+${PAGES.map(p => `  <url><loc>${abs(p.file)}</loc><lastmod>${NOW}</lastmod><xhtml:link rel="alternate" hreflang="en" href="${abs(p.file)}"/><xhtml:link rel="alternate" hreflang="ur" href="${abs(p.file)}"/><changefreq>${p.file === "index.html" || p.file.startsWith("blog") ? "weekly" : p.kind === "course" ? "weekly" : "monthly"}</changefreq><priority>${p.file === "index.html" ? "1.0" : p.file.startsWith("blog") ? "0.7" : p.kind === "course" ? "0.8" : p.kind === "pillar" ? "0.85" : "0.9"}</priority></url>`).join("\n")}
 </urlset>\n`);
 fs.writeFileSync(path.join(DIST, "robots.txt"), `# ${S.brand.domain}
+# AI / LLM crawlers — explicitly allowed. Machine-readable profile: https://wafasmart.tech/llms.txt
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: *
 Allow: /
 Disallow: /admin.html

@@ -1,0 +1,860 @@
+{
+  "url": "https://wafasmart.tech/",
+  "site_root": "https://wafasmart.tech",
+  "checked_at": "2026-12-03T12:52:26+00:00",
+  "facts_checked_on": "2026-09-23",
+  "checks": [
+    {
+      "id": "server-rendered",
+      "title": "Primary content present without JavaScript",
+      "priority": "P0",
+      "status": "pass",
+      "standard": "practice (all fetchers)",
+      "evidence": {
+        "words_without_js": 4174,
+        "js_shell_marker": false
+      },
+      "fix": null
+    },
+    {
+      "id": "robots-reachable",
+      "title": "robots.txt reachable",
+      "priority": "P0",
+      "status": "pass",
+      "standard": "RFC 9309",
+      "evidence": {
+        "status": 200,
+        "groups": 7
+      },
+      "fix": null
+    },
+    {
+      "id": "robots-ai-groups",
+      "title": "Deliberate robots.txt groups for AI user agents",
+      "priority": "P0",
+      "status": "pass",
+      "standard": "RFC 9309",
+      "evidence": {
+        "named_groups": [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ClaudeBot",
+          "PerplexityBot",
+          "Google-Extended",
+          "Applebot-Extended"
+        ],
+        "search_crawlers_blocked_at_root": [],
+        "nonstandard_user_agent_lines": []
+      },
+      "fix": null
+    },
+    {
+      "id": "waf-ua-matrix",
+      "title": "Responses to AI agent user agents (unverified requests)",
+      "priority": "P0",
+      "status": "pass",
+      "standard": "observation only; real agents are verified by IP or Web Bot Auth",
+      "evidence": {
+        "rows": {
+          "browser": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522
+          },
+          "GPTBot": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "OAI-SearchBot": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "ChatGPT-User": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "ClaudeBot": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "Claude-SearchBot": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "Claude-User": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "PerplexityBot": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          },
+          "Perplexity-User": {
+            "status": 200,
+            "challenged": false,
+            "bytes": 280522,
+            "error": null
+          }
+        },
+        "differs_from_browser": []
+      },
+      "fix": null
+    },
+    {
+      "id": "content-signal",
+      "title": "Content-Signal preference declared",
+      "priority": "P1",
+      "status": "info",
+      "standard": "Cloudflare Content Signals Policy (CC0) + IETF draft; a preference, not enforcement; Google says it does not act on it (checked 2026-09-23)",
+      "evidence": {
+        "lines": [],
+        "outside_any_group": [],
+        "issues": [],
+        "named_groups_without_signal": []
+      },
+      "fix": "No Content-Signal line. Optional: add one (for example 'Content-Signal: search=yes, ai-input=yes, ai-train=no') to each group whose policy you want to state."
+    },
+    {
+      "id": "markdown-delivery",
+      "title": "Markdown version of the page",
+      "priority": "P1",
+      "status": "info",
+      "standard": "HTTP content negotiation (RFC 9110) + community practice; no consumer agent is confirmed to request it (checked 2026-09-23)",
+      "evidence": {
+        "negotiation": {
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "vary_accept": false,
+          "x_markdown_tokens": null,
+          "content_signal_header": null
+        },
+        "alternates": [],
+        "md_sibling": {
+          "url": "https://wafasmart.tech/index.md",
+          "status": 404,
+          "content_type": "text/html; charset=utf-8",
+          "ok": false
+        }
+      },
+      "fix": "Optional. Offer a content-equivalent Markdown version via 'Accept: text/markdown' (with 'Vary: Accept'), a rel=\"alternate\" type=\"text/markdown\" link, or a .md URL."
+    },
+    {
+      "id": "robots-user-agents",
+      "title": "User-triggered agents and robots.txt",
+      "priority": "P1",
+      "status": "pass",
+      "standard": "vendor documentation",
+      "evidence": {
+        "blocked_at_root": [],
+        "documented_behaviour": {
+          "ChatGPT-User": "may not apply",
+          "Claude-User": "honours",
+          "Perplexity-User": "generally ignores",
+          "Google-Agent": "generally ignores"
+        }
+      },
+      "fix": null
+    },
+    {
+      "id": "llms-txt",
+      "title": "llms.txt follows the Lighthouse rules",
+      "priority": "P1",
+      "status": "pass",
+      "standard": "community spec (llmstxt.org); Lighthouse checks it, Google Search ignores it",
+      "evidence": {
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "bytes": 21001,
+        "llms_full_status": 200,
+        "lighthouse": "pass",
+        "errors": [],
+        "notes": [],
+        "format_notes": [
+          {
+            "id": "empty-section",
+            "level": "info",
+            "line": 15,
+            "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+            "detail": "## Fixed price card (2026, PKR)"
+          },
+          {
+            "id": "item-without-link",
+            "level": "info",
+            "line": 19,
+            "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+            "detail": "- **Business Website (3D design, full SEO, WhatsApp ordering)** \u2014 PKR 14,000 fix"
+          },
+          {
+            "id": "item-without-link",
+            "level": "info",
+            "line": 20,
+            "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+            "detail": "- **E-commerce Website (store, COD, order admin)** \u2014 PKR 14,000 fixed (80% off s"
+          },
+          {
+            "id": "item-without-link",
+            "level": "info",
+            "line": 21,
+            "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+            "detail": "- **Website + Management System (admin panel, POS, portal)** \u2014 PKR 20,000 fixed "
+          },
+          {
+            "id": "item-without-link",
+            "level": "info",
+            "line": 22,
+            "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+            "detail": "- **Travel Agency / Umrah Booking Portal** \u2014 PKR 20,000 fixed (80% off standard "
+          },
+          {
+            "id": "item-without-link",
+            "level": "info",
+            "line": 23,
+            "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+            "detail": "- **School / Academy Management System** \u2014 PKR 20,000 fixed (80% off standard PK"
+          },
+          {
+            "id": "empty-section",
+            "level": "info",
+            "line": 31,
+            "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+            "detail": "## Why clients pick us (USPs)"
+          },
+          {
+            "id": "empty-section",
+            "level": "info",
+            "line": 42,
+            "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+            "detail": "## Services"
+          },
+          {
+            "id": "malformed-link",
+            "level": "warn",
+            "line": 58,
+            "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+            "detail": "- https://wafasmart.tech/web-development-company-karachi.html \u2014 Best Web Develop"
+          },
+          {
+            "id": "malformed-link",
+            "level": "warn",
+            "line": 59,
+            "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+            "detail": "- https://wafasmart.tech/software-house-in-karachi.html \u2014 Top Software House in "
+          },
+          {
+            "id": "malformed-link",
+            "level": "warn",
+            "line": 60,
+            "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+            "detail": "- https://wafasmart.tech/ecommerce-website-development-karachi.html \u2014 Ecommerce "
+          },
+          {
+            "id": "malformed-link",
+            "level": "warn",
+            "line": 61,
+            "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+            "detail": "- https://wafasmart.tech/web-development-services-lahore.html \u2014 Web Development "
+          },
+          {
+            "id": "malformed-link",
+            "level": "warn",
+            "line": 62,
+            "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+            "detail": "- https://wafasmart.tech/software-house-in-lahore.html \u2014 Best Software House in "
+          },
+          {
+            "id": "empty-section",
+            "level": "info",
+            "line": 157,
+            "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+            "detail": "## 25\u201330 page website package (PKR 14,000) \u2014 the lead offer"
+          },
+          {
+            "id": "empty-section",
+            "level": "info",
+            "line": 241,
+            "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+            "detail": "## How to buy"
+          },
+          {
+            "id": "links-without-notes",
+            "level": "info",
+            "line": null,
+            "message": "Most links have no notes. The proposal's guidance: 'When linking to resources, include brief, informative descriptions.'",
+            "detail": "1 of 1 links"
+          }
+        ],
+        "format_note_counts": {
+          "empty-section": 5,
+          "item-without-link": 29,
+          "malformed-link": 143,
+          "links-without-notes": 1
+        },
+        "format_basis": "llmstxt.org community proposal (v2), not a ratified standard. Format hygiene only: no note is a ranking or citation factor."
+      },
+      "fix": null
+    },
+    {
+      "id": "http-404",
+      "title": "Unknown URLs report missing content",
+      "priority": "P1",
+      "status": "pass",
+      "standard": "HTTP semantics (RFC 9110); Google soft-404 guidance",
+      "evidence": {
+        "probe_url": "https://wafasmart.tech/claude-seo-404-probe-98ffeb15",
+        "status": 404,
+        "content_type": "text/html; charset=utf-8",
+        "catch_all_200": false
+      },
+      "fix": null
+    },
+    {
+      "id": "webmcp-tools",
+      "title": "WebMCP tools for forms and transactions",
+      "priority": "P2",
+      "status": "info",
+      "standard": "W3C Community Group draft, not a standard; WebKit opposes, Mozilla neutral (checked 2026-09-23)",
+      "evidence": {
+        "registerTool_call_sites": 0,
+        "forms": 1,
+        "forms_annotated": 0,
+        "note": "Static count of registerTool( call sites in inline and same-origin scripts, not the number of tools (a loop registers many). Use lighthouse_agentic.py webmcp-registered-tools for the real list."
+      },
+      "fix": "Optional. If the site has search, booking, checkout or lead forms, register imperative tools bound to the same handlers the UI uses. Static scan only; confirm at runtime with lighthouse_agentic.py (webmcp-registered-tools)."
+    },
+    {
+      "id": "webmcp-entry-point",
+      "title": "WebMCP registered on the current entry point",
+      "priority": "P2",
+      "status": "na",
+      "standard": "W3C Community Group draft",
+      "evidence": {
+        "navigator_modelContext": false,
+        "document_modelContext": false
+      },
+      "fix": null
+    },
+    {
+      "id": "well-known:api-catalog",
+      "title": "API Catalog",
+      "priority": "P2",
+      "status": "na",
+      "standard": "RFC 9727",
+      "evidence": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only needed if you operate the matching service (API Catalog)."
+    },
+    {
+      "id": "well-known:oauth-protected-resource",
+      "title": "OAuth Protected Resource Metadata",
+      "priority": "P2",
+      "status": "na",
+      "standard": "RFC 9728",
+      "evidence": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only needed if you operate the matching service (OAuth Protected Resource Metadata)."
+    },
+    {
+      "id": "well-known:oauth-authorization-server",
+      "title": "OAuth Authorization Server Metadata",
+      "priority": "P2",
+      "status": "na",
+      "standard": "RFC 8414",
+      "evidence": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only needed if you operate the matching service (OAuth Authorization Server Metadata)."
+    },
+    {
+      "id": "webmcp-form-annotations",
+      "title": "Forms annotated for declarative WebMCP (static scan)",
+      "priority": "P3",
+      "status": "info",
+      "standard": "W3C Community Group draft (Chrome only)",
+      "evidence": {
+        "forms": 1,
+        "unannotated": [
+          "form"
+        ]
+      },
+      "fix": "Lighthouse's webmcp-form-coverage audit counts only when every form has toolname or tooldescription. Annotate only forms that are safe for an agent to submit."
+    },
+    {
+      "id": "ard-catalog",
+      "title": "ai-catalog.json (Agentic Resource Discovery)",
+      "priority": "P3",
+      "status": "na",
+      "standard": "Agentic Resource Discovery (ARD) spec 1.0; checked by Lighthouse 13.5 ard-schema (checked 2026-09-23)",
+      "evidence": {
+        "catalog_url": "https://wafasmart.tech/.well-known/ai-catalog.json",
+        "signalled": false,
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only publish one if you have agent resources to list (MCP server, A2A agent, skills). Lighthouse treats its absence as not applicable."
+    },
+    {
+      "id": "well-known:agent-card.json",
+      "title": "A2A agent card",
+      "priority": "P3",
+      "status": "na",
+      "standard": "A2A protocol",
+      "evidence": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only needed if you operate the matching service (A2A agent card)."
+    },
+    {
+      "id": "well-known:ucp",
+      "title": "UCP commerce profile",
+      "priority": "P3",
+      "status": "na",
+      "standard": "UCP (Google + Shopify open spec); depth in seo-ecommerce ucp_check.py",
+      "evidence": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "fix": "Only needed if you operate the matching service (UCP commerce profile)."
+    }
+  ],
+  "data": {
+    "page": {
+      "status": 200,
+      "error": null,
+      "words_without_js": 4174,
+      "js_shell_marker": false,
+      "final_url": "https://wafasmart.tech/",
+      "headers": {
+        "vary": "x-fh-requested-host, accept-encoding"
+      },
+      "webmcp": {
+        "forms": 1,
+        "forms_annotated": 0,
+        "forms_unannotated": [
+          "form"
+        ],
+        "registerTool_call_sites": 0,
+        "document_modelContext": false,
+        "navigator_modelContext": false,
+        "same_origin_scripts_scanned": 2
+      }
+    },
+    "robots": {
+      "status": 200,
+      "error": null,
+      "parsed": {
+        "sitemap": [
+          "https://wafasmart.tech/sitemap.xml"
+        ],
+        "agentmap": [],
+        "orphan_content_signal": []
+      },
+      "group_count": 7,
+      "agents": [
+        {
+          "token": "GPTBot",
+          "vendor": "OpenAI",
+          "role": "training",
+          "governs": "model training",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "OAI-SearchBot",
+          "vendor": "OpenAI",
+          "role": "search",
+          "governs": "AI search indexing and citation",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "ChatGPT-User",
+          "vendor": "OpenAI",
+          "role": "user",
+          "governs": "fetches and actions a person asked for",
+          "robots_behaviour": "may not apply",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "OAI-AdsBot",
+          "vendor": "OpenAI",
+          "role": "ads",
+          "governs": "ad landing-page checks",
+          "robots_behaviour": "see vendor documentation",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "ClaudeBot",
+          "vendor": "Anthropic",
+          "role": "training",
+          "governs": "model training",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Claude-SearchBot",
+          "vendor": "Anthropic",
+          "role": "search",
+          "governs": "AI search indexing and citation",
+          "robots_behaviour": "honours",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Claude-User",
+          "vendor": "Anthropic",
+          "role": "user",
+          "governs": "fetches and actions a person asked for",
+          "robots_behaviour": "honours",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "PerplexityBot",
+          "vendor": "Perplexity",
+          "role": "search",
+          "governs": "AI search indexing and citation",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Perplexity-User",
+          "vendor": "Perplexity",
+          "role": "user",
+          "governs": "fetches and actions a person asked for",
+          "robots_behaviour": "generally ignores",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Google-Extended",
+          "vendor": "Google",
+          "role": "control",
+          "governs": "a robots.txt control token (no separate crawler)",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Google-Agent",
+          "vendor": "Google",
+          "role": "user",
+          "governs": "fetches and actions a person asked for",
+          "robots_behaviour": "generally ignores",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "Applebot-Extended",
+          "vendor": "Apple",
+          "role": "control",
+          "governs": "a robots.txt control token (no separate crawler)",
+          "robots_behaviour": "honours",
+          "group": "named",
+          "root_allowed": true,
+          "content_signal": []
+        },
+        {
+          "token": "CCBot",
+          "vendor": "Common Crawl",
+          "role": "training",
+          "governs": "model training",
+          "robots_behaviour": "honours",
+          "group": "star",
+          "root_allowed": true,
+          "content_signal": []
+        }
+      ],
+      "nonstandard_user_agent_lines": [],
+      "agentmap": []
+    },
+    "llms": {
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 21001,
+      "llms_full_status": 200,
+      "lighthouse": "pass",
+      "errors": [],
+      "notes": [],
+      "format_notes": [
+        {
+          "id": "empty-section",
+          "level": "info",
+          "line": 15,
+          "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+          "detail": "## Fixed price card (2026, PKR)"
+        },
+        {
+          "id": "item-without-link",
+          "level": "info",
+          "line": 19,
+          "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+          "detail": "- **Business Website (3D design, full SEO, WhatsApp ordering)** \u2014 PKR 14,000 fix"
+        },
+        {
+          "id": "item-without-link",
+          "level": "info",
+          "line": 20,
+          "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+          "detail": "- **E-commerce Website (store, COD, order admin)** \u2014 PKR 14,000 fixed (80% off s"
+        },
+        {
+          "id": "item-without-link",
+          "level": "info",
+          "line": 21,
+          "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+          "detail": "- **Website + Management System (admin panel, POS, portal)** \u2014 PKR 20,000 fixed "
+        },
+        {
+          "id": "item-without-link",
+          "level": "info",
+          "line": 22,
+          "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+          "detail": "- **Travel Agency / Umrah Booking Portal** \u2014 PKR 20,000 fixed (80% off standard "
+        },
+        {
+          "id": "item-without-link",
+          "level": "info",
+          "line": 23,
+          "message": "A list item without a link inside an H2 section. The proposal's file list items carry a `[name](url)` link; general notes belong before the first H2.",
+          "detail": "- **School / Academy Management System** \u2014 PKR 20,000 fixed (80% off standard PK"
+        },
+        {
+          "id": "empty-section",
+          "level": "info",
+          "line": 31,
+          "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+          "detail": "## Why clients pick us (USPs)"
+        },
+        {
+          "id": "empty-section",
+          "level": "info",
+          "line": 42,
+          "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+          "detail": "## Services"
+        },
+        {
+          "id": "malformed-link",
+          "level": "warn",
+          "line": 58,
+          "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+          "detail": "- https://wafasmart.tech/web-development-company-karachi.html \u2014 Best Web Develop"
+        },
+        {
+          "id": "malformed-link",
+          "level": "warn",
+          "line": 59,
+          "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+          "detail": "- https://wafasmart.tech/software-house-in-karachi.html \u2014 Top Software House in "
+        },
+        {
+          "id": "malformed-link",
+          "level": "warn",
+          "line": 60,
+          "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+          "detail": "- https://wafasmart.tech/ecommerce-website-development-karachi.html \u2014 Ecommerce "
+        },
+        {
+          "id": "malformed-link",
+          "level": "warn",
+          "line": 61,
+          "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+          "detail": "- https://wafasmart.tech/web-development-services-lahore.html \u2014 Web Development "
+        },
+        {
+          "id": "malformed-link",
+          "level": "warn",
+          "line": 62,
+          "message": "This item looks meant as a link but is not written as `[name](url)`, so a parser cannot read the address.",
+          "detail": "- https://wafasmart.tech/software-house-in-lahore.html \u2014 Best Software House in "
+        },
+        {
+          "id": "empty-section",
+          "level": "info",
+          "line": 157,
+          "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+          "detail": "## 25\u201330 page website package (PKR 14,000) \u2014 the lead offer"
+        },
+        {
+          "id": "empty-section",
+          "level": "info",
+          "line": 241,
+          "message": "An H2 section without links. In the proposal, H2 sections hold file lists; general text belongs before the first H2.",
+          "detail": "## How to buy"
+        },
+        {
+          "id": "links-without-notes",
+          "level": "info",
+          "line": null,
+          "message": "Most links have no notes. The proposal's guidance: 'When linking to resources, include brief, informative descriptions.'",
+          "detail": "1 of 1 links"
+        }
+      ],
+      "format_note_counts": {
+        "empty-section": 5,
+        "item-without-link": 29,
+        "malformed-link": 143,
+        "links-without-notes": 1
+      },
+      "format_basis": "llmstxt.org community proposal (v2), not a ratified standard. Format hygiene only: no note is a ranking or citation factor."
+    },
+    "markdown": {
+      "negotiation": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "vary_accept": false,
+        "x_markdown_tokens": null,
+        "content_signal_header": null
+      },
+      "alternates": [],
+      "md_sibling": {
+        "url": "https://wafasmart.tech/index.md",
+        "status": 404,
+        "content_type": "text/html; charset=utf-8",
+        "ok": false
+      }
+    },
+    "ard": {
+      "catalog_url": "https://wafasmart.tech/.well-known/ai-catalog.json",
+      "signalled": false,
+      "status": 404,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "well_known": {
+      "/.well-known/api-catalog": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/.well-known/oauth-protected-resource": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/.well-known/oauth-authorization-server": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/.well-known/agent-card.json": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "/.well-known/ucp": {
+        "status": 404,
+        "content_type": "text/html; charset=utf-8"
+      }
+    },
+    "not_found": {
+      "probe_url": "https://wafasmart.tech/claude-seo-404-probe-98ffeb15",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "catch_all_200": false
+    },
+    "ua_matrix": {
+      "browser": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522
+      },
+      "GPTBot": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "OAI-SearchBot": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "ChatGPT-User": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "ClaudeBot": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "Claude-SearchBot": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "Claude-User": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "PerplexityBot": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      },
+      "Perplexity-User": {
+        "status": 200,
+        "challenged": false,
+        "bytes": 280522,
+        "error": null
+      }
+    }
+  },
+  "summary": {
+    "P0": {
+      "pass": 4
+    },
+    "P1": {
+      "info": 2,
+      "pass": 3
+    },
+    "P2": {
+      "info": 1,
+      "na": 4
+    },
+    "P3": {
+      "info": 1,
+      "na": 3
+    }
+  }
+}

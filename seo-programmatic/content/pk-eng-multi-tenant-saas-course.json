@@ -1,0 +1,227 @@
+{
+ "h1": "Multi-Tenant SaaS Course",
+ "aeo_answer": "Multi-Tenant SaaS Course from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "Build a SaaS that serves many businesses safely: tenant isolation, billing, onboarding and scaling on Next.js — the architecture that makes it a product. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Tenant data leaking between customers",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "Billing added as an afterthought",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "Onboarding that loses the tenant before week one",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "design tenant isolation that does not leak data",
+   "desc": "You design tenant isolation that does not leak data"
+  },
+  {
+   "title": "build cross-tenant auth and role management",
+   "desc": "You build cross-tenant auth and role management"
+  },
+  {
+   "title": "implement billing with plans and subscriptions",
+   "desc": "You implement billing with plans and subscriptions"
+  },
+  {
+   "title": "create an onboarding flow that reduces churn",
+   "desc": "You create an onboarding flow that reduces churn"
+  },
+  {
+   "title": "plan the scaling and deployment architecture",
+   "desc": "You plan the scaling and deployment architecture"
+  },
+  {
+   "title": "ship a SaaS module that serves real tenants",
+   "desc": "You ship a SaaS module that serves real tenants"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "Tenant isolation: the models and the boundaries. You design tenant isolation: the data model, the boundaries and the test that proves one tenant cannot see another."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Authentication and roles across tenants. You build cross-tenant authentication and role management that stays correct as tenants and roles grow."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Billing: plans, subscriptions and the money model. You implement billing: plans, subscriptions and the money model that keeps the revenue ledger straight."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Onboarding: the first-run that makes a tenant stay. You create the onboarding flow that makes a tenant stay, because first-run is where churn starts."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Scaling: data, performance and the deployment shape. You plan the scaling and deployment architecture: data, performance and the release shape for many tenants."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For production web developers who want to build a SaaS that serves many businesses safely. Production web development experience is the baseline; the multi-tenant layer is the course."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You build a SaaS module with real tenant isolation, cross-tenant auth, billing with plans and subscriptions, and an onboarding flow — structured to serve real tenants without leaking data between them."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Do I need SaaS experience to join?",
+   "a": "Production web development experience is the baseline; the course builds the multi-tenant layer on top of skills you already have."
+  },
+  {
+   "q": "Is tenant isolation covered properly?",
+   "a": "It is the first module: the data model, the boundaries and the testing that proves one tenant cannot see another."
+  },
+  {
+   "q": "Which stack does the course use?",
+   "a": "Next.js for the front end and a production back end pattern; the architecture lessons carry to other stacks as well."
+  },
+  {
+   "q": "Will I have something to show?",
+   "a": "You ship a working SaaS module with real tenant isolation and billing — a portfolio piece that demonstrates product thinking."
+  },
+  {
+   "q": "Is it online or in Lahore?",
+   "a": "Live online from anywhere in Pakistan or the Gulf, or on-campus in Lahore, with recordings after every class."
+  }
+ ],
+ "cta": [
+  "Start the SaaS course",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "Multi-Tenant SaaS Course",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Tenant isolation, billing, onboarding and scaling on Next.js. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

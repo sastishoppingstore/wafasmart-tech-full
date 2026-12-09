@@ -1,0 +1,121 @@
+/* ============================================================
+   WAFA Smart Tech — /tools INDEX page only (2026 home design).
+   Loaded exclusively by build/tools-build.js when it renders the
+   tools index; single-tool pages, category pages, demos and blog
+   articles never reference this file.
+   It borrows the home token set (--bg/--card/--cyan/--gold, .w-wrap,
+   .w-sec, .w-kicker, .w-btn*, .w-reveal) from /assets/css/home2026.*.css
+   and scopes every override to `html[data-page="tools/index.html"]`
+   so nothing can leak onto a shared page.
+   ============================================================ */
+
+/* ---------- shell: drop the old tools background + fixed-nav offsets ---------- */
+html[data-page="tools/index.html"] body{background:var(--bg,#070B16)}
+html[data-page="tools/index.html"] body::before,
+html[data-page="tools/index.html"] body::after{display:none!important}
+html[data-page="tools/index.html"] .bcrumbs{padding-top:18px}
+html[data-page="tools/index.html"] .tools-main{padding-bottom:clamp(40px,6vw,80px)}
+html[data-page="tools/index.html"] main.moved-up>.w-wrap:first-child{margin-top:-34px}
+
+/* ---------- hero band ---------- */
+.wt-hero{position:relative;padding:clamp(34px,5vw,64px) 0 clamp(26px,3.4vw,40px);text-align:center}
+.wt-hero h1{font-size:clamp(2rem,4.6vw,3.5rem);line-height:1.1;letter-spacing:-.03em;margin:0 auto;max-width:22ch}
+.wt-lead{margin:16px auto 0;max-width:64ch;color:var(--txt2,#aab8e6);font-size:clamp(1rem,1.4vw,1.1rem);line-height:1.65}
+.wt-note{display:inline-flex;align-items:center;gap:9px;margin:20px auto 0;padding:9px 16px;border-radius:999px;
+  border:1px solid rgba(37,230,213,.3);background:rgba(37,230,213,.07);color:#bff6ee;font-size:.86rem;font-weight:600}
+.wt-note svg{width:17px;height:17px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wt-ur{display:block;margin:14px auto 0;max-width:64ch;color:var(--txt3,#7382ad);font-family:var(--ffur,"Noto Nastaliq Urdu",system-ui);line-height:2.3;font-size:.95rem}
+.wt-ur[hidden]{display:none}
+
+/* ---------- search / filter ---------- */
+.wt-search{display:flex;align-items:center;gap:12px;max-width:680px;margin:26px auto 0;padding:8px 8px 8px 16px;
+  border-radius:14px;border:1px solid var(--border2,rgba(146,169,255,.3));background:linear-gradient(160deg,rgba(17,27,48,.92),rgba(9,15,30,.95));
+  box-shadow:0 18px 44px rgba(2,6,18,.45)}
+.wt-search:focus-within{border-color:rgba(37,230,213,.55);box-shadow:0 20px 50px rgba(2,6,18,.5),0 0 0 3px rgba(37,230,213,.14)}
+.wt-search .wt-mag{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:var(--cyan,#25E6D5);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wt-q{flex:1;min-width:0;background:transparent;border:0;color:var(--txt,#eaf0ff);font-family:inherit;font-size:1rem;padding:10px 0}
+.wt-q::placeholder{color:#8fa1d6}
+.wt-q:focus{outline:none}
+.wt-count{flex:0 0 auto;font-family:var(--mono,ui-monospace,monospace);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cyan,#25E6D5);background:rgba(37,230,213,.12);border:1px solid rgba(37,230,213,.28);padding:7px 12px;border-radius:10px;white-space:nowrap}
+.wt-clear{flex:0 0 auto;width:38px;height:38px;border-radius:10px;border:1px solid var(--border2,rgba(146,169,255,.3));
+  background:rgba(255,255,255,.04);color:var(--txt2,#aab8e6);cursor:pointer;display:none;place-items:center;font-family:inherit}
+.wt-clear svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.wt-search.has-q .wt-clear{display:grid}
+.wt-hint{margin:12px auto 0;color:var(--txt3,#7382ad);font-size:.86rem;max-width:60ch}
+
+/* ---------- category sections ---------- */
+.wt-cat{padding:clamp(22px,3vw,34px) 0 clamp(6px,1vw,12px)}
+.wt-cat.first{padding-top:clamp(10px,1.6vw,18px)}
+.wt-cat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  margin-bottom:clamp(16px,2.4vw,24px);padding-bottom:14px;border-bottom:1px solid var(--border,rgba(148,169,255,.16))}
+.wt-cat-head .wt-titles{display:flex;flex-direction:column;gap:2px}
+.wt-cat-head h2{font-size:clamp(1.25rem,2.4vw,1.7rem);letter-spacing:-.02em;margin:0}
+.wt-cat-all{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:11px;
+  border:1px solid var(--border2,rgba(146,169,255,.3));background:rgba(255,255,255,.04);
+  color:var(--txt,#eaf0ff);font-size:.82rem;font-weight:700;text-decoration:none;white-space:nowrap;
+  transition:border-color .2s,color .2s,transform .24s var(--ease,cubic-bezier(.22,.61,.36,1))}
+.wt-cat-all svg{width:15px;height:15px;fill:none;stroke:var(--cyan,#25E6D5);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wt-cat-all:hover{border-color:rgba(37,230,213,.5);color:var(--cyan,#25E6D5);transform:translateY(-2px)}
+
+/* ---------- tool cards ---------- */
+.wt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(272px,100%),1fr));gap:14px}
+.wt-card{position:relative;display:flex;align-items:flex-start;gap:13px;padding:17px 18px;border-radius:15px;
+  border:1px solid var(--border,rgba(148,169,255,.16));
+  background:linear-gradient(165deg,rgba(17,27,48,.86),rgba(9,15,30,.8));
+  color:var(--txt,#eaf0ff);text-decoration:none;overflow:hidden;
+  transition:transform .3s var(--ease,cubic-bezier(.22,.61,.36,1)),border-color .3s,box-shadow .3s}
+.wt-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
+  background:radial-gradient(320px circle at 50% 0%,var(--acc-soft,rgba(37,230,213,.1)),transparent 60%);transition:opacity .3s}
+.wt-card:hover{transform:translateY(-4px);border-color:var(--acc-line,rgba(37,230,213,.45));box-shadow:0 24px 52px rgba(2,6,18,.55)}
+.wt-card:hover::after{opacity:1}
+.wt-card:focus-visible{outline:2px solid var(--cyan,#25E6D5);outline-offset:3px}
+.wt-ic{flex:0 0 auto;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--acc-soft,rgba(37,230,213,.14));border:1px solid var(--acc-line,rgba(37,230,213,.28));color:var(--acc,#25E6D5)}
+.wt-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wt-txt{min-width:0;display:flex;flex-direction:column;gap:4px}
+.wt-txt b{font-size:.97rem;line-height:1.3;font-weight:700;letter-spacing:-.01em;overflow-wrap:break-word}
+.wt-txt small{color:var(--txt2,#aab8e6);font-size:.83rem;line-height:1.5;overflow-wrap:break-word}
+.wt-go{margin-left:auto;align-self:center;flex:0 0 auto;width:18px;height:18px;fill:none;
+  stroke:var(--acc,#25E6D5);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.45;transition:opacity .25s,transform .25s}
+.wt-card:hover .wt-go{opacity:1;transform:translateX(3px)}
+/* per-category accents (home palette) */
+.wt-card.image{--acc:#F2C879;--acc-soft:rgba(242,200,121,.13);--acc-line:rgba(242,200,121,.32)}
+.wt-card.pdf{--acc:#438BFF;--acc-soft:rgba(67,139,255,.15);--acc-line:rgba(67,139,255,.34)}
+.wt-card.calc{--acc:#825BFF;--acc-soft:rgba(130,91,255,.16);--acc-line:rgba(130,91,255,.34)}
+.wt-card.text{--acc:#25E6D5;--acc-soft:rgba(37,230,213,.14);--acc-line:rgba(37,230,213,.32)}
+
+/* ---------- filter states ---------- */
+.wt-card[hidden],.wt-cat[hidden]{display:none}
+.wt-empty{margin:clamp(18px,3vw,30px) 0 0;padding:18px 20px;border-radius:14px;border:1px dashed var(--border2,rgba(146,169,255,.3));
+  background:rgba(11,18,36,.6);color:var(--txt2,#aab8e6);font-size:.92rem;text-align:center}
+.wt-empty[hidden]{display:none}
+
+/* ---------- right-to-left (Urdu view) ---------- */
+[dir="rtl"] .wt-card{gap:12px}
+[dir="rtl"] .wt-go{transform:none}
+[dir="rtl"] .wt-card:hover .wt-go{transform:translateX(-3px)}
+[dir="rtl"] .wt-cat-all svg{transform:rotate(180deg)}
+
+/* ---------- mobile ---------- */
+@media (max-width:680px){
+  .wt-search{max-width:100%;padding:6px 6px 6px 12px}
+  .wt-count{font-size:.66rem;padding:6px 9px}
+  .wt-cat-head{align-items:flex-start}
+  .wt-grid{gap:12px}
+  .wt-card{padding:15px 15px}
+  .wt-go{display:none}
+}
+@media (max-width:430px){
+  .wt-hero h1{max-width:100%}
+  .wt-cat-all{padding:8px 12px;font-size:.78rem}
+  .wt-ic{width:38px;height:38px}
+}
+
+/* ---------- reduced motion: no lift, no fades, content always visible ---------- */
+@media (prefers-reduced-motion:reduce){
+  html[data-page="tools/index.html"] .wt-card,
+  html[data-page="tools/index.html"] .wt-cat-all{transform:none!important}
+  html[data-page="tools/index.html"] .wt-card::after{opacity:0!important}
+  .js html[data-page="tools/index.html"] .w-reveal{opacity:1;transform:none}
+}

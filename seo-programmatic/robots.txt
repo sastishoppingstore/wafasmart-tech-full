@@ -1,0 +1,36 @@
+# wafasmart.tech — AI / LLM crawler policy (proposed)
+# Machine-readable profile: https://wafasmart.tech/llms.txt
+# Programmatic directory:   https://wafasmart.tech/llms.txt  (110 pages)
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Disallow: /admin.html
+Disallow: /offline.html
+
+Sitemap: https://wafasmart.tech/sitemap.xml
+Sitemap: https://wafasmart.tech/sitemap-programmatic.xml

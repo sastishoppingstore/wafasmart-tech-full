@@ -1,0 +1,227 @@
+{
+ "h1": "PHP MySQL Course for POS Systems",
+ "aeo_answer": "PHP MySQL Course for POS Systems from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "Build the billing, inventory, receipts and reports a real POS runs on — in the PHP and MySQL stack that most Pakistani counters already use. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "POS demos that fall apart with real stock",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "Receipts that break on real printers",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No stock and no daily close",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "design a POS data model that holds real stock",
+   "desc": "You design a POS data model that holds real stock"
+  },
+  {
+   "title": "build a billing engine with split and partial payments",
+   "desc": "You build a billing engine with split and partial payments"
+  },
+  {
+   "title": "generate correct receipts for the thermal printer",
+   "desc": "You generate correct receipts for the thermal printer"
+  },
+  {
+   "title": "manage purchases",
+   "desc": "You manage purchases, adjustments and stock counts"
+  },
+  {
+   "title": "write the daily close report owners trust",
+   "desc": "You write the daily close report owners trust"
+  },
+  {
+   "title": "ship a working counter system end to end",
+   "desc": "You ship a working counter system end to end"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "POS data model: items, stock, sales and shifts. You design the POS data model: items, stock, sales and shifts, and the ledger that ties them together."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Billing engine: cart, payments, split and partial. You build the billing engine: the cart, payments, split and partial, and the edge cases a real counter hits."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Receipt generation and the thermal printer output. You generate the receipt and wire it to the thermal printer, verifying every field prints correctly."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Inventory: purchases, adjustments and stock counts. You manage inventory: purchases, adjustments and stock counts that reconcile with the shelf."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Reports: the daily close the owner actually reads. You write the daily close report — cash, card, digital and tax — that the owner reads every morning."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For PHP developers and business owners who want a POS in the stack most Pakistani counters already run on. Basic PHP and SQL help; the course builds the fundamentals as it goes."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You build a working counter system: billing with split and partial payments, inventory that moves on every sale, correct receipts on the thermal printer, and the daily close report the owner trusts."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Why PHP and MySQL for a POS?",
+   "a": "Because most Pakistani counters and their existing systems run on PHP and MySQL; the skills fit the market and the host where the system will live."
+  },
+  {
+   "q": "Will I build a working POS?",
+   "a": "Yes — billing, inventory, receipts and the daily close, running on a real printer at the end of the course."
+  },
+  {
+   "q": "Do I need prior PHP experience?",
+   "a": "Basic PHP and SQL is helpful; the course starts from the data model and builds up, so the fundamentals are covered as we go."
+  },
+  {
+   "q": "Is this the same as a web development course?",
+   "a": "No — it is a focused build: a counter system, not a marketing site. It is the course clients ask about when they want POS work."
+  },
+  {
+   "q": "Can I use what I build for a business?",
+   "a": "The end result is a working counter system you can deploy for a real business or use as the basis for client POS projects."
+  }
+ ],
+ "cta": [
+  "Start the PHP MySQL POS course",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "PHP MySQL Course for POS Systems",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Billing, inventory, receipts and reporting with PHP and MySQL. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

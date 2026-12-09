@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wafasmart.tech/locations/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/lahore/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/lahore/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/lahore/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/karachi/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/karachi/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/karachi/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/islamabad/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/islamabad/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/islamabad/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/rawalpindi/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/rawalpindi/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/rawalpindi/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/faisalabad/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/faisalabad/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/faisalabad/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/multan/pos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/multan/pos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/multan/pos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/peshawar/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/peshawar/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/peshawar/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/sialkot/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/sialkot/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/sialkot/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/gujranwala/pos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/gujranwala/pos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/gujranwala/pos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/quetta/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/quetta/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/quetta/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/hyderabad/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/hyderabad/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/hyderabad/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/bahawalpur/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/bahawalpur/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/bahawalpur/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/sargodha/pos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/sargodha/pos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/sargodha/pos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/sahiwal/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/sahiwal/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/sahiwal/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/swat/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/swat/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/swat/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/mardan/pos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/mardan/pos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/mardan/pos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/abbottabad/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/abbottabad/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/abbottabad/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/gujrat/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/gujrat/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/gujrat/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/sheikhupura/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/sheikhupura/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/sheikhupura/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/kasur/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/kasur/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/kasur/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/okara/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/okara/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/okara/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/rahim-yar-khan/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/rahim-yar-khan/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/rahim-yar-khan/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/dera-ghazi-khan/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/dera-ghazi-khan/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/dera-ghazi-khan/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/larkana/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/larkana/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/larkana/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/sukkur/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/sukkur/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/sukkur/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/mirpur/pos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/mirpur/pos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/mirpur/pos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/muzaffarabad/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/muzaffarabad/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/muzaffarabad/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/gilgit/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/gilgit/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/gilgit/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/wah-cantt/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/wah-cantt/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/wah-cantt/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/locations/jhelum/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/locations/jhelum/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/locations/jhelum/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/clinics.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/clinics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/clinics.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/hospitals.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/hospitals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/hospitals.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/dental-centers.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/dental-centers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/dental-centers.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/pharmacies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/pharmacies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/pharmacies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/real-estate-agencies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/real-estate-agencies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/real-estate-agencies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/travel-umrah-agencies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/travel-umrah-agencies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/travel-umrah-agencies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/schools.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/schools.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/schools.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/colleges.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/colleges.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/colleges.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/academies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/academies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/academies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/supermarkets.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/supermarkets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/supermarkets.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/restaurants.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/restaurants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/restaurants.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/textile-factories.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/textile-factories.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/textile-factories.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/construction-companies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/construction-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/construction-companies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/logistics-courier.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/logistics-courier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/logistics-courier.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/law-firms.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/law-firms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/law-firms.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/ecommerce-brands.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/ecommerce-brands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/ecommerce-brands.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/hotels.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/hotels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/hotels.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/car-rentals.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/car-rentals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/car-rentals.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/gyms.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/gyms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/gyms.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/salons.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/salons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/salons.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/distributors.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/distributors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/distributors.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/wholesale-traders.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/wholesale-traders.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/wholesale-traders.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/accounting-firms.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/accounting-firms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/accounting-firms.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/solar-companies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/solar-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/solar-companies.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/industries/ngos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/industries/ngos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/industries/ngos.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/riyadh/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/riyadh/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/riyadh/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/riyadh/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/riyadh/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/riyadh/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/riyadh/zatca.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/riyadh/zatca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/riyadh/zatca.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/riyadh/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/riyadh/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/riyadh/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jeddah/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jeddah/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jeddah/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jeddah/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jeddah/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jeddah/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jeddah/zatca.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jeddah/zatca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jeddah/zatca.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jeddah/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jeddah/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jeddah/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dammam/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/dammam/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dammam/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dammam/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/dammam/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dammam/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dammam/zatca.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/dammam/zatca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dammam/zatca.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/khobar/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/khobar/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/khobar/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/khobar/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/khobar/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/khobar/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/makkah/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/makkah/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/makkah/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/makkah/travel.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/makkah/travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/makkah/travel.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/makkah/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/makkah/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/makkah/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/madinah/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/madinah/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/madinah/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/madinah/travel.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/madinah/travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/madinah/travel.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jubail/industrial.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jubail/industrial.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jubail/industrial.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/jubail/zatca.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/jubail/zatca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/jubail/zatca.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/tabuk/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/tabuk/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/tabuk/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/tabuk/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/tabuk/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/tabuk/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dubai/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/dubai/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dubai/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dubai/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/dubai/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dubai/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dubai/fta.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/dubai/fta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dubai/fta.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/dubai/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/dubai/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/dubai/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/abu-dhabi/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/abu-dhabi/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/abu-dhabi/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/abu-dhabi/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/abu-dhabi/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/abu-dhabi/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/abu-dhabi/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/abu-dhabi/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/abu-dhabi/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/sharjah/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/sharjah/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/sharjah/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/sharjah/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/sharjah/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/sharjah/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/sharjah/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/sharjah/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/sharjah/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/ajman/web.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/ajman/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/ajman/web.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/ajman/erp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/ajman/erp.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/ajman/erp.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/ajman/ai.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/ajman/ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/ajman/ai.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/ai-agent-development-course-pakistan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/ai-agent-development-course-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/ai-agent-development-course-pakistan.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/whatsapp-automation-course-pakistan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/whatsapp-automation-course-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/whatsapp-automation-course-pakistan.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/laravel-erp-development-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/laravel-erp-development-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/laravel-erp-development-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/nextjs-seo-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/nextjs-seo-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/nextjs-seo-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/pos-hardware-setup-pakistan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/pos-hardware-setup-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/pos-hardware-setup-pakistan.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/ai-voice-agent-development-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/ai-voice-agent-development-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/ai-voice-agent-development-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/full-stack-ai-bootcamp-pakistan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/full-stack-ai-bootcamp-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/full-stack-ai-bootcamp-pakistan.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/react-dashboard-erp-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/react-dashboard-erp-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/react-dashboard-erp-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/php-mysql-pos-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/php-mysql-pos-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/php-mysql-pos-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/whatsapp-cloud-api-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/whatsapp-cloud-api-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/whatsapp-cloud-api-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/n8n-automation-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/n8n-automation-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/n8n-automation-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/erp-architecture-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/erp-architecture-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/erp-architecture-course.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/fbr-pos-integration-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/fbr-pos-integration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/fbr-pos-integration-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/guides/mada-integration-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/guides/mada-integration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/guides/mada-integration-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/ar/guides/paytabs-integration-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://wafasmart.tech/ar/guides/paytabs-integration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/guides/paytabs-integration-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/clinic-management-system-build-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/clinic-management-system-build-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/clinic-management-system-build-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/travel-umrah-portal-build-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/travel-umrah-portal-build-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/travel-umrah-portal-build-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/ai-receptionist-build-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/ai-receptionist-build-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/ai-receptionist-build-guide.html"/>
+  </url>
+  <url>
+    <loc>https://wafasmart.tech/courses/multi-tenant-saas-course.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://wafasmart.tech/courses/multi-tenant-saas-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/courses/multi-tenant-saas-course.html"/>
+  </url>
+</urlset>

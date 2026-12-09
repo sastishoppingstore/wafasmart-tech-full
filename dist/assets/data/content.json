@@ -1,13 +1,17 @@
 {
-  "exportedAt": "2026-11-02T12:20:24.097Z",
+  "exportedAt": "2026-11-24T19:58:37.467Z",
   "price": 14000,
   "tiers": {
     "website": 14000,
     "management": 20000,
-    "ai": 23500,
-    "android": 30000,
-    "ios": 35000,
-    "windows": 30000,
+    "ai": 25000,
+    "voice": 25000,
+    "travelPortal": 20000,
+    "school": 20000,
+    "erp": 20000,
+    "android": 20000,
+    "ios": 25000,
+    "windows": 17000,
     "design": 14000
   },
   "site": {
@@ -19,7 +23,7 @@
       "whatsapp": "923246627054",
       "whatsappDisplay": "0324 6627054",
       "phoneRaw": "+92 324 6627054",
-      "email": "info@wafasmart.tech",
+      "email": "devcommunitypk@gmail.com",
       "address": "Lahore-Sharqpur Road, near 20 km, Lahore, Punjab, Pakistan",
       "addressUr": "لاہور شہر پور روڈ، تقریباً 20 کلومیٹر، لاہور، پنجاب، پاکستان",
       "hours": "Mon – Sat · 10:00 AM – 8:00 PM (PKT)",
@@ -33,213 +37,229 @@
       },
       {
         "n": "Website + Management",
-        "price": 20000
+        "price": 25000
       },
       {
         "n": "AI Agent / Voice",
-        "price": 23500
+        "price": 25000
       },
       {
-        "n": "Android / Windows App",
-        "price": 30000
+        "n": "Android App",
+        "price": 20000
+      },
+      {
+        "n": "Windows App",
+        "price": 17000
       },
       {
         "n": "iOS App",
-        "price": 35000
+        "price": 25000
+      },
+      {
+        "n": "School Management System",
+        "price": 20000
+      },
+      {
+        "n": "Travel Booking Portal",
+        "price": 20000
+      },
+      {
+        "n": "Full ERP System",
+        "price": 20000
       }
     ],
     "services": [
       {
         "slug": "ai-agents",
         "name": "AI Agents & Automation",
-        "price": 23500,
-        "priceNote": "AI / voice"
+        "price": 25000,
+        "priceNote": "Custom software · AI & automation"
       },
       {
         "slug": "voice-agents",
         "name": "Voice AI Agents",
-        "price": 23500,
-        "priceNote": "AI / voice"
+        "price": 25000,
+        "priceNote": "Custom software · AI & automation"
       },
       {
         "slug": "ai-receptionist",
         "name": "AI Receptionist",
-        "price": 23500,
-        "priceNote": "AI / voice"
+        "price": 25000,
+        "priceNote": "Custom software · AI & automation"
       },
       {
         "slug": "website-design",
         "name": "Business Website (3D · SEO)",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "travel-agency",
         "name": "Travel Agency Website & Booking",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "hotel-website",
         "name": "Hotel & Resort Website (Booking)",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "school-website",
         "name": "School Website & Admission Portal",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "hospital-website",
         "name": "Hospital & Clinic Website + OPD",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "property-portal",
         "name": "Property Dealer Portal",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "management-system",
         "name": "Management System (ERP · Web/App)",
         "price": 20000,
-        "priceNote": "Website + management"
+        "priceNote": "Management system / portal"
       },
       {
         "slug": "job-portal",
         "name": "Job & Earning Portals",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "website-management",
         "name": "Website Management System",
         "price": 20000,
-        "priceNote": "Website + management"
+        "priceNote": "Management system / portal"
       },
       {
         "slug": "android-app",
         "name": "Android App Development",
-        "price": 30000,
-        "priceNote": "Android / Windows app"
+        "price": 20000,
+        "priceNote": "Management system / portal"
       },
       {
         "slug": "ios-app",
         "name": "iOS App Development",
-        "price": 35000,
-        "priceNote": "iOS app"
+        "price": 25000,
+        "priceNote": "Custom software · AI & automation"
       },
       {
         "slug": "windows-app",
         "name": "Windows Desktop Software",
-        "price": 30000,
-        "priceNote": "Android / Windows app"
+        "price": 17000,
+        "priceNote": "Windows app"
       },
       {
         "slug": "whatsapp-bot",
         "name": "WhatsApp Chatbot & Auto-Reply",
-        "price": 23500,
-        "priceNote": "AI / voice"
+        "price": 25000,
+        "priceNote": "Custom software · AI & automation"
       },
       {
         "slug": "design-studio",
         "name": "CV, Logo & Brand Design",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "food-restaurant",
         "name": "Restaurant & Food Delivery Site",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "ecommerce-store",
         "name": "E-commerce Online Store",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "lms-platform",
         "name": "Online Courses Platform (LMS)",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "donation-platform",
         "name": "Donation & Zakat Platform",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "salon-booking",
         "name": "Salon, Spa & Clinic Booking",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "gym-fitness",
         "name": "Gym & Fitness Studio Site",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "car-dealer",
         "name": "Car Dealer & Rental Website",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "event-wedding",
         "name": "Event & Wedding Website",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "courier-logistics",
         "name": "Courier & Logistics Tracking",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "pharmacy-store",
         "name": "Pharmacy & Medical Store Site",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "mosque-website",
         "name": "Masjid & Islamic Centre Site",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "import-export",
         "name": "Import–Export & Trading Site",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "pos-billing",
         "name": "POS & Billing Software",
         "price": 20000,
-        "priceNote": "Website + management"
+        "priceNote": "Management system / portal"
       },
       {
         "slug": "law-firm",
         "name": "Law Firm & Consulting Profile",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       },
       {
         "slug": "banquet-hall",
         "name": "Shaadi Hall & Banquet Booking",
         "price": 14000,
-        "priceNote": "Website"
+        "priceNote": "Website — free shared hosting included"
       }
     ],
     "recovery": [

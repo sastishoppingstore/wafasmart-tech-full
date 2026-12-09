@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية</title>
+<meta name="description" content="دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.">
+<link rel="canonical" href="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html">
+<link rel="alternate" hreflang="ar" href="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html"><link rel="alternate" hreflang="x-default" href="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wafa Smart Tech">
+<meta property="og:title" content="دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية">
+<meta property="og:description" content="دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.">
+<meta property="og:url" content="https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html">
+<meta property="og:image" content="https://wafasmart.tech/assets/img/og-cover.jpg">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية">
+<meta name="twitter:description" content="دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32"><link rel="icon" href="/assets/img/favicon-16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sora-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/css/styles.css" as="style"><link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="/assets/css/3d.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Wafa Smart Tech","url":"https://wafasmart.tech","logo":"https://wafasmart.tech/assets/img/logo.png","description":"Wafa Smart Tech, Lahore — AWS & Google certified team, Engr. Jamshaid Rana. Fixed rates: website PKR 14,000 with free shared hosting year one, website + management and ERP-POS modules PKR 20,000, AI agents PKR 25,000. 3 free demo designs before build, 100% source-code handover.","email":"devcommunitypk@gmail.com","foundingDate":"2023","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"contactPoint":[{"@type":"ContactPoint","telephone":"+92 324 6627054","contactType":"sales","areaServed":"PK"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Wafa Smart Tech","url":"https://wafasmart.tech","inLanguage":["en","ar"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html#article","headline":"دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية","description":"دليل دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: خطوات عملية بالعربية مع أمثلة كود جاهزة، يغطي الإعداد والتكامل والحالات الحدّية والتسوية اليومية. الدليل متاح كوثيقة أو كدورة مباشرة، وننفذ التكامل نفسه كخدمة بسعر ثابت مكتوب قبل البدء مع تسليم كامل لكود المصدر. راسلنا واتساب +92 324 6627054 للاقتباس والجدول.","url":"https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html","image":"https://wafasmart.tech/assets/img/og-cover.jpg","inLanguage":"ar","author":{"@type":"Organization","name":"Wafa Smart Tech","url":"https://wafasmart.tech"},"publisher":{"@type":"Organization","name":"Wafa Smart Tech","url":"https://wafasmart.tech","logo":{"@type":"ImageObject","url":"https://wafasmart.tech/assets/img/logo.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","@id":"https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html#howto","name":"دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية","description":"دليل دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: خطوات عملية بالعربية مع أمثلة كود جاهزة، يغطي الإعداد والتكامل والحالات الحدّية والتسوية اليومية. الدليل متاح كوثيقة أو كدورة مباشرة، وننفذ التكامل نفسه كخدمة بسعر ثابت مكتوب قبل البدء مع تسليم كامل لكود المصدر. راسلنا واتساب +92 324 6627054 للاقتباس والجدول.","inLanguage":"ar","step":[{"@type":"HowToStep","name":"الوحدة 1","text":"متطلبات المرحلة الثانية: الاندماج المباشر والرقمية. تفهم متطلبات المرحلة الثانية وحدود التكامل المباشر وغير المباشر حسب حجم ونوع النشاط."},{"@type":"HowToStep","name":"الوحدة 2","text":"بنية الفاتورة XML كما تحددها ZATCA. تولّد فاتورة XML مطابقة لمواصفة ZATCA حقلًا بحقل."},{"@type":"HowToStep","name":"الوحدة 3","text":"التوقيع الرقمي SHA-256 وكيف يُطبَّق. تطبّق التوقيع الرقمي SHA-256 بشكل صحيح على كل فاتورة."},{"@type":"HowToStep","name":"الوحدة 4","text":"الـ QR Code على الفاتورة: المحتوى والموقع. تولّد رمز QR بالمحتوى المطلوب وتضعه في مكانه الصحيح على الفاتورة."},{"@type":"HowToStep","name":"الوحدة 5","text":"الإرسال إلى المنصة والاحتفاظ والتسوية. ترسل الفاتورة للمنصة وتحفظها وفق متطلبات الأرشفة مع التسوية اليومية."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"من يلزمه التكامل مع المرحلة الثانية؟","acceptedAnswer":{"@type":"Answer","text":"المشتركون في المرحلة الثانية من ZATCA حسب حجم الأعمال ونوع النشاط؛ يوضح الدليل الحدود ومتى ينتقل النظام من التكامل غير المباشر إلى المباشر."}},{"@type":"Question","name":"ما شكل الفاتورة المطلوبة؟","acceptedAnswer":{"@type":"Answer","text":"فاتورة XML بمواصفة محددة، مع توقيع رقمي SHA-256 ورمز QR يحمل بيانات الفاتورة، ويشرح الدليل كل حقل من الحقول."}},{"@type":"Question","name":"هل أحتاج خبير أمان للتوقيع؟","acceptedAnswer":{"@type":"Answer","text":"الدليل يشرح التوقيع الرقمي خطوة بخطوة مع أمثلة كود، بحيث يمكن مطور النظام تنفيذه دون الحاجة لخبير أمان منفصل."}},{"@type":"Question","name":"هل يمكنكم بناء التكامل لنظامنا؟","acceptedAnswer":{"@type":"Answer","text":"نعم — ننفّذ التكامل الكامل مع المرحلة الثانية لنظام الفوترة أو ERP الخاص بك، ونسلّمه متوافقًا مع اختبارات ZATCA."}},{"@type":"Question","name":"هل الدعم والفوترة بالعربية؟","acceptedAnswer":{"@type":"Answer","text":"نعم — الدعم الفني بالعربية، والنظام يعمل بواجهة عربية مع دعم RTL كامل."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية"},{"@type":"ListItem","position":2,"name":"الدورات والأدلة"},{"@type":"ListItem","position":3,"name":"دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية","item":"https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html"}]}</script><script>window.WST_CFG={wa:"923246627054",brand:"Wafa Smart Tech",price:14000,url:"https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html"};</script>
+</head>
+<body dir="rtl" >
+<div class="bg-fx" aria-hidden="true"></div><div class="bg-grid" aria-hidden="true"></div>
+<div class="orb orb-1" aria-hidden="true"></div><div class="orb orb-2" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="hdr"><nav class="nav" aria-label="Main">
+<a class="logo" href="/index.html" aria-label="Wafa Smart Tech home"><img src="/assets/img/logo-mark.webp" alt="Wafa Smart Tech logo" width="42" height="42" fetchpriority="high"><span>WAFA<i class="dot">.</i><span class="grad-txt logo-more">SMART</span><span class="logo-more">TECH</span></span></a>
+<ul class="nav-links" id="nav-links"><li><a href="/index.html">Home</a></li><li><a href="/services.html" aria-current="page">Services</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/portfolio.html">Portfolio</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul>
+<div class="nav-cta">
+<a class="btn btn-sm btn-wa" href="https://wa.me/923246627054?text=Assalam%20o%20Alaikum%21%20I%20saw%20wafasmart.tech%20and%20need%20a%20quote." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg> WhatsApp</a>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button></div></nav></header><main id="main" class="w3d-main">
+<div class="wrap"><nav class="bcrumbs" aria-label="Breadcrumb"><a href="/index.html">الرئيسية</a><span aria-hidden="true">›</span><a href="/courses/index.html">الدورات والأدلة</a><span aria-hidden="true">›</span><span>دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية</span></nav></div>
+
+<section class="w3d-hero">
+<div class="w3d-floor" aria-hidden="true"></div>
+<div class="w3d-wrap w3d-hero-grid">
+<div class="w3d-hero-copy">
+<span class="w3d-kicker">الدورات والأدلة التقنية · وفا سمارت تك</span>
+<h1>دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية</h1>
+<p class="w3d-hero-sub">دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.</p>
+<p class="aeo-box" style="max-width:64ch;font-size:.95rem;line-height:1.75;color:var(--w3d-txt,inherit)"><b>الجواب المختصر:</b> دليل دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: خطوات عملية بالعربية مع أمثلة كود جاهزة، يغطي الإعداد والتكامل والحالات الحدّية والتسوية اليومية. الدليل متاح كوثيقة أو كدورة مباشرة، وننفذ التكامل نفسه كخدمة بسعر ثابت مكتوب قبل البدء مع تسليم كامل لكود المصدر. راسلنا واتساب +92 324 6627054 للاقتباس والجدول.</p>
+<p style="max-width:64ch;font-size:.95rem;line-height:1.8">دليل عملي بالعربية لتكامل نظامك مع المرحلة الثانية من ZATCA: إنشاء الفاتورة XML، التوقيع الرقمي، الـ QR، والإرسال والتسوية. مكتوب للعربية، مبني على مشاريع فعلية نُسلّمها في السعودية والإمارات.</p>
+<div class="btn3d-row">
+<a class="btn3d btn3d--green" target="_blank" rel="noopener" href="https://wa.me/923246627054?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%88%D9%81%D8%A7%20%D8%B3%D9%85%D8%A7%D8%B1%D8%AA%20%D8%AA%D9%83%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AF%D9%84%D9%8A%D9%84%20%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D9%81%D9%88%D8%AA%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20ZATCA%20%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%A5%D8%B1%D8%B3%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AB%D8%A7%D8%A8%D8%AA%D8%A9%20%D9%88%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg> عرض مجاني واقتباس ثابت</a>
+<a class="btn3d btn3d--gold" href="#pricing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg> شاهد بطاقة الأسعار</a>
+</div>
+<div class="w3d-hero-trust">
+<span><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/> حسب بطاقة أسعار الدورات+</span>
+<span><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/> 3 نماذج مجانية</span>
+<span><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/> كود المصدر لك</span>
+<span><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/> دعم 30 يوم</span>
+</div>
+</div>
+<aside class="panel3d rv3d" data-tilt="4" style="padding:26px;align-self:start">
+<span class="w3d-kicker">بطاقة الأسعار</span>
+<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)">
+<div><b style="display:block;font-size:.95rem">مباشر أونلاين</b><small class="w3d-muted" style="font-size:.78rem">حصص مباشرة من أي مكان في باكستان أو الخليج</small></div>
+<span class="grad-txt" style="font-weight:800;white-space:nowrap">حسب بطاقة أسعار الدورات</span>
+</div><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)">
+<div><b style="display:block;font-size:.95rem">حضوري (لاهور)</b><small class="w3d-muted" style="font-size:.78rem">حصص حضورية على طريق لاهور شرقبور</small></div>
+<span class="grad-txt" style="font-weight:800;white-space:nowrap">حسب بطاقة أسعار الدورات</span>
+</div><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)">
+<div><b style="display:block;font-size:.95rem">مشروع الختام</b><small class="w3d-muted" style="font-size:.78rem">مشروع منشور يعمل في ملفك التعريفي</small></div>
+<span class="grad-txt" style="font-weight:800;white-space:nowrap">ضمن رسوم الدورة</span>
+</div>
+<p class="w3d-muted" style="margin:14px 0 16px;font-size:.84rem">السعر ثابت ومكتوب قبل البدء. الدليل متاح كوثيقة منفصلة أو كدورة مباشرة مع المدرب؛ والتكامل نفسه متاح كخدمة تسليم كامل للكود.</p>
+<a class="btn3d btn3d--green btn3d--sm" style="width:100%;justify-content:center" target="_blank" rel="noopener" href="https://wa.me/923246627054?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%88%D9%81%D8%A7%20%D8%B3%D9%85%D8%A7%D8%B1%D8%AA%20%D8%AA%D9%83%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AF%D9%84%D9%8A%D9%84%20%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D9%81%D9%88%D8%AA%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20ZATCA%20%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%A5%D8%B1%D8%B3%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AB%D8%A7%D8%A8%D8%AA%D8%A9%20%D9%88%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A."><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg> WhatsApp +92 324 6627054</a>
+<p class="w3d-muted" style="margin:10px 0 0;font-size:.78rem;text-align:center">رد خلال دقائق · دعم بالعربية</p>
+</aside>
+</div>
+</section>
+<section class="w3d-section" id="pains"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">نقاط الألم</span>
+<h2>الفجوات التي يسدّها هذا البناء</h2>
+
+</div><div class="card3d-grid"><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">فواتير لا تطابق مواصفة ZATCA</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">الدورة تعالج هذا مباشرة: الوحدة مبنية على المشكلة نفسها، مع مشروع حقيقي تنجزه في النهاية.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">لا فهم للتوقيع الرقمي والـ QR</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">نبني هذه الفجوة في المنهج — الخطوة نفسها وحدة كاملة وليست نصيحة عابرة.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">لا أرشفة ولا تسوية صحيحة</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">تنهي الدورة والقطعة الناقصة تعمل في محفظتك، لا مجرد شرح.</p>
+</div></div></div></section>
+<section class="w3d-section w3d-section--tight" id="build"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">النطاق</span>
+<h2>ماذا يشمل البناء</h2>
+
+</div><div class="card3d-grid"><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1.8 7.5 12 13l10.2-5.5Zm-8 9.4L2 12.5 12 18l10-5.5-2-1.1L12 15.7Zm0 4.6L2 17.1 12 22.6l10-5.5-2-1.1-8 4.3Z"/></svg></span>
+<h3>تفهم متطلبات المرحلة الثانية وتطبقها على نظامك</h3>
+<p>تفهم متطلبات المرحلة الثانية وتطبقها على نظامك</p>
+</article><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 20V10h3v10Zm6.5 0V4h3v16ZM17 20v-7h3v7ZM3 22h18v1.6H3Z"/></svg></span>
+<h3>تولّد فاتورة XML متوافقة مع مواصفة ZATCA</h3>
+<p>تولّد فاتورة XML متوافقة مع مواصفة ZATCA</p>
+</article><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5.5V11c0 5 3.4 9.3 8 10.5 4.6-1.2 8-5.5 8-10.5V5.5Zm-1.2 13.6-3.2-3.2 1.3-1.3 1.9 1.9 4.3-4.3 1.3 1.3Z"/></svg></span>
+<h3>تطبّق التوقيع الرقمي بشكل صحيح</h3>
+<p>تطبّق التوقيع الرقمي بشكل صحيح</p>
+</article><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg></span>
+<h3>تولّد الـ QR على الفاتورة بالمحتوى المطلوب</h3>
+<p>تولّد الـ QR على الفاتورة بالمحتوى المطلوب</p>
+</article><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.4L12 16.5l-1.8-6.1L4.5 9l5.7-1.4ZM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9Z"/></svg></span>
+<h3>تُرسل الفاتورة للمنصة وتحفظها وفق المتطلبات</h3>
+<p>تُرسل الفاتورة للمنصة وتحفظها وفق المتطلبات</p>
+</article><article class="card3d rv3d" data-tilt="5">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1.8 7.5 12 13l10.2-5.5Zm-8 9.4L2 12.5 12 18l10-5.5-2-1.1L12 15.7Zm0 4.6L2 17.1 12 22.6l10-5.5-2-1.1-8 4.3Z"/></svg></span>
+<h3>تسلّم نظام فوترة متوافقًا مع المرحلة الثانية</h3>
+<p>تسلّم نظام فوترة متوافقًا مع المرحلة الثانية</p>
+</article></div></div></section>
+<section class="w3d-section w3d-section--tight" id="scope"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">مشمول</span>
+<h2>لمن هذا الدليل وماذا تنتهي به</h2>
+
+</div><div class="card3d-grid"><article class="card3d rv3d" data-tilt="4">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 20V10h3v10Zm6.5 0V4h3v16ZM17 20v-7h3v7ZM3 22h18v1.6H3Z"/></svg></span>
+<h3>لمن هذا الدليل</h3>
+<p>للمطوريين وأصحاب الأعمال المشمولين بالمرحلة الثانية من ZATCA. الدليل يشرح المتطلبات ثم ينفذها خطوة بخطوة مع أمثلة كود.</p>
+</article><article class="card3d rv3d" data-tilt="4">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5.5V11c0 5 3.4 9.3 8 10.5 4.6-1.2 8-5.5 8-10.5V5.5Zm-1.2 13.6-3.2-3.2 1.3-1.3 1.9 1.9 4.3-4.3 1.3 1.3Z"/></svg></span>
+<h3>ماذا تنتهي به</h3>
+<p>تتكامل مع المرحلة الثانية: توليد XML بالتواصفة، التوقيع الرقمي SHA-256، رمز QR، الإرسال للمنصة والاحتفاظ. التسليم نظام فواتير متوافق مع اختبارات ZATCA.</p>
+</article><article class="card3d rv3d" data-tilt="4">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 16.2 5.4 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg></span>
+<h3>كيف يصلك الدليل والدعم</h3>
+<p>الدليل مكتوب بالعربية مع أمثلة كود جاهزة، والدعم الفني على واتساب بالعربية خطوة بخطوة.</p>
+</article><article class="card3d rv3d" data-tilt="4">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.4L12 16.5l-1.8-6.1L4.5 9l5.7-1.4ZM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9Z"/></svg></span>
+<h3>التكامل نفسه كخدمة</h3>
+<p>الدليل هو نفس البنية التي ننفذها كخدمة؛ إن أردت أن ننفذ التكامل في نظامك، يُعرض السعر ثابتًا قبل البدء.</p>
+</article><article class="card3d rv3d" data-tilt="4">
+<span class="c3d-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1.8 7.5 12 13l10.2-5.5Zm-8 9.4L2 12.5 12 18l10-5.5-2-1.1L12 15.7Zm0 4.6L2 17.1 12 22.6l10-5.5-2-1.1-8 4.3Z"/></svg></span>
+<h3>تسليم كامل للكود</h3>
+<p>أي عمل نُنفذه يُسلّم بكود المصدر كامل باسمك — لا احتجاز ولا إتاوة شهرية.</p>
+</article></div></div></section>
+<section class="w3d-section" id="pricing"><div class="w3d-wrap">
+<div class="w3d-head">
+<span class="w3d-kicker">بطاقة أسعار ثابتة</span>
+<h2>ما تدفعه — مكتوب قبل البدء</h2>
+
+</div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr>
+<th>الباقة</th><th>السعر</th><th>ما هو مضمّن</th>
+</tr></thead><tbody><tr>
+<td><b>مباشر أونلاين</b></td>
+<td style="white-space:nowrap"><b class="grad-txt">حسب بطاقة أسعار الدورات</b></td>
+<td>حصص مباشرة من أي مكان في باكستان أو الخليج · تسجيلات بعد كل حصة · دعم واتساب بين الوحدات</td>
+</tr><tr>
+<td><b>حضوري (لاهور)</b></td>
+<td style="white-space:nowrap"><b class="grad-txt">حسب بطاقة أسعار الدورات</b></td>
+<td>حصص حضورية على طريق لاهور شرقبور · برمجة مشتركة مع المدرب · مكتبة التسجيلات نفسها</td>
+</tr><tr>
+<td><b>مشروع الختام</b></td>
+<td style="white-space:nowrap"><b class="grad-txt">ضمن رسوم الدورة</b></td>
+<td>مشروع منشور يعمل في ملفك التعريفي · مراجعة كود من المدرب · شرح تسعير المشاريع المستقلة/للوكالات</td>
+</tr></tbody></table></div>
+<p class="w3d-muted" style="max-width:760px;margin:18px auto 0;text-align:center;font-size:.9rem;line-height:1.7">السعر ثابت ومكتوب قبل البدء. الدليل متاح كوثيقة منفصلة أو كدورة مباشرة مع المدرب؛ والتكامل نفسه متاح كخدمة تسليم كامل للكود.</p>
+</div></section>
+<section class="w3d-section w3d-section--tight" id="method"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">المنهجية</span>
+<h2>المنهجية — رابط معاينة واحد، لا صناديق سوداء</h2>
+
+</div><div class="steps3d"><article class="step3d rv3d" data-tilt="4">
+<h3>الوحدة 1</h3>
+<p>متطلبات المرحلة الثانية: الاندماج المباشر والرقمية. تفهم متطلبات المرحلة الثانية وحدود التكامل المباشر وغير المباشر حسب حجم ونوع النشاط.</p>
+</article><article class="step3d rv3d rv3d-d1" data-tilt="4">
+<h3>الوحدة 2</h3>
+<p>بنية الفاتورة XML كما تحددها ZATCA. تولّد فاتورة XML مطابقة لمواصفة ZATCA حقلًا بحقل.</p>
+</article><article class="step3d rv3d rv3d-d2" data-tilt="4">
+<h3>الوحدة 3</h3>
+<p>التوقيع الرقمي SHA-256 وكيف يُطبَّق. تطبّق التوقيع الرقمي SHA-256 بشكل صحيح على كل فاتورة.</p>
+</article><article class="step3d rv3d rv3d-d0" data-tilt="4">
+<h3>الوحدة 4</h3>
+<p>الـ QR Code على الفاتورة: المحتوى والموقع. تولّد رمز QR بالمحتوى المطلوب وتضعه في مكانه الصحيح على الفاتورة.</p>
+</article><article class="step3d rv3d rv3d-d1" data-tilt="4">
+<h3>الوحدة 5</h3>
+<p>الإرسال إلى المنصة والاحتفاظ والتسوية. ترسل الفاتورة للمنصة وتحفظها وفق متطلبات الأرشفة مع التسوية اليومية.</p>
+</article></div></div></section>
+<section class="w3d-section" id="compare"><div class="w3d-wrap">
+<div class="w3d-head">
+<span class="w3d-kicker">المقارنة</span>
+<h2>وفا سمارت تك مقابل البدائل</h2>
+
+</div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>وفا سمارت تك</th><th>دروس مكتوبة ذاتية</th><th>دورة فيديو طويلة</th></tr></thead><tbody><tr><td><b>المشروع الذي تأخذه معك</b></td><td>مشروع حقيقي منشور يعمل في ملفك</td><td>لقطات شاشة كحد أقصى</td><td>فيديو لا بناء</td></tr><tr><td><b>الملاءمة للسوق</b></td><td>مبني لواقع النشر في باكستان/السعودية/الإمارات</td><td>عام وغالبًا غير محلي</td><td>عام</td></tr><tr><td><b>الرسوم</b></td><td>ثابتة ومكتوبة قبل أول حصة</td><td>متغيرة وغالبًا تُكتشف متأخرًا</td><td>اشتراك أو ثابتة</td></tr><tr><td><b>الدعم</b></td><td>واتساب أولًا بين الوحدات</td><td>منتدى فقط</td><td>بريد، بطيء</td></tr><tr><td><b>مسار المهنة</b></td><td>تسعير المشاريع المستقلة والوكالات يُشرح في الوحدة الأخيرة</td><td>غير مغطى</td><td>غير مغطى</td></tr></tbody></table></div>
+</div></section>
+<section class="w3d-section " id="expansion"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker"></span>
+<h2>عمق الدليل: من الإعداد إلى التسوية</h2>
+
+</div><div class="card3d-grid"><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">ما الذي يتحقق عند المنصة</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">المرحلة الثانية تشترط أن تكون الفاتورة XML متوافقًا مع المواصفة، وموقعة رقميًا SHA-256، مع رمز QR يحمل بيانات الفاتورة، ثم إرسالها للمنصة والاحتفاظ بها وفق شروط محددة. الفجوة الشائعة ليست غياب التقنية بل عدم اختبار المسارات كلها: الإلغاء والتصحيح والربط بين الفاتورة الأصلية والمصححة. هذا الدليل يشرح كل حقل في الفاتورة، ثم يبني الاختبارات — إصدار وإلغاء وتصحيح — حتى تُقبل كل عملية من المنصة قبل تسليم النظام. الامتثال هنا ليس ادعاءً في عرض المبيعات؛ هو مسار اختبار موثق يمكنك مراجعته.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">على نظامك الحالي أم نظام جديد</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">القرار يُكتب في العرض قبل البدء: إذا كان نظامك الحالي قريبًا من المواصفة ننفذ التكامل عليه — توليد XML والتوقيع والإرسال — دون أن نلزمك بتغيير نظامك كاملًا. أما إذا كان البُعد عن المواصفة كبيرًا أو كان النظام قديمًا وغير قابل للتعديل، فنقترح بناء نظام فواتير متوافق من الأساس بكلفة ثابتة. في الحالتين التسليم يشمل دليلًا تشغيليًا بالعربية وتدريب الطاقم وفترة دعم مجانية — فالتوافق الذي يُسلَّم دون تدريب يعود يفشل عند أول إصدار فعلي.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">معايرة الاختبار قبل أول غرامة</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">قبل اعتماد النظام تُشغَّل سيناريوهات الاختبار الخمسة كاملة: إصدار فاتورة جديدة، إلغاء فاتورة صادرة، تصحيح مبلغ على فاتورة موجودة، الربط بين الأصلية والمصححة، وإرسال كل ما سبق للمنصة مع التحقق من القبول. كل مسار يوثق بلقطة الاستجابة وتاريخ الإرسال، فيصبح لديك سجل يمكنك تقديمه عند أي تدقيق. بعد الإطلاق أول شهر تُراجع الفواتير الصادرة تلقائيًا مقابل سجل المنصة يومًا بيوم، وأي عدم مطابقة يُعالج في يومه — فهنا تتحول الامتثال من ورقة في العرض إلى نظام يعمل فعليًا.</p>
+</div></div></div></section><section class="w3d-section w3d-section--tight" id="need"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker"></span>
+<h2>ما تحتاجه قبل البدء</h2>
+
+</div><div class="card3d-grid"><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">وصول إلى النظام</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">وصول مطور إلى نظام الفوترة أو المتجر الذي سيتم ربطه، أو بيئة تطوير تجريبية مماثلة.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">حسابات البوابة</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">حساب التاجر لدى مزود المدفوعات أو منصة ZATCA حسب الدليل، مع الصلاحيات الاختبارية.</p>
+</div><div class="panel3d" style="padding:16px 18px;margin-bottom:12px">
+<p style="font-weight:700;margin:0 0 6px">جهاز ومتصفح</p>
+<p class="w3d-muted" style="margin:0;font-size:.9rem;line-height:1.7">جهاز يعمل VS Code ومتصفح حديث، واتصال إنترنت مستقر للجلسات المباشرة.</p>
+</div></div></div></section>
+<section class="w3d-section w3d-section--tight" id="local"><div class="w3d-wrap">
+<div class="w3d-head">
+<span class="w3d-kicker">محلي</span>
+<h2>كيف تعمل الدورة والدليل</h2>
+
+</div>
+<p style="max-width:80ch;line-height:1.8">XML وQR والتوقيع الرقمي والربط مع منصة فاتورة. السعودية/الإمارات: ZATCA/FTA، مدى/PayTabs، واجهة عربية RTL وأمثلة كود جاهزة.</p>
+<p class="w3d-muted panel3d--gold" style="max-width:760px;margin:16px auto 0;text-align:center;font-size:.9rem;line-height:1.7;padding:14px 18px">التسليم: مباشر أونلاين من أي مكان في باكستان أو الخليج، أو حضوري على طريق لاهور شرقبور — بالعربية والإنجليزية، مع مسار المهنة المستقلة والوكالات مدمج في المنهج.</p>
+</div></section>
+<section class="w3d-section w3d-section--tight" id="faq"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">FAQs</span>
+<h2>أسئلة يسألها العملاء فعليًا</h2>
+
+</div><div class="faq3d"><details><summary>من يلزمه التكامل مع المرحلة الثانية؟</summary><div class="faq3d-a">المشتركون في المرحلة الثانية من ZATCA حسب حجم الأعمال ونوع النشاط؛ يوضح الدليل الحدود ومتى ينتقل النظام من التكامل غير المباشر إلى المباشر.</div></details><details><summary>ما شكل الفاتورة المطلوبة؟</summary><div class="faq3d-a">فاتورة XML بمواصفة محددة، مع توقيع رقمي SHA-256 ورمز QR يحمل بيانات الفاتورة، ويشرح الدليل كل حقل من الحقول.</div></details><details><summary>هل أحتاج خبير أمان للتوقيع؟</summary><div class="faq3d-a">الدليل يشرح التوقيع الرقمي خطوة بخطوة مع أمثلة كود، بحيث يمكن مطور النظام تنفيذه دون الحاجة لخبير أمان منفصل.</div></details><details><summary>هل يمكنكم بناء التكامل لنظامنا؟</summary><div class="faq3d-a">نعم — ننفّذ التكامل الكامل مع المرحلة الثانية لنظام الفوترة أو ERP الخاص بك، ونسلّمه متوافقًا مع اختبارات ZATCA.</div></details><details><summary>هل الدعم والفوترة بالعربية؟</summary><div class="faq3d-a">نعم — الدعم الفني بالعربية، والنظام يعمل بواجهة عربية مع دعم RTL كامل.</div></details></div></div></section>
+<section class="w3d-section" id="cta"><div class="w3d-wrap">
+<div class="w3d-head">
+<span class="w3d-kicker">الخطوة التالية</span>
+<h2>احصل على دليل ZATCA</h2>
+<p>راسلنا على واتساب للحصول على الدليل والجدول والسعر الثابت — التكامل نفسه متاح كخدمة.</p>
+</div>
+<div class="btn3d-row" style="justify-content:center">
+<a class="btn3d btn3d--green" target="_blank" rel="noopener" href="https://wa.me/923246627054?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%88%D9%81%D8%A7%20%D8%B3%D9%85%D8%A7%D8%B1%D8%AA%20%D8%AA%D9%83%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AF%D9%84%D9%8A%D9%84%20%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D9%81%D9%88%D8%AA%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20ZATCA%20%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%A5%D8%B1%D8%B3%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AB%D8%A7%D8%A8%D8%AA%D8%A9%20%D9%88%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg> عرض مجاني واقتباس ثابت</a>
+<a class="btn3d btn3d--gold" href="/contact.html">استمارة التواصل</a>
+</div>
+</div></section>
+<section class="w3d-section w3d-section--tight" id="more"><div class="w3d-wrap"><div class="w3d-head">
+<span class="w3d-kicker">مرتبط</span>
+<h2>استمر في الاستكشاف</h2>
+
+</div><div class="chip3d-row"><a class="chip3d" href="/web-development-course-pakistan.html">دورة تطوير المواقع</a><a class="chip3d" href="/services-directory.html">دليل الخدمات</a><a class="chip3d" href="/contact.html">صفحة التواصل</a></div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot-grid">
+  <div><a class="logo" href="/index.html"><img src="/assets/img/logo-mark.webp" alt="Wafa Smart Tech" width="38" height="38"><span>WAFA<i class="dot">.</i>SMART<span class="grad-txt">TECH</span></span></a>
+  <p class="muted panel3d" style="margin-top:14px;max-width:34ch">Wafa Smart Tech, Lahore — AWS &amp; Google certified team, Engr. Jamshaid Rana. Fixed rates: any website PKR 14,000 with free shared hosting year one, website + management and ERP-POS modules PKR 20,000, AI agents PKR 25,000. 3 free demo designs before build. 100% source-code handover.</p>
+  <div class="pill-row"><span class="pill pill-free">Domain FREE on sites</span><span class="pill pill-demo">3 Demo Designs</span><span class="pill pill-free">Zero Advance</span></div></div>
+  <div><h4>Services</h4><ul><li><a href="/website-design.html">Business Website</a></li><li><a href="/ai-agents.html">AI Agents &amp; Automation</a></li><li><a href="/voice-agents.html">Voice AI Agents</a></li><li><a href="/travel-agency.html">Travel &amp; Umrah Portal</a></li><li><a href="/services-directory.html">All Services</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="/locations/index.html">Pakistan Cities</a></li><li><a href="/industries/index.html">Industry Builds</a></li><li><a href="/ar/index.html">Saudi Arabia &amp; UAE</a></li><li><a href="/courses/index.html">Courses &amp; Guides</a></li><li><a href="/website-development-under-14000.html">Website under PKR 14,000</a></li></ul></div>
+  <div><h4>Contact</h4><ul><li><a href="https://wa.me/923246627054" target="_blank" rel="noopener">WhatsApp +92 324 6627054</a></li><li><a href="mailto:devcommunitypk@gmail.com">devcommunitypk@gmail.com</a></li><li><a href="/contact.html">Contact page</a></li><li><a href="/about.html">About us</a></li></ul></div>
+</div>
+<div class="foot-bottom"><p>&copy; Wafa Smart Tech · wafasmart.tech — All rights reserved. Built in Lahore · fixed rates from PKR 14,000, domain free, yours forever.</p></div>
+</div></footer>
+<div class="wa-float"><div class="wa-tip">دردش على واتساب — رد فوري</div>
+<a class="wa-btn" aria-label="WhatsApp us" target="_blank" rel="noopener" href="https://wa.me/923246627054?text=Assalam%20o%20Alaikum!%20I%20saw%20wafasmart.tech%20and%20need%20a%20quote."><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.7c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.1.1.5 0 1Z"/></svg></a></div>
+<script src="/assets/js/main.js" defer></script><script src="/assets/js/3d.js" defer></script><script src="/assets/js/i18n.js" defer></script></body></html>

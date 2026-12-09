@@ -1,0 +1,115 @@
+{
+  "name": "Wafa Smart Tech — Pricing & Packages",
+  "version": "2.0.0",
+  "policy": "TWO-TIER POSITIONING",
+  "tiers": {
+    "tier1": {
+      "id": "business-starter",
+      "name": "Business Starter Website",
+      "positioning": "Productized SME Launch",
+      "description": "One fixed price for a complete 5-page business website. No discovery theatre, no custom quote for a brochure site.",
+      "fixedPrice": 14000,
+      "currency": "PKR",
+      "scope": "5 pages: Home, About, Services, Portfolio, Contact",
+      "includes": [
+        "3D design — 3 demo concepts",
+        "Full on-page SEO (titles, meta, schema, sitemap)",
+        "WhatsApp ordering + quote buttons",
+        "Free domain for 1 year",
+        "Free shared hosting for 1 year",
+        "Source code handover + training video",
+        "30 days free support"
+      ],
+      "terms": {
+        "advance": "50% advance · 50% on delivery",
+        "domain": "Free .com / .pk for 1 year (in client name)",
+        "hosting": "Free shared hosting for 1 year (site packages)",
+        "sourceCode": "100% client ownership",
+        "perUserFees": "None",
+        "support": "30 days free, then care plan"
+      }
+    },
+    "tier2": {
+      "id": "custom-software",
+      "name": "Custom Software, Portals, ERP, ZATCA & AI",
+      "positioning": "Custom Build",
+      "description": "Custom platforms, portals and AI agents. Published fixed starting prices. No 'Flat 80% OFF' framing on custom work — value is scope, source-code ownership and zero per-user monthly fees.",
+      "fixedPrices": {
+        "websitePlusManagement": 20000,
+        "travelPortal": 20000,
+        "schoolHospitalPropertyLogisticsManagement": 20000,
+        "erpFull": 150000,
+        "aiAgentVoiceBotWhatsApp": 25000,
+        "androidApp": 30000,
+        "windowsDesktopApp": 30000,
+        "iosApp": 35000
+      },
+      "noFlatDiscount": true,
+      "standardRates": {
+        "website": 70000,
+        "management": 100000,
+        "ai": 125000,
+        "travelPortal": 100000,
+        "mobileApp": 150000,
+        "fullErp": 300000
+      }
+    }
+  },
+  "services": [
+    { "slug": "website-design", "tier": "tier1", "name": "Business Website (3D · SEO)", "fixedPrice": 14000, "standardPrice": 70000, "note": "Website — free shared hosting included" },
+    { "slug": "ecommerce-store", "tier": "tier1", "name": "E-commerce Online Store", "fixedPrice": 14000, "standardPrice": 70000, "note": "Website — free shared hosting included" },
+    { "slug": "website-management", "tier": "tier2", "name": "Website + Management System", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "management-system", "tier": "tier2", "name": "Management System (ERP · Web/App)", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "pos-billing", "tier": "tier2", "name": "POS & Billing Software", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "travel-agency", "tier": "tier2", "name": "Travel Agency Website & Booking Portal", "fixedPrice": 20000, "standardPrice": 100000, "note": "Website — free shared hosting included" },
+    { "slug": "school-website", "tier": "tier2", "name": "School / Academy Management System", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "hospital-website", "tier": "tier2", "name": "Hospital & Clinic Management", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "property-portal", "tier": "tier2", "name": "Real Estate & Property Portals", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "logistics-courier", "tier": "tier2", "name": "Logistics & Delivery Management", "fixedPrice": 20000, "standardPrice": 100000, "note": "Management system / portal" },
+    { "slug": "ai-agents", "tier": "tier2", "name": "AI Agents & Automation", "fixedPrice": 25000, "standardPrice": 125000, "note": "Custom software · AI & automation" },
+    { "slug": "voice-agents", "tier": "tier2", "name": "Voice AI Agents", "fixedPrice": 25000, "standardPrice": 125000, "note": "Custom software · AI & automation" },
+    { "slug": "ai-receptionist", "tier": "tier2", "name": "AI Receptionist", "fixedPrice": 25000, "standardPrice": 125000, "note": "Custom software · AI & automation" },
+    { "slug": "whatsapp-bot", "tier": "tier2", "name": "WhatsApp Chatbot & Auto-Reply", "fixedPrice": 25000, "standardPrice": 125000, "note": "Custom software · AI & automation" },
+    { "slug": "android-app", "tier": "tier2", "name": "Android App Development", "fixedPrice": 30000, "standardPrice": 150000, "note": "Play Store · admin backend · push" },
+    { "slug": "windows-app", "tier": "tier2", "name": "Windows Desktop Software", "fixedPrice": 30000, "standardPrice": 150000, "note": "POS · inventory · office tools" },
+    { "slug": "ios-app", "tier": "tier2", "name": "iOS App Development", "fixedPrice": 35000, "standardPrice": 175000, "note": "App Store · TestFlight · shared backend" },
+    { "slug": "erp-full", "tier": "tier2", "name": "Full ERP System", "fixedPrice": 150000, "standardPrice": 300000, "note": "Multi-module · accounts, inventory, HR, purchases" },
+    { "slug": "recovery-website", "tier": "tier2", "name": "Hacked Website & PHP Recovery", "fixedPrice": 7000, "standardPrice": null, "note": "Emergency recovery" },
+    { "slug": "recovery-whatsapp", "tier": "tier2", "name": "Hacked WhatsApp Recovery", "fixedPrice": 5000, "standardPrice": null, "note": "WhatsApp recovery" }
+  ],
+  "terms": {
+    "payment": "50% advance · 50% on delivery (recurring for recovery: fixed low rates, no advance required for site recovery; WhatsApp recovery fixed PKR 5,000)",
+    "currency": "PKR · USD for security retainer",
+    "sourceCode": "100% client ownership — no lock-in",
+    "perUserMonthlyFee": "None for builds — managed care plans optional (PKR 5,000/mo)",
+    "freeDomain": "1 year free (.com / .pk, client name) on website packages",
+    "freeHosting": "1 year free shared hosting on website packages",
+    "demos": "3 free demo designs before build; unlimited free reworks until client picks one",
+    "support": "30 days free per build; care plan PKR 5,000/month after"
+  },
+  "addons": [
+    { "name": "Logo + brand kit (3 concepts, source files)", "price": 4000, "was": 20000, "note": "80% off · incl. 1 yr hosting add-on" },
+    { "name": "Extra language (Urdu RTL / Arabic / English)", "price": 3000, "was": 15000, "note": "80% off" },
+    { "name": "E-commerce cart + COD flow (on a site)", "price": 9000, "was": 45000, "note": "80% off" },
+    { "name": "Payment integration (JazzCash / EasyPaisa / bank)", "price": 8000, "was": 40000, "note": "80% off" },
+    { "name": "Google Business Profile + map optimization", "price": 4000, "was": 20000, "note": "80% off" },
+    { "name": "Speed + SEO audit with fixes", "price": 5000, "was": 25000, "note": "80% off" },
+    { "name": "Push notifications (Android / iOS)", "price": 6000, "was": 30000, "note": "80% off" },
+    { "name": "Extra domain (another .com / .pk, 1 year)", "price": 3500, "was": 17500, "note": "80% off" },
+    { "name": "Shared hosting (first year with any website)", "price": 0, "was": 0, "note": "Included with website packages — domain, SSL, email, daily backups" },
+    { "name": "Monthly care plan (updates, backups, reports)", "price": 5000, "was": 25000, "note": "Monthly recurring" },
+    { "name": "SEO package — audit, content, technical + monthly reporting", "price": 15000, "was": 75000, "note": "80% off" },
+    { "name": "Hacked website recovery — any platform, any cause", "price": 7000, "was": 35000, "note": "Emergency · fixed low rate" },
+    { "name": "Website & software security retainer — scanning, patches, firewall, backups", "price": 100, "was": 500, "note": "USD / month", "currency": "USD" }
+  ],
+  "recovery": [
+    { "slug": "hacked-website-recovery", "price": 7000, "name": "Hacked Website & PHP Recovery", "features": ["Malware, spam redirect & PHP backdoor cleanup", "Google Safe Browsing / blacklist removal help", "cPanel, admin & hosting access recovery", "Patch entry point + firewall & 2FA hardening", "Clean backup + 14-day re-infection check"] },
+    { "slug": "whatsapp-recovery", "price": 5000, "name": "Hacked WhatsApp Recovery", "features": ["Official WhatsApp recovery assistance", "2FA, PIN & linked-device cleanup", "SIM / OTP and number verification guidance", "WhatsApp Business profile restore help", "Scam-protection checklist for your staff", "We never ask for your OTP or password"] }
+  ],
+  "sourceOfTruth": {
+    "generatedFrom": "build/src/data/site.js",
+    "runtimeOverrides": "assets/data/content.json via data-wk / data-pkr attributes",
+    "clientSideFetch": "assets/js/pricing-config.js -> /pricing-config.json",
+    "disclaimer": "No ranking, ROI or recovery-result guarantees. Numbers are published fixed prices; AI/API usage and custom scope may quote higher."
+  }
+}

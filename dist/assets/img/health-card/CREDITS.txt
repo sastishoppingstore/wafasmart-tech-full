@@ -1,0 +1,14 @@
+Health card guide images — downloaded from Unsplash and stored locally.
+Used under the Unsplash License (free to use, attribution appreciated).
+
+health-card-hospital   photo-1586773860418-d37222d8fce3
+health-card-doctor     photo-1612349317150-e413f6a5b16d
+health-card-phone      photo-1576091160399-112ba8d25d1d
+health-card-laptop     photo-1576091160550-2173dba999ef
+health-card-family     photo-1511895426328-dc8714191300
+health-card-lab        photo-1579154204601-01588f351e67
+health-card-pharmacy   photo-1585435557343-3b092031a831
+health-card-ward       photo-1538108149393-fbbd81895907
+health-card-reception  photo-1519494026892-80bbd2d6fd0d
+
+Source: https://unsplash.com  ·  processed to 16:9 WebP at 640/880/960/1200px.

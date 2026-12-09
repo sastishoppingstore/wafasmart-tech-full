@@ -1,0 +1,44 @@
+{
+  "name": "masar-almutamar-mobile",
+  "version": "1.0.0",
+  "description": "Masar Almutamar Land Transport Company — offline-first Capacitor app for Android and iOS",
+  "private": true,
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "sync": "npm run build:web && cap sync",
+    "sync:android": "npm run build:web && cap sync android",
+    "sync:ios": "npm run build:web && cap sync ios",
+    "cap:android": "cap open android",
+    "cap:ios": "cap open ios",
+    "assets:make": "python3 scripts/make-assets.py",
+    "assets": "capacitor-assets generate",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sastishopping/masar-almutamar-mobile.git"
+  },
+  "keywords": [
+    "capacitor",
+    "android",
+    "ios",
+    "umrah",
+    "masar-almutamar"
+  ],
+  "author": "Wafa Smart Tech",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
+    "@capacitor/network": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.6.3",
+    "typescript": "^7.0.2"
+  }
+}

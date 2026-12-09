@@ -1,0 +1,227 @@
+{
+ "h1": "AI Voice Agent Development Course",
+ "aeo_answer": "AI Voice Agent Development Course from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "Build voice agents that answer real phone calls: telephony, speech-to-text, prompts and the handoff rules that keep callers human when it matters. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Voice tech that only works in clean English",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "No handoff — the caller is trapped in the bot",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No call logs to learn from",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "build a voice agent that answers a real phone number",
+   "desc": "You build a voice agent that answers a real phone number"
+  },
+  {
+   "title": "handle Urdu",
+   "desc": "You handle Urdu, English and Roman Urdu in the same agent"
+  },
+  {
+   "title": "design prompts that keep calls short and on-topic",
+   "desc": "You design prompts that keep calls short and on-topic"
+  },
+  {
+   "title": "set handoff rules for urgent and high-value calls",
+   "desc": "You set handoff rules for urgent and high-value calls"
+  },
+  {
+   "title": "log and review calls to improve the agent over time",
+   "desc": "You log and review calls to improve the agent over time"
+  },
+  {
+   "title": "deploy a working receptionist on a live number",
+   "desc": "You deploy a working receptionist on a live number"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "Voice agent architecture: telephony, STT, TTS and the LLM loop. You draw the loop: telephony in, speech-to-text, the model, speech out — and see the latency budget each hop gets."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Calling platforms in Pakistan and the Gulf: setup and costs. You set up the calling platform, port or buy the number, and make the first two-way call through your own pipeline."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Speech-to-text for Urdu, English and Roman Urdu. You configure speech-to-text for the three registers Pakistani callers actually use and test with real recorded calls."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Prompt design for calls: short, calm, structured answers. You write prompts for calls: short answers, calm pacing, one question at a time. You hear the difference live."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Handoff rules: when and how a call moves to a human. You define the handoff rules — which calls transfer, what the human sees before transfer — and test the transfer end to end."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For developers who want to add voice to their agent work, and for business owners who want a 24/7 receptionist they actually understand. Basic API comfort helps; telephony experience is not required."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You put a voice agent on a live phone number that answers in Urdu, English and Roman Urdu, answers from your own content and hands urgent calls to a human with a summary. The call logs are yours to review and improve."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Will the agent understand Urdu and Roman Urdu?",
+   "a": "Yes — the course covers speech-to-text setup for Urdu, English and Roman Urdu, which is the mix Pakistani callers actually use."
+  },
+  {
+   "q": "What calling platform do we use?",
+   "a": "We set up the agent on a platform that works in Pakistan with a local or international number; the course covers setup, number portability and cost structure."
+  },
+  {
+   "q": "What happens when a call is urgent?",
+   "a": "Handoff is a first-class topic: rules for transfer, escalation and the message the human receives before the transfer."
+  },
+  {
+   "q": "How do I improve the agent after launch?",
+   "a": "Every call is logged and transcribed; the course shows how to review transcripts weekly and update the knowledge base."
+  },
+  {
+   "q": "Do I need telephony experience?",
+   "a": "No — the course walks through the telephony setup from zero, including the number, the platform and the call flow."
+  }
+ ],
+ "cta": [
+  "Start the voice agent course",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "AI Voice Agent Development Course",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Telephony, speech-to-text, LLM prompts and call logging. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

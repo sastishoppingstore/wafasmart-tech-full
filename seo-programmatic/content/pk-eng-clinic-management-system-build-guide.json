@@ -1,0 +1,227 @@
+{
+ "h1": "Clinic Management System Build Guide",
+ "aeo_answer": "Clinic Management System Build Guide from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "How a clinic system is built end to end: appointments, patient records, billing and the AI reminders that cut no-shows — the full map, module by module. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Clinic software that is a generic form builder",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "No reminder layer — no-shows stay high",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No path from the idea to a delivered system",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "design the clinic data model from first principles",
+   "desc": "You design the clinic data model from first principles"
+  },
+  {
+   "title": "build appointments with confirmation and reminders",
+   "desc": "You build appointments with confirmation and reminders"
+  },
+  {
+   "title": "structure patient records that scale across visits",
+   "desc": "You structure patient records that scale across visits"
+  },
+  {
+   "title": "implement billing with fees",
+   "desc": "You implement billing with fees, packages and reminders"
+  },
+  {
+   "title": "add the AI reception and escalation layer",
+   "desc": "You add the AI reception and escalation layer"
+  },
+  {
+   "title": "map the build to a real delivery plan and quote",
+   "desc": "You map the build to a real delivery plan and quote"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "The clinic data model: patients, visits, prescriptions, bills. You design the clinic data model: patients, visits, prescriptions and bills, and the relationships between them."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Appointments and the no-show problem, solved with reminders. You build appointments with confirmation and automatic reminders — the layer that actually reduces no-shows."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Patient records: the file that follows the patient. You structure the patient record that follows the patient across visits, searchable in seconds."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Billing: fees, packages and payment reminders. You implement billing: fees, packages and payment reminders that recover the due without the awkward call."
+  },
+  {
+   "step": "Module 5",
+   "desc": "The AI layer: reception, reminders and escalation. You add the AI layer: the reception, the reminders and the escalation rules, with the daily report on top."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For clinic owners who want to understand the system before buying it, and for the small teams that will build it. It is the full map, module by module, with the delivery plan attached."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You get the complete structure of a clinic system: the data model, the appointment and reminder flow that cuts no-shows, the patient record, billing and the AI reception layer — ordered for a real delivery plan."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Is this a build or a course?",
+   "a": "A build guide: the full map of a clinic system, module by module, with the delivery plan you would follow to actually build it."
+  },
+  {
+   "q": "Does it cover the AI part?",
+   "a": "Yes — the reception, reminder and escalation layer is a full module, because that is where clinics recover their no-show revenue."
+  },
+  {
+   "q": "Can a small team build from this guide?",
+   "a": "The guide is structured for a small team: each module has a scope, a data model and a delivery order, so work can be scheduled realistically."
+  },
+  {
+   "q": "Is it specific to Pakistan clinics?",
+   "a": "It is built around the workflows Pakistani clinics run — Urdu/English, WhatsApp-first reminders, fee and package billing in local practice."
+  },
+  {
+   "q": "Do you also build clinic systems?",
+   "a": "Yes — this guide is the same structure we deliver as a build; if you want the system built, we scope it against this map on WhatsApp."
+  }
+ ],
+ "cta": [
+  "Get the clinic system guide",
+  "Message us on WhatsApp for the guide, schedule and the fixed fee — or ask for the system to be built for your clinic."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "Clinic Management System Build Guide",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Appointments, EMR, billing and AI reminders end to end. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

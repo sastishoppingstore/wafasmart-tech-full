@@ -1,0 +1,99 @@
+/* Topic themes for guide pages.
+   Each guide declares data-theme and gets its own accent, band and table skin
+   while staying inside the site's dark palette. Loaded only on themed pages. */
+.bt{
+  position:relative;
+  --btA:#2f6bff;--btA2:#8aa6ff;
+  --btTint:rgba(47,107,255,.10);--btLine:rgba(47,107,255,.32);--btGlow:rgba(47,107,255,.16);
+  background:radial-gradient(70% 420px at 50% 0,var(--btGlow),transparent 72%) no-repeat;
+  padding-bottom:8px;
+}
+/* Government / citizen service — official green */
+.bt[data-theme="gov"]{--btA:#34c07b;--btA2:#8bf0b6;--btTint:rgba(52,192,123,.10);--btLine:rgba(52,192,123,.34);--btGlow:rgba(52,192,123,.15)}
+/* Land and property — forest and sand */
+.bt[data-theme="property"]{--btA:#9dbb3f;--btA2:#cfe28a;--btTint:rgba(157,187,63,.10);--btLine:rgba(157,187,63,.34);--btGlow:rgba(157,187,63,.14)}
+/* Identity and civil records — teal */
+.bt[data-theme="identity"]{--btA:#20b8a8;--btA2:#84eadf;--btTint:rgba(32,184,168,.10);--btLine:rgba(32,184,168,.34);--btGlow:rgba(32,184,168,.15)}
+/* Transport and vehicles — steel blue with amber */
+.bt[data-theme="transport"]{--btA:#f0a531;--btA2:#ffd08a;--btTint:rgba(240,165,49,.10);--btLine:rgba(240,165,49,.34);--btGlow:rgba(240,165,49,.14)}
+/* Education and admissions — violet */
+.bt[data-theme="education"]{--btA:#9b6bff;--btA2:#cdb2ff;--btTint:rgba(155,107,255,.10);--btLine:rgba(155,107,255,.34);--btGlow:rgba(155,107,255,.15)}
+/* Jobs and overseas employment — navy and gold */
+.bt[data-theme="jobs"]{--btA:#4c8dff;--btA2:#ffd166;--btTint:rgba(76,141,255,.10);--btLine:rgba(76,141,255,.34);--btGlow:rgba(76,141,255,.15)}
+/* Tax and revenue — deep blue */
+.bt[data-theme="tax"]{--btA:#3f7be0;--btA2:#9dc0ff;--btTint:rgba(63,123,224,.10);--btLine:rgba(63,123,224,.34);--btGlow:rgba(63,123,224,.15)}
+/* Telecom and mobile — cyan */
+.bt[data-theme="telecom"]{--btA:#22c3e6;--btA2:#9aeaf9;--btTint:rgba(34,195,230,.10);--btLine:rgba(34,195,230,.34);--btGlow:rgba(34,195,230,.15)}
+/* Money and finance — emerald with gold */
+.bt[data-theme="money"]{--btA:#2ed09a;--btA2:#ffd166;--btTint:rgba(46,208,154,.10);--btLine:rgba(46,208,154,.34);--btGlow:rgba(46,208,154,.15)}
+/* Sport — floodlight amber on pitch green */
+.bt[data-theme="sports"]{--btA:#ffb020;--btA2:#8cf0a8;--btTint:rgba(255,176,32,.10);--btLine:rgba(255,176,32,.36);--btGlow:rgba(255,176,32,.16)}
+/* Website security and recovery — alert rose on charcoal */
+.bt[data-theme="security"]{--btA:#ff5f6d;--btA2:#ffb3a8;--btTint:rgba(255,95,109,.10);--btLine:rgba(255,95,109,.34);--btGlow:rgba(255,95,109,.15)}
+/* Developer fix guides — terminal indigo with lime */
+.bt[data-theme="code"]{--btA:#7c8cff;--btA2:#b6f06a;--btTint:rgba(124,140,255,.10);--btLine:rgba(124,140,255,.34);--btGlow:rgba(124,140,255,.15)}
+
+/* Topic ribbon under the breadcrumb */
+.bt-band{max-width:780px;margin:10px auto 22px;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;border:1px solid var(--btLine);background:linear-gradient(90deg,var(--btTint),rgba(255,255,255,.015));color:var(--btA2);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.bt-dot{width:9px;height:9px;border-radius:50%;background:var(--btA);box-shadow:0 0 12px var(--btA);flex:0 0 auto}
+.bt-hint{margin-inline-start:auto;color:#93a4c7;font-weight:600;letter-spacing:0;text-transform:none;font-size:.8rem;text-align:end}
+
+/* Headings, links, tables inherit the topic accent */
+.bt .eyebrow{color:var(--btA2);border-color:var(--btLine);background:var(--btTint)}
+.bt .sec-head h1{position:relative;padding-bottom:14px}
+.bt .sec-head h1::after{content:"";position:absolute;inset-inline-start:50%;bottom:0;width:64px;height:3px;border-radius:3px;transform:translateX(-50%);background:linear-gradient(90deg,var(--btA),var(--btA2));box-shadow:0 0 18px var(--btA)}
+.bt .article-body h2{margin:2em 0 .6em;padding-inline-start:14px;border-inline-start:4px solid var(--btA);border-radius:2px;background:linear-gradient(90deg,var(--btTint),transparent 65%)}
+.bt .article-body h3{color:var(--btA2)}
+.bt .article-body a{color:var(--btA2)}
+.bt .article-body a:hover{color:#fff}
+.bt .article-body ul li::marker{color:var(--btA)}
+.bt .article-body ol li::marker{color:var(--btA);font-weight:800}
+.bt .article-body kbd,.bt .article-body code{border-color:var(--btLine);background:var(--btTint)}
+
+/* Tables */
+.bt .article-body table{width:100%;border-collapse:separate;border-spacing:0;margin:20px 0;border:1px solid var(--btLine);border-radius:14px;overflow:hidden;font-size:.95rem}
+.bt .article-body th{background:var(--btTint);color:var(--btA2);text-align:start;padding:12px 14px;border-bottom:1px solid var(--btLine);font-size:.86rem;letter-spacing:.02em}
+.bt .article-body td{padding:11px 14px;border-bottom:1px solid rgba(148,169,255,.12);color:#c6d2f2;vertical-align:top}
+.bt .article-body tr:last-child td{border-bottom:0}
+
+/* Callouts */
+.bt .bt-callout{margin:20px 0;padding:14px 16px;border-radius:14px;border:1px solid var(--btLine);background:var(--btTint);color:#d5def7}
+.bt .bt-callout p{margin:0}
+.bt .bt-callout--warn{border-color:rgba(255,122,74,.4);background:rgba(255,122,74,.08);border-inline-start:4px solid #ff7a4a}
+.bt .bt-callout--ok{border-color:var(--btLine);border-inline-start:4px solid var(--btA)}
+
+/* CTA band in the article */
+.bt .cta-band{border:1px solid var(--btLine)!important;background:linear-gradient(140deg,var(--btTint),rgba(255,255,255,.02))!important;border-radius:20px}
+.bt .cta-band h2{background:none;border:0;padding:0;color:#fff}
+
+/* Small "checked on" note for official links */
+.bt .bt-verified{display:inline-flex;align-items:center;gap:7px;font-size:.76rem;color:var(--btA2);border:1px solid var(--btLine);background:var(--btTint);padding:5px 11px;border-radius:99px;font-weight:700}
+
+/* Official websites box — trust block before the FAQ */
+.bt-official{margin:22px 0 8px;padding:18px 18px 8px;border-radius:18px;border:1px solid var(--btLine);background:linear-gradient(160deg,var(--btTint),rgba(255,255,255,.015))}
+.bt-official-lead{margin:0 0 12px;color:#c6d2f2;font-size:.92rem}
+.bt-official-list{list-style:none;margin:0;padding:0}
+.bt-official-list li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:10px 0;border-top:1px solid rgba(148,169,255,.12)}
+.bt-official-list li:first-child{border-top:0}
+.bt-official-list a{color:var(--btA2);font-weight:700;text-decoration:none}
+.bt-official-list a:hover{color:#fff;text-decoration:underline}
+.bt-ext{font-size:.8em;opacity:.8}
+.bt-url{color:#8496bb;font-size:.8rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
+
+/* wide comparison tables scroll inside the page instead of pushing it sideways */
+.bt-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.bt-scroll table{margin-inline:0}
+
+/* Sport score chip, used on the PTV guide */
+.bt .bt-score{display:inline-flex;gap:14px;align-items:center;padding:10px 16px;border-radius:14px;border:1px solid var(--btLine);background:var(--btTint);font-weight:800;font-size:.9rem;margin:6px 0 14px}
+
+@media (max-width:560px){
+  .bt-band{flex-wrap:wrap;border-radius:18px;padding:11px 14px;font-size:.72rem}
+  .bt-hint{margin-inline-start:0;width:100%;text-align:start;padding-inline-start:19px}
+  .bt .article-body table{font-size:.88rem}
+  .bt .article-body th,.bt .article-body td{padding:9px 10px}
+}
+@media print{
+  .bt{background:none}
+  .bt .article-body h2{background:none}
+}

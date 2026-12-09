@@ -1,4 +1,26 @@
 # wafasmart.tech
+# Search + AI / LLM crawlers — explicitly allowed. Machine-readable profile: https://wafasmart.tech/llms.txt
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: *
 Allow: /
 Disallow: /admin.html

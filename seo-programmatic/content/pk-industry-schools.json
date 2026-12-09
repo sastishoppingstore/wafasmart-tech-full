@@ -1,0 +1,217 @@
+{
+ "h1": "AI Admission Agent for Schools in Pakistan",
+ "aeo_answer": "Schools in Pakistan choose Wafa Smart Tech for school management and AI admission agent: fixed PKR rates from PKR 20,000, 3 free demo screens before any build, and 100% source-code handover at the end. We build on your actual workflow, train your staff in Urdu/English, and hand over the full system. WhatsApp +92 324 6627054.",
+ "intro": "Schools run two hard cycles — admissions in the season and fees all year — and both depend on fast, personal follow-up that staff rarely have time for. That is the gap a proper system fills. Wafa Smart Tech builds school management and AI admission agent for schools across Pakistan — fixed written rates, a free demo on data shaped like yours, and the full source code handed over at the end.",
+ "pains": [
+  {
+   "problem": "Slow admissions and missed calls",
+   "solution": "An AI agent answers every admission query and books the campus visit in seconds."
+  },
+  {
+   "problem": "Fee chasing by staff",
+   "solution": "Automatic reminders per parent and per installment recover the fees without the awkward call."
+  },
+  {
+   "problem": "Paper attendance and results",
+   "solution": "Digital attendance and results with parent visibility, no more end-of-term scramble."
+  }
+ ],
+ "features": [
+  {
+   "title": "AI admission agent",
+   "desc": "Answers admission queries on WhatsApp 24/7, qualifies the student and books the visit."
+  },
+  {
+   "title": "Admission pipeline",
+   "desc": "Enquiry to admission tracked with owner, stage and next step for every applicant."
+  },
+  {
+   "title": "Fees and reminders",
+   "desc": "Fee plans, installments and automatic payment reminders to parents."
+  },
+  {
+   "title": "Attendance and results",
+   "desc": "Attendance and result entry with parent visibility per class."
+  },
+  {
+   "title": "Parent communication",
+   "desc": "Notices, circulars and payment reminders to parents in one push."
+  },
+  {
+   "title": "Reports for management",
+   "desc": "Admissions, fee collection and attendance on one management dashboard."
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Freelancer",
+   "Big agency"
+  ],
+  "rows": [
+   {
+    "label": "Starting price",
+    "wafa": "Published fixed rate, written before we start",
+    "freelancer": "Quoted per project — often rises mid-build",
+    "agency": "Retainer-heavy; quotes take weeks"
+   },
+   {
+    "label": "Demo before you pay",
+    "wafa": "3 free demo designs on your own brand",
+    "freelancer": "Rarely offered; portfolio only",
+    "agency": "Sometimes — on a long sales cycle"
+   },
+   {
+    "label": "Source code",
+    "wafa": "100% handover, yours in your name",
+    "freelancer": "Usually held by the freelancer",
+    "agency": "Often licensed, not owned"
+   },
+   {
+    "label": "Delivery commitment",
+    "wafa": "Dated milestones in the written quote",
+    "freelancer": "Depends on one person's schedule",
+    "agency": "Phases, but with change-order risk"
+   },
+   {
+    "label": "Support after launch",
+    "wafa": "30 days free + WhatsApp-first",
+    "freelancer": "Often none after handover",
+    "agency": "Paid support contracts only"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Workflow walkthrough",
+   "desc": "One WhatsApp call and a short survey of how your schools bills, stocks or books today — we map the workflow before touching code."
+  },
+  {
+   "step": "Free demo on your data shape",
+   "desc": "You see working screens with data shaped like yours before committing — the rule, not the exception."
+  },
+  {
+   "step": "Build in weekly sprints",
+   "desc": "One module per sprint with a live preview link; your staff test with real data each week."
+  },
+  {
+   "step": "Data migration + training",
+   "desc": "Existing records are imported and reconciled with you; staff are trained in Urdu/English with a written manual."
+  },
+  {
+   "step": "Go-live + handover",
+   "desc": "Launch, 30 days of free support and the full source code handed over to you."
+  }
+ ],
+ "pricing": [
+  {
+   "tier": "Core System (per module)",
+   "price": "PKR 20,000",
+   "includes": [
+    "Start with the module your business needs most",
+    "Role-based logins for your staff",
+    "Daily and monthly reports on one screen",
+    "Built in 2–4 weeks per module"
+   ]
+  },
+  {
+   "tier": "Two-Module Bundle",
+   "price": "PKR 25,000",
+   "includes": [
+    "Two core modules on one data set and one login",
+    "WhatsApp alerts for the events that matter",
+    "Urdu/English staff training included",
+    "Written manual and 30 days of support"
+   ]
+  },
+  {
+   "tier": "Full Multi-Module Build",
+   "price": "Custom",
+   "includes": [
+    "All modules: records, billing, staff, reports",
+    "Custom dashboards for the owner",
+    "Dated milestones and a fixed total before start",
+    "Full source-code handover at the end"
+   ]
+  }
+ ],
+ "pricing_note": "Builds for schools start at PKR 20,000 on the published rate card; two-module bundles run PKR 25,000, and larger multi-module scopes are quoted per dated milestone with a fixed total before the first invoice. The written quote is the final number.",
+ "faqs": [
+  {
+   "q": "Is school management and AI admission agent the right fit for a schools?",
+   "a": "It is built for schools operations: Schools run two hard cycles — admissions in the season and fees all year — and both depend on fast, personal follow-up that staff rarely have time for If your operation is simpler, we will say so and scope a smaller module set — the written scope decides before any build."
+  },
+  {
+   "q": "What exactly is included in the build?",
+   "a": "The core scope: ai admission agent plus the modules your workflow needs, dated milestones, staff training in Urdu/English, a written manual and the full source code at handover. Anything extra is added as a written module, never discovered mid-project."
+  },
+  {
+   "q": "Can it work in schools conditions — slow internet, small screens?",
+   "a": "Yes — the system is mobile-first, works on low-end Android devices and keeps core functions usable on slow connections; offline-tolerant flows are built where the field reality demands them."
+  },
+  {
+   "q": "How is my data protected?",
+   "a": "Role-based access with audit trails, prepared statements for every query, hashed passwords, automatic daily backups and a security checklist before launch. Your data stays in your accounts, in your name."
+  },
+  {
+   "q": "How much does it cost and how fast?",
+   "a": "Published fixed rates: this build type starts at PKR 20,000 in PKR per core module, with bundles at PKR 25,000 and multi-module scopes quoted per dated milestone with a fixed total before the first invoice. Standard modules run 2–4 weeks; you see the free demo before any commitment."
+  }
+ ],
+ "cta": [
+  "Ready to modernise your school's admissions and fees?",
+  "Tell us how your schools operates today — the workflow, the pain and the must-haves. We reply with a written scope, the fixed rate and a free demo built on data shaped like yours."
+ ],
+ "internal_links": [
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "pricing",
+   "href": "/pricing.html"
+  },
+  {
+   "label": "ai-agents",
+   "href": "/ai-agents.html"
+  },
+  {
+   "label": "pos-billing-inventory-software-pakistan",
+   "href": "/pos-billing-inventory-software-pakistan.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "school management and AI admission agent",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "What Schools get in Pakistan",
+  "text": "Schools: solves slow admissions and parent follow-ups. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+  "note": "Pakistan builds include FBR POS/e-invoicing where applicable, PRA/SRB/KPRA sales-tax views, JazzCash/EasyPaisa/Raast payments and Urdu/English UI with staff training."
+ },
+ "scope": {
+  "title": "What the build includes",
+  "items": [
+   {
+    "title": "Modules in the order your work needs them",
+    "desc": "The core modules ship in the order your workflow needs them first, each with its own dated milestone in the written quote — nothing is discovered mid-project."
+   },
+   {
+    "title": "The reports the owner actually reads",
+    "desc": "The numbers that drive decisions — cash, stock, receivables or performance — on one screen, viewable from a phone each morning, not a monthly PDF."
+   },
+   {
+    "title": "Your data, migrated and reconciled",
+    "desc": "Existing records are imported line by line and reconciled with your team before go-live, so day one starts from real numbers, not an empty system."
+   },
+   {
+    "title": "Training in Urdu/English and a written manual",
+    "desc": "Your staff are trained in the language they work in, and get a written manual — the system keeps running after we leave."
+   }
+  ]
+ }
+}

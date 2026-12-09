@@ -1,0 +1,227 @@
+{
+ "h1": "ERP Architecture Course",
+ "aeo_answer": "ERP Architecture Course from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "The thinking behind ERP systems: modules, data model, permissions, audit logs and the scaling decisions that separate a tool from a product. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "ERPs built as one giant blob",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "Permissions added as an afterthought",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No audit layer — disputes are unresolvable",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "draw module boundaries that survive a growing business",
+   "desc": "You draw module boundaries that survive a growing business"
+  },
+  {
+   "title": "design a data model with a correct ledger at its core",
+   "desc": "You design a data model with a correct ledger at its core"
+  },
+  {
+   "title": "build role-based permissions and multi-tenant isolation",
+   "desc": "You build role-based permissions and multi-tenant isolation"
+  },
+  {
+   "title": "add audit trails that make the system defensible",
+   "desc": "You add audit trails that make the system defensible"
+  },
+  {
+   "title": "make scaling and deployment decisions with confidence",
+   "desc": "You make scaling and deployment decisions with confidence"
+  },
+  {
+   "title": "scope real ERP projects from first principles",
+   "desc": "You scope real ERP projects from first principles"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "Module boundaries: what belongs where and why. You draw module boundaries that survive a growing business, and decide what data crosses each one."
+  },
+  {
+   "step": "Module 2",
+   "desc": "The data model: entities, relationships and the ledger. You design the data model with a correct ledger at its core, so the numbers hold when the business scales."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Permissions, roles and multi-tenant design. You build role-based permissions and multi-tenant isolation that do not leak between clients."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Audit logs and the trust layer of a business system. You add the audit trail that makes the system defensible when a dispute or an auditor appears."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Scaling: performance, queues and the deployment shape. You make the scaling and deployment decisions with confidence: performance, queues and the shape of the release."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For developers and technical leads who want to design business software that survives a growing company. Framework-neutral, with examples in the stacks Pakistani teams actually use."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You design an ERP from first principles: the module boundaries, the data model with a correct ledger, role-based permissions, the audit layer, and the scaling plan. You can scope and quote a real ERP project from it."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Is this a coding course or an architecture course?",
+   "a": "It is architecture-first with enough implementation to make it concrete — you will build the data model and key patterns, not just diagrams."
+  },
+  {
+   "q": "Do I need to know a specific framework?",
+   "a": "No — the concepts are framework-neutral, with examples in the Laravel/PHP and Node stacks most teams in Pakistan actually use."
+  },
+  {
+   "q": "Will I be able to scope an ERP project?",
+   "a": "Yes — the course maps directly to how modules are priced and scheduled, so you can quote a real project from the architecture."
+  },
+  {
+   "q": "Is it online or in Lahore?",
+   "a": "Live online from anywhere in Pakistan or the Gulf, or on-campus in Lahore, with recordings after every class."
+  },
+  {
+   "q": "How is this different from the Laravel ERP course?",
+   "a": "The Laravel ERP course builds the system in one stack; this course teaches the architecture that makes any stack produce a product, not a prototype."
+  }
+ ],
+ "cta": [
+  "Start the ERP architecture course",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "ERP Architecture Course",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Modules, data model, permissions, audit logs and scaling. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

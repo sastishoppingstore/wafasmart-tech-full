@@ -1,0 +1,227 @@
+{
+ "h1": "WhatsApp Cloud API Integration Course",
+ "aeo_answer": "WhatsApp Cloud API Integration Course from Wafa Smart Tech: project-based training where you finish with deployed work in your portfolio. Live online from Pakistan or the Gulf, or on-campus in Lahore, with a fixed written fee and 30-day WhatsApp support. WhatsApp +92 324 6627054 for the syllabus and schedule.",
+ "intro": "The official Meta Cloud API, properly: webhooks, media messages, templates, business verification and the compliance that keeps your number safe. The course is project-based: you leave with deployed work in your portfolio, the patterns that survive real clients, and a clear path to take on paid projects in Pakistan's market.",
+ "pains": [
+  {
+   "problem": "Unofficial tools that risk the number",
+   "solution": "The course fixes this directly: the module is built around the problem, with a real project you deploy at the end."
+  },
+  {
+   "problem": "No webhook or media handling",
+   "solution": "We build the gap into the syllabus — the exact step is a full module, not a tip."
+  },
+  {
+   "problem": "No compliance — templates and windows ignored",
+   "solution": "You finish with the missing piece working in your own portfolio, not just explained."
+  }
+ ],
+ "features": [
+  {
+   "title": "connect a business number to the official Cloud API",
+   "desc": "You connect a business number to the official Cloud API"
+  },
+  {
+   "title": "handle incoming messages through webhooks correctly",
+   "desc": "You handle incoming messages through webhooks correctly"
+  },
+  {
+   "title": "send text",
+   "desc": "You send text, media, buttons and approved templates"
+  },
+  {
+   "title": "pass business verification and keep the number safe",
+   "desc": "You pass business verification and keep the number safe"
+  },
+  {
+   "title": "scale with rate limits",
+   "desc": "You scale with rate limits, queues and retries"
+  },
+  {
+   "title": "integrate the API into a real product or agency delivery",
+   "desc": "You integrate the API into a real product or agency delivery"
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Self-taught tutorials",
+   "Long video course"
+  ],
+  "rows": [
+   {
+    "label": "Project you take home",
+    "wafa": "A deployed, working project in your portfolio",
+    "freelancer": "Screenshots at best",
+    "agency": "A video, not a build"
+   },
+   {
+    "label": "Market fit",
+    "wafa": "Built for Pakistan/KSA/UAE deployment realities",
+    "freelancer": "Generic, rarely local",
+    "agency": "Generic"
+   },
+   {
+    "label": "Fee",
+    "wafa": "Fixed and written before the first class",
+    "freelancer": "Varies, often discovered late",
+    "agency": "Subscription or fixed"
+   },
+   {
+    "label": "Support",
+    "wafa": "WhatsApp-first between sprints",
+    "freelancer": "Forum only",
+    "agency": "Email, slow"
+   },
+   {
+    "label": "Career path",
+    "wafa": "Freelance/agency scoping taught in the final module",
+    "freelancer": "Not covered",
+    "agency": "Not covered"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Module 1",
+   "desc": "Meta Cloud API: accounts, numbers and verification. You set up the Meta Cloud API account, verify the business and connect the number without unofficial middleware."
+  },
+  {
+   "step": "Module 2",
+   "desc": "Webhooks: receiving and handling incoming messages. You build the webhook: receiving, validating the signature and handling incoming messages securely."
+  },
+  {
+   "step": "Module 3",
+   "desc": "Message types: text, media, buttons and templates. You send text, media, buttons and approved templates, and handle each response state correctly."
+  },
+  {
+   "step": "Module 4",
+   "desc": "Template approval and the usage windows. You pass business verification and keep the number safe under Meta's rules and usage windows."
+  },
+  {
+   "step": "Module 5",
+   "desc": "Scaling: rate limits, queues and reliable delivery. You scale it: rate limits, queues, retries and the monitoring that keeps delivery reliable."
+  }
+ ],
+ "scope": {
+  "title": "Who the course is for and what you finish with",
+  "items": [
+   {
+    "title": "Who it is for",
+    "desc": "For developers and agency owners who need the official Meta Cloud API, done properly and compliantly. No prior API experience is required; basic comfort with code is."
+   },
+   {
+    "title": "What you finish with",
+    "desc": "You connect a business number to the official Cloud API and build a working integration: incoming messages through webhooks, outgoing text and media, approved templates, and the scaling layer. The integration is deliverable to a client."
+   },
+   {
+    "title": "How the classes run",
+    "desc": "Live online from anywhere in Pakistan or the Gulf, or on-campus on Lahore-Sharqpur Road. Recordings are shared after every class, and you can ask between sprints on WhatsApp."
+   },
+   {
+    "title": "The project you take home",
+    "desc": "The course ends with deployed work in your portfolio: real code, a live link or a running system — the same standard we hold on client builds."
+   },
+   {
+    "title": "How fees work",
+    "desc": "The fee for your track is fixed and written before the first class, with the schedule and milestones in the same message. No surprise module fees after you start."
+   }
+  ]
+ },
+ "need": {
+  "title": "What you need before you start",
+  "items": [
+   {
+    "title": "A working laptop",
+    "desc": "A laptop that runs VS Code and a modern browser, with a stable internet connection for the live sessions."
+   },
+   {
+    "title": "Basic entry point",
+    "desc": "The entry skill for the track (stated on the syllabus); where the track starts from fundamentals, we build it up as we go."
+   },
+   {
+    "title": "Access where it matters",
+    "desc": "Where the course or guide deploys something real — a number, a store or a system — you need the access to it, and we help you set it up in the first session."
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "tier": "Live online",
+   "price": "Per the course rate card",
+   "includes": [
+    "Live classes from anywhere in Pakistan or the Gulf",
+    "Recordings after every class",
+    "WhatsApp support between sprints"
+   ]
+  },
+  {
+   "tier": "On-campus (Lahore)",
+   "price": "Per the course rate card",
+   "includes": [
+    "In-person sessions on Lahore-Sharqpur Road",
+    "Pair programming with the instructor",
+    "Same recorded library"
+   ]
+  },
+  {
+   "tier": "Final project",
+   "price": "Included in the fee",
+   "includes": [
+    "A deployed project in your portfolio",
+    "Code review from the instructor",
+    "Freelance/agency scoping walkthrough"
+   ]
+  }
+ ],
+ "pricing_note": "Fees follow the published course rate card (from PKR 8,000 for beginner tracks up to PKR 30,000 for the 12-week full-stack course). The fee for your track is fixed and written before the first class.",
+ "faqs": [
+  {
+   "q": "Is this the official Meta API or a third-party tool?",
+   "a": "The official Meta Cloud API — no unofficial middleware, so the business number is not at risk of a ban."
+  },
+  {
+   "q": "Do I need a registered business?",
+   "a": "Business verification is part of the course; we walk through the documents and the process for Pakistani businesses."
+  },
+  {
+   "q": "Will I learn webhooks properly?",
+   "a": "Yes — receiving, validating and handling incoming messages is a full module, with the signature checks that keep it secure."
+  },
+  {
+   "q": "Can I use this for client work?",
+   "a": "That is the main use case: the course ends with a deliverable integration you can ship to a business or build into a product."
+  },
+  {
+   "q": "Is it online or in person?",
+   "a": "Live online from anywhere in Pakistan or the Gulf, or on-campus in Lahore, with recordings after every class."
+  }
+ ],
+ "cta": [
+  "Start the Cloud API course",
+  "Message us on WhatsApp for the syllabus, schedule and the fixed fee — the fee is written before the first class."
+ ],
+ "internal_links": [
+  {
+   "label": "web-development-course-pakistan",
+   "href": "/web-development-course-pakistan.html"
+  },
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "WhatsApp Cloud API Integration Course",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "How the course runs",
+  "text": "Pakistan: Meta Cloud API, webhooks, media messages and compliance. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+  "note": "Pakistan delivery: live online from anywhere in the country or the Gulf, or on-campus on Lahore-Sharqpur Road; instruction in English and Roman Urdu, with the freelance and agency career tracks built in."
+ }
+}

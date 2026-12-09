@@ -1,0 +1,4320 @@
+{
+  "brand": {
+    "name": "Wafa Smart Tech",
+    "name_ar": "وفا سمارت تك",
+    "domain": "https://wafasmart.tech",
+    "phone_display": "+92 324 6627054",
+    "wa": "923246627054",
+    "email": "devcommunitypk@gmail.com",
+    "engineer": "Engr. Jamshaid Rana"
+  },
+  "generated_by": "seo-programmatic/scripts/build_master_plan.py",
+  "version": "1.0.0",
+  "total_pages": 110,
+  "silos": {
+    "1": {
+      "name": "Pakistan Cities",
+      "count": 30,
+      "locale": "en-PK",
+      "prefix": "/locations/"
+    },
+    "2": {
+      "name": "Industry Verticals",
+      "count": 25,
+      "locale": "en-PK",
+      "prefix": "/industries/"
+    },
+    "3": {
+      "name": "Gulf Markets",
+      "count": 35,
+      "locale": "ar-SA / ar-AE",
+      "prefix": "/ar/"
+    },
+    "4": {
+      "name": "Engineering and Courses",
+      "count": 20,
+      "locale": "en-PK / ar",
+      "prefix": "/courses/ and /ar/guides/"
+    }
+  },
+  "pages": [
+    {
+      "id": "pk-lahore-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Gulberg, DHA and Johar Town",
+      "tax_body": "Punjab Revenue Authority (PRA)",
+      "gateways": "JazzCash, EasyPaisa and Raast",
+      "slug": "locations/lahore/erp",
+      "url": "/locations/lahore/erp.html",
+      "canonical": "https://wafasmart.tech/locations/lahore/erp.html",
+      "hreflang_group": "pk-lahore-erp",
+      "primary_keyword": "ERP Software Company in Lahore",
+      "secondary_keywords": [
+        "best erp software company in lahore",
+        "erp software Lahore",
+        "custom ERP and CRM Lahore",
+        "custom software company Lahore",
+        "Lahore software house price"
+      ],
+      "meta_title": "ERP Software Company in Lahore | Wafa Smart Tech",
+      "meta_description": "Lahore businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Lahore (Gulberg, DHA and Johar Town): Punjab Revenue Authority (PRA) compliance, local JazzCash, EasyPaisa and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Lahore",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Lahore for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-karachi-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Clifton, Saddar and Shahrah-e-Faisal",
+      "tax_body": "Sindh Revenue Board (SRB)",
+      "gateways": "Raast, bank transfer and card",
+      "slug": "locations/karachi/erp",
+      "url": "/locations/karachi/erp.html",
+      "canonical": "https://wafasmart.tech/locations/karachi/erp.html",
+      "hreflang_group": "pk-karachi-erp",
+      "primary_keyword": "ERP Software Company in Karachi",
+      "secondary_keywords": [
+        "best erp software company in karachi",
+        "erp software Karachi",
+        "custom ERP and CRM Karachi",
+        "custom software company Karachi",
+        "Karachi software house price"
+      ],
+      "meta_title": "ERP Software Company in Karachi | Wafa Smart Tech",
+      "meta_description": "Karachi businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Karachi (Clifton, Saddar and Shahrah-e-Faisal): Sindh Revenue Board (SRB) compliance, local Raast, bank transfer and card payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Karachi",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Karachi for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-islamabad-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Blue Area, F-7 and I-9",
+      "tax_body": "FBR",
+      "gateways": "Raast, card and bank transfer",
+      "slug": "locations/islamabad/erp",
+      "url": "/locations/islamabad/erp.html",
+      "canonical": "https://wafasmart.tech/locations/islamabad/erp.html",
+      "hreflang_group": "pk-islamabad-erp",
+      "primary_keyword": "ERP Software Company in Islamabad",
+      "secondary_keywords": [
+        "best erp software company in islamabad",
+        "erp software Islamabad",
+        "custom ERP and CRM Islamabad",
+        "custom software company Islamabad",
+        "Islamabad software house price"
+      ],
+      "meta_title": "ERP Software Company in Islamabad | Wafa Smart Tech",
+      "meta_description": "Islamabad businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Islamabad (Blue Area, F-7 and I-9): FBR compliance, local Raast, card and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Islamabad",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Islamabad for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-rawalpindi-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Saddar, Bahria Town and Gulraiz",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/rawalpindi/ai",
+      "url": "/locations/rawalpindi/ai.html",
+      "canonical": "https://wafasmart.tech/locations/rawalpindi/ai.html",
+      "hreflang_group": "pk-rawalpindi-ai",
+      "primary_keyword": "AI Automation Agency in Rawalpindi",
+      "secondary_keywords": [
+        "best ai automation agency in rawalpindi",
+        "ai software Rawalpindi",
+        "AI WhatsApp and voice agents Rawalpindi",
+        "custom software company Rawalpindi",
+        "Rawalpindi software house price"
+      ],
+      "meta_title": "AI Automation Agency in Rawalpindi | Wafa Smart Tech",
+      "meta_description": "Rawalpindi businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Rawalpindi (Saddar, Bahria Town and Gulraiz): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Rawalpindi",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Rawalpindi for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-faisalabad-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "D Ground, Peoples Colony and Sargodha Road",
+      "tax_body": "FBR",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/faisalabad/erp",
+      "url": "/locations/faisalabad/erp.html",
+      "canonical": "https://wafasmart.tech/locations/faisalabad/erp.html",
+      "hreflang_group": "pk-faisalabad-erp",
+      "primary_keyword": "ERP Software Company in Faisalabad",
+      "secondary_keywords": [
+        "best erp software company in faisalabad",
+        "erp software Faisalabad",
+        "custom ERP and CRM Faisalabad",
+        "custom software company Faisalabad",
+        "Faisalabad software house price"
+      ],
+      "meta_title": "ERP Software Company in Faisalabad | Wafa Smart Tech",
+      "meta_description": "Faisalabad businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Faisalabad (D Ground, Peoples Colony and Sargodha Road): FBR compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Faisalabad",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Faisalabad for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-multan-pos",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Bosan Road, Gulgasht and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/multan/pos",
+      "url": "/locations/multan/pos.html",
+      "canonical": "https://wafasmart.tech/locations/multan/pos.html",
+      "hreflang_group": "pk-multan-pos",
+      "primary_keyword": "POS Software in Multan",
+      "secondary_keywords": [
+        "best pos software in multan",
+        "pos software Multan",
+        "FBR-ready POS software Multan",
+        "custom software company Multan",
+        "Multan software house price"
+      ],
+      "meta_title": "POS Software in Multan | Wafa Smart Tech",
+      "meta_description": "Multan businesses choose Wafa Smart Tech for FBR-ready POS software. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Multan (Bosan Road, Gulgasht and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "pos",
+      "city": "Multan",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Software in Multan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-peshawar-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "University Road, Hayatabad and Saddar",
+      "tax_body": "Khyber Pakhtunkhwa Revenue Authority (KPRA)",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/peshawar/ai",
+      "url": "/locations/peshawar/ai.html",
+      "canonical": "https://wafasmart.tech/locations/peshawar/ai.html",
+      "hreflang_group": "pk-peshawar-ai",
+      "primary_keyword": "AI Automation Agency in Peshawar",
+      "secondary_keywords": [
+        "best ai automation agency in peshawar",
+        "ai software Peshawar",
+        "AI WhatsApp and voice agents Peshawar",
+        "custom software company Peshawar",
+        "Peshawar software house price"
+      ],
+      "meta_title": "AI Automation Agency in Peshawar | Wafa Smart Tech",
+      "meta_description": "Peshawar businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Peshawar (University Road, Hayatabad and Saddar): Khyber Pakhtunkhwa Revenue Authority (KPRA) compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Peshawar",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Peshawar for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-sialkot-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Paris Road, Cantt and Sialkot Export Processing Zone",
+      "tax_body": "FBR",
+      "gateways": "bank transfer and card",
+      "slug": "locations/sialkot/erp",
+      "url": "/locations/sialkot/erp.html",
+      "canonical": "https://wafasmart.tech/locations/sialkot/erp.html",
+      "hreflang_group": "pk-sialkot-erp",
+      "primary_keyword": "ERP Software Company in Sialkot",
+      "secondary_keywords": [
+        "best erp software company in sialkot",
+        "erp software Sialkot",
+        "custom ERP and CRM Sialkot",
+        "custom software company Sialkot",
+        "Sialkot software house price"
+      ],
+      "meta_title": "ERP Software Company in Sialkot | Wafa Smart Tech",
+      "meta_description": "Sialkot businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Sialkot (Paris Road, Cantt and Sialkot Export Processing Zone): FBR compliance, local bank transfer and card payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Sialkot",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Sialkot for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-gujranwala-pos",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "GT Road, Satellite Town and Model Town",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/gujranwala/pos",
+      "url": "/locations/gujranwala/pos.html",
+      "canonical": "https://wafasmart.tech/locations/gujranwala/pos.html",
+      "hreflang_group": "pk-gujranwala-pos",
+      "primary_keyword": "POS Software in Gujranwala",
+      "secondary_keywords": [
+        "best pos software in gujranwala",
+        "pos software Gujranwala",
+        "FBR-ready POS software Gujranwala",
+        "custom software company Gujranwala",
+        "Gujranwala software house price"
+      ],
+      "meta_title": "POS Software in Gujranwala | Wafa Smart Tech",
+      "meta_description": "Gujranwala businesses choose Wafa Smart Tech for FBR-ready POS software. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Gujranwala (GT Road, Satellite Town and Model Town): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "pos",
+      "city": "Gujranwala",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Software in Gujranwala for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-quetta-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Jinnah Road, Cantt and Airport Road",
+      "tax_body": "Balochistan Revenue Authority (BRA)",
+      "gateways": "bank transfer and cash",
+      "slug": "locations/quetta/erp",
+      "url": "/locations/quetta/erp.html",
+      "canonical": "https://wafasmart.tech/locations/quetta/erp.html",
+      "hreflang_group": "pk-quetta-erp",
+      "primary_keyword": "ERP Software Company in Quetta",
+      "secondary_keywords": [
+        "best erp software company in quetta",
+        "erp software Quetta",
+        "custom ERP and CRM Quetta",
+        "custom software company Quetta",
+        "Quetta software house price"
+      ],
+      "meta_title": "ERP Software Company in Quetta | Wafa Smart Tech",
+      "meta_description": "Quetta businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Quetta (Jinnah Road, Cantt and Airport Road): Balochistan Revenue Authority (BRA) compliance, local bank transfer and cash payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Quetta",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Quetta for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-hyderabad-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Saddar, Latifabad and Qasimabad",
+      "tax_body": "SRB",
+      "gateways": "JazzCash and Raast",
+      "slug": "locations/hyderabad/ai",
+      "url": "/locations/hyderabad/ai.html",
+      "canonical": "https://wafasmart.tech/locations/hyderabad/ai.html",
+      "hreflang_group": "pk-hyderabad-ai",
+      "primary_keyword": "AI Automation Agency in Hyderabad",
+      "secondary_keywords": [
+        "best ai automation agency in hyderabad",
+        "ai software Hyderabad",
+        "AI WhatsApp and voice agents Hyderabad",
+        "custom software company Hyderabad",
+        "Hyderabad software house price"
+      ],
+      "meta_title": "AI Automation Agency in Hyderabad | Wafa Smart Tech",
+      "meta_description": "Hyderabad businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Hyderabad (Saddar, Latifabad and Qasimabad): SRB compliance, local JazzCash and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Hyderabad",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Hyderabad for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-bahawalpur-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Circular Road, Model Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/bahawalpur/erp",
+      "url": "/locations/bahawalpur/erp.html",
+      "canonical": "https://wafasmart.tech/locations/bahawalpur/erp.html",
+      "hreflang_group": "pk-bahawalpur-erp",
+      "primary_keyword": "ERP Software Company in Bahawalpur",
+      "secondary_keywords": [
+        "best erp software company in bahawalpur",
+        "erp software Bahawalpur",
+        "custom ERP and CRM Bahawalpur",
+        "custom software company Bahawalpur",
+        "Bahawalpur software house price"
+      ],
+      "meta_title": "ERP Software Company in Bahawalpur | Wafa Smart Tech",
+      "meta_description": "Bahawalpur businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Bahawalpur (Circular Road, Model Town and Cantt): PRA compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Bahawalpur",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Bahawalpur for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-sargodha-pos",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Katchery Road, Satellite Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/sargodha/pos",
+      "url": "/locations/sargodha/pos.html",
+      "canonical": "https://wafasmart.tech/locations/sargodha/pos.html",
+      "hreflang_group": "pk-sargodha-pos",
+      "primary_keyword": "POS Software in Sargodha",
+      "secondary_keywords": [
+        "best pos software in sargodha",
+        "pos software Sargodha",
+        "FBR-ready POS software Sargodha",
+        "custom software company Sargodha",
+        "Sargodha software house price"
+      ],
+      "meta_title": "POS Software in Sargodha | Wafa Smart Tech",
+      "meta_description": "Sargodha businesses choose Wafa Smart Tech for FBR-ready POS software. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Sargodha (Katchery Road, Satellite Town and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "pos",
+      "city": "Sargodha",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Software in Sargodha for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-sahiwal-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "High Street, Farid Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and Raast",
+      "slug": "locations/sahiwal/ai",
+      "url": "/locations/sahiwal/ai.html",
+      "canonical": "https://wafasmart.tech/locations/sahiwal/ai.html",
+      "hreflang_group": "pk-sahiwal-ai",
+      "primary_keyword": "AI Automation Agency in Sahiwal",
+      "secondary_keywords": [
+        "best ai automation agency in sahiwal",
+        "ai software Sahiwal",
+        "AI WhatsApp and voice agents Sahiwal",
+        "custom software company Sahiwal",
+        "Sahiwal software house price"
+      ],
+      "meta_title": "AI Automation Agency in Sahiwal | Wafa Smart Tech",
+      "meta_description": "Sahiwal businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Sahiwal (High Street, Farid Town and Cantt): PRA compliance, local JazzCash and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Sahiwal",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Sahiwal for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-swat-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Mingora, Saidu Sharif and Kalam Road",
+      "tax_body": "KPRA",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/swat/erp",
+      "url": "/locations/swat/erp.html",
+      "canonical": "https://wafasmart.tech/locations/swat/erp.html",
+      "hreflang_group": "pk-swat-erp",
+      "primary_keyword": "ERP Software Company in Swat",
+      "secondary_keywords": [
+        "best erp software company in swat",
+        "erp software Swat",
+        "custom ERP and CRM Swat",
+        "custom software company Swat",
+        "Swat software house price"
+      ],
+      "meta_title": "ERP Software Company in Swat | Wafa Smart Tech",
+      "meta_description": "Swat businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Swat (Mingora, Saidu Sharif and Kalam Road): KPRA compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Swat",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Swat for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-mardan-pos",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Bank Road, Sheikh Maltoon and Cantt",
+      "tax_body": "KPRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/mardan/pos",
+      "url": "/locations/mardan/pos.html",
+      "canonical": "https://wafasmart.tech/locations/mardan/pos.html",
+      "hreflang_group": "pk-mardan-pos",
+      "primary_keyword": "POS Software in Mardan",
+      "secondary_keywords": [
+        "best pos software in mardan",
+        "pos software Mardan",
+        "FBR-ready POS software Mardan",
+        "custom software company Mardan",
+        "Mardan software house price"
+      ],
+      "meta_title": "POS Software in Mardan | Wafa Smart Tech",
+      "meta_description": "Mardan businesses choose Wafa Smart Tech for FBR-ready POS software. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Mardan (Bank Road, Sheikh Maltoon and Cantt): KPRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "pos",
+      "city": "Mardan",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Software in Mardan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-abbottabad-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Supply Bazaar, Jinnah Road and Mandian",
+      "tax_body": "KPRA",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/abbottabad/ai",
+      "url": "/locations/abbottabad/ai.html",
+      "canonical": "https://wafasmart.tech/locations/abbottabad/ai.html",
+      "hreflang_group": "pk-abbottabad-ai",
+      "primary_keyword": "AI Automation Agency in Abbottabad",
+      "secondary_keywords": [
+        "best ai automation agency in abbottabad",
+        "ai software Abbottabad",
+        "AI WhatsApp and voice agents Abbottabad",
+        "custom software company Abbottabad",
+        "Abbottabad software house price"
+      ],
+      "meta_title": "AI Automation Agency in Abbottabad | Wafa Smart Tech",
+      "meta_description": "Abbottabad businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Abbottabad (Supply Bazaar, Jinnah Road and Mandian): KPRA compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Abbottabad",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Abbottabad for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-gujrat-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "GT Road, Bhimber Road and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/gujrat/erp",
+      "url": "/locations/gujrat/erp.html",
+      "canonical": "https://wafasmart.tech/locations/gujrat/erp.html",
+      "hreflang_group": "pk-gujrat-erp",
+      "primary_keyword": "ERP Software Company in Gujrat",
+      "secondary_keywords": [
+        "best erp software company in gujrat",
+        "erp software Gujrat",
+        "custom ERP and CRM Gujrat",
+        "custom software company Gujrat",
+        "Gujrat software house price"
+      ],
+      "meta_title": "ERP Software Company in Gujrat | Wafa Smart Tech",
+      "meta_description": "Gujrat businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Gujrat (GT Road, Bhimber Road and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Gujrat",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Gujrat for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-sheikhupura-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Lahore Road, Jinnah Park and City Centre",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and Raast",
+      "slug": "locations/sheikhupura/web",
+      "url": "/locations/sheikhupura/web.html",
+      "canonical": "https://wafasmart.tech/locations/sheikhupura/web.html",
+      "hreflang_group": "pk-sheikhupura-web",
+      "primary_keyword": "Web Development Company in Sheikhupura",
+      "secondary_keywords": [
+        "best web development company in sheikhupura",
+        "web software Sheikhupura",
+        "SEO websites and e-commerce Sheikhupura",
+        "custom software company Sheikhupura",
+        "Sheikhupura software house price"
+      ],
+      "meta_title": "Web Development Company in Sheikhupura | Wafa Smart Tech",
+      "meta_description": "Sheikhupura businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Sheikhupura (Lahore Road, Jinnah Park and City Centre): PRA compliance, local JazzCash and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Sheikhupura",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Sheikhupura for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-kasur-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Railway Road, Mustafa Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/kasur/web",
+      "url": "/locations/kasur/web.html",
+      "canonical": "https://wafasmart.tech/locations/kasur/web.html",
+      "hreflang_group": "pk-kasur-web",
+      "primary_keyword": "Web Development Company in Kasur",
+      "secondary_keywords": [
+        "best web development company in kasur",
+        "web software Kasur",
+        "SEO websites and e-commerce Kasur",
+        "custom software company Kasur",
+        "Kasur software house price"
+      ],
+      "meta_title": "Web Development Company in Kasur | Wafa Smart Tech",
+      "meta_description": "Kasur businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Kasur (Railway Road, Mustafa Town and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Kasur",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Kasur for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-okara-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "GT Road, Model Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/okara/web",
+      "url": "/locations/okara/web.html",
+      "canonical": "https://wafasmart.tech/locations/okara/web.html",
+      "hreflang_group": "pk-okara-web",
+      "primary_keyword": "Web Development Company in Okara",
+      "secondary_keywords": [
+        "best web development company in okara",
+        "web software Okara",
+        "SEO websites and e-commerce Okara",
+        "custom software company Okara",
+        "Okara software house price"
+      ],
+      "meta_title": "Web Development Company in Okara | Wafa Smart Tech",
+      "meta_description": "Okara businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Okara (GT Road, Model Town and Cantt): PRA compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Okara",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Okara for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-rahim-yar-khan-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Abbasia Town, Satellite Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/rahim-yar-khan/web",
+      "url": "/locations/rahim-yar-khan/web.html",
+      "canonical": "https://wafasmart.tech/locations/rahim-yar-khan/web.html",
+      "hreflang_group": "pk-rahim-yar-khan-web",
+      "primary_keyword": "Web Development Company in Rahim Yar Khan",
+      "secondary_keywords": [
+        "best web development company in rahim yar khan",
+        "web software Rahim Yar Khan",
+        "SEO websites and e-commerce Rahim Yar Khan",
+        "custom software company Rahim Yar Khan",
+        "Rahim Yar Khan software house price"
+      ],
+      "meta_title": "Web Development Company in Rahim Yar Khan | Wafa Smart Tech",
+      "meta_description": "Rahim Yar Khan: SEO websites and e-commerce by Wafa Smart Tech. Fixed PKR rates, 3 free demos, 100% code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Rahim Yar Khan (Abbasia Town, Satellite Town and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Rahim Yar Khan",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Rahim Yar Khan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-dera-ghazi-khan-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Jampur Road, Model Town and Cantt",
+      "tax_body": "PRA",
+      "gateways": "bank transfer and cash",
+      "slug": "locations/dera-ghazi-khan/web",
+      "url": "/locations/dera-ghazi-khan/web.html",
+      "canonical": "https://wafasmart.tech/locations/dera-ghazi-khan/web.html",
+      "hreflang_group": "pk-dera-ghazi-khan-web",
+      "primary_keyword": "Web Development Company in Dera Ghazi Khan",
+      "secondary_keywords": [
+        "best web development company in dera ghazi khan",
+        "web software Dera Ghazi Khan",
+        "SEO websites and e-commerce Dera Ghazi Khan",
+        "custom software company Dera Ghazi Khan",
+        "Dera Ghazi Khan software house price"
+      ],
+      "meta_title": "Web Development Company in Dera Ghazi Khan | Wafa Smart Tech",
+      "meta_description": "Dera Ghazi Khan: SEO websites and e-commerce by Wafa Smart Tech. Fixed PKR rates, 3 free demos, 100% code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Dera Ghazi Khan (Jampur Road, Model Town and Cantt): PRA compliance, local bank transfer and cash payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Dera Ghazi Khan",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Dera Ghazi Khan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-larkana-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Station Road, Latifabad and Residency Road",
+      "tax_body": "SRB",
+      "gateways": "JazzCash and Raast",
+      "slug": "locations/larkana/web",
+      "url": "/locations/larkana/web.html",
+      "canonical": "https://wafasmart.tech/locations/larkana/web.html",
+      "hreflang_group": "pk-larkana-web",
+      "primary_keyword": "Web Development Company in Larkana",
+      "secondary_keywords": [
+        "best web development company in larkana",
+        "web software Larkana",
+        "SEO websites and e-commerce Larkana",
+        "custom software company Larkana",
+        "Larkana software house price"
+      ],
+      "meta_title": "Web Development Company in Larkana | Wafa Smart Tech",
+      "meta_description": "Larkana businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Larkana (Station Road, Latifabad and Residency Road): SRB compliance, local JazzCash and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Larkana",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Larkana for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-sukkur-erp",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Barrage Road, Military Road and Rohri",
+      "tax_body": "SRB",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/sukkur/erp",
+      "url": "/locations/sukkur/erp.html",
+      "canonical": "https://wafasmart.tech/locations/sukkur/erp.html",
+      "hreflang_group": "pk-sukkur-erp",
+      "primary_keyword": "ERP Software Company in Sukkur",
+      "secondary_keywords": [
+        "best erp software company in sukkur",
+        "erp software Sukkur",
+        "custom ERP and CRM Sukkur",
+        "custom software company Sukkur",
+        "Sukkur software house price"
+      ],
+      "meta_title": "ERP Software Company in Sukkur | Wafa Smart Tech",
+      "meta_description": "Sukkur businesses choose Wafa Smart Tech for custom ERP and CRM. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Sukkur (Barrage Road, Military Road and Rohri): SRB compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "erp",
+      "city": "Sukkur",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Software Company in Sukkur for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-mirpur-pos",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Sector F-1, Allama Iqbal Road and Bhimber Road",
+      "tax_body": "AJK Revenue",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/mirpur/pos",
+      "url": "/locations/mirpur/pos.html",
+      "canonical": "https://wafasmart.tech/locations/mirpur/pos.html",
+      "hreflang_group": "pk-mirpur-pos",
+      "primary_keyword": "POS Software in Mirpur",
+      "secondary_keywords": [
+        "best pos software in mirpur",
+        "pos software Mirpur",
+        "FBR-ready POS software Mirpur",
+        "custom software company Mirpur",
+        "Mirpur software house price"
+      ],
+      "meta_title": "POS Software in Mirpur | Wafa Smart Tech",
+      "meta_description": "Mirpur businesses choose Wafa Smart Tech for FBR-ready POS software. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Mirpur (Sector F-1, Allama Iqbal Road and Bhimber Road): AJK Revenue compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "pos",
+      "city": "Mirpur",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Software in Mirpur for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-muzaffarabad-ai",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Bank Road, Chatter and Upper Adda",
+      "tax_body": "AJK Revenue",
+      "gateways": "JazzCash and bank transfer",
+      "slug": "locations/muzaffarabad/ai",
+      "url": "/locations/muzaffarabad/ai.html",
+      "canonical": "https://wafasmart.tech/locations/muzaffarabad/ai.html",
+      "hreflang_group": "pk-muzaffarabad-ai",
+      "primary_keyword": "AI Automation Agency in Muzaffarabad",
+      "secondary_keywords": [
+        "best ai automation agency in muzaffarabad",
+        "ai software Muzaffarabad",
+        "AI WhatsApp and voice agents Muzaffarabad",
+        "custom software company Muzaffarabad",
+        "Muzaffarabad software house price"
+      ],
+      "meta_title": "AI Automation Agency in Muzaffarabad | Wafa Smart Tech",
+      "meta_description": "Muzaffarabad businesses choose Wafa Smart Tech for AI WhatsApp and voice agents. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Muzaffarabad (Bank Road, Chatter and Upper Adda): AJK Revenue compliance, local JazzCash and bank transfer payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "ai",
+      "city": "Muzaffarabad",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Automation Agency in Muzaffarabad for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-gilgit-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Jutial, River View Road and City Centre",
+      "tax_body": "GB Revenue",
+      "gateways": "bank transfer and cash",
+      "slug": "locations/gilgit/web",
+      "url": "/locations/gilgit/web.html",
+      "canonical": "https://wafasmart.tech/locations/gilgit/web.html",
+      "hreflang_group": "pk-gilgit-web",
+      "primary_keyword": "Web Development Company in Gilgit",
+      "secondary_keywords": [
+        "best web development company in gilgit",
+        "web software Gilgit",
+        "SEO websites and e-commerce Gilgit",
+        "custom software company Gilgit",
+        "Gilgit software house price"
+      ],
+      "meta_title": "Web Development Company in Gilgit | Wafa Smart Tech",
+      "meta_description": "Gilgit businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Gilgit (Jutial, River View Road and City Centre): GB Revenue compliance, local bank transfer and cash payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Gilgit",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Gilgit for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-wah-cantt-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "Askari Road, Lalarukh and Taxila Road",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and Raast",
+      "slug": "locations/wah-cantt/web",
+      "url": "/locations/wah-cantt/web.html",
+      "canonical": "https://wafasmart.tech/locations/wah-cantt/web.html",
+      "hreflang_group": "pk-wah-cantt-web",
+      "primary_keyword": "Web Development Company in Wah Cantt",
+      "secondary_keywords": [
+        "best web development company in wah cantt",
+        "web software Wah Cantt",
+        "SEO websites and e-commerce Wah Cantt",
+        "custom software company Wah Cantt",
+        "Wah Cantt software house price"
+      ],
+      "meta_title": "Web Development Company in Wah Cantt | Wafa Smart Tech",
+      "meta_description": "Wah Cantt businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Wah Cantt (Askari Road, Lalarukh and Taxila Road): PRA compliance, local JazzCash and Raast payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Wah Cantt",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Wah Cantt for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-jhelum-web",
+      "silo": 1,
+      "silo_name": "Pakistan Cities",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "districts": "GT Road, Civil Lines and Cantt",
+      "tax_body": "PRA",
+      "gateways": "JazzCash and EasyPaisa",
+      "slug": "locations/jhelum/web",
+      "url": "/locations/jhelum/web.html",
+      "canonical": "https://wafasmart.tech/locations/jhelum/web.html",
+      "hreflang_group": "pk-jhelum-web",
+      "primary_keyword": "Web Development Company in Jhelum",
+      "secondary_keywords": [
+        "best web development company in jhelum",
+        "web software Jhelum",
+        "SEO websites and e-commerce Jhelum",
+        "custom software company Jhelum",
+        "Jhelum software house price"
+      ],
+      "meta_title": "Web Development Company in Jhelum | Wafa Smart Tech",
+      "meta_description": "Jhelum businesses choose Wafa Smart Tech for SEO websites and e-commerce. Fixed PKR rates, 3 free demos, full source code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Jhelum (GT Road, Civil Lines and Cantt): PRA compliance, local JazzCash and EasyPaisa payments, Urdu/English staff training and on-site onboarding.",
+      "theme": "web",
+      "city": "Jhelum",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Web Development Company in Jhelum for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/software-house-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-clinics",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/clinics",
+      "url": "/industries/clinics.html",
+      "canonical": "https://wafasmart.tech/industries/clinics.html",
+      "hreflang_group": "pk-industry-clinics",
+      "primary_keyword": "AI Receptionist for Clinics in Pakistan",
+      "secondary_keywords": [
+        "best ai receptionist for clinics in pakistan",
+        "clinics software Pakistan",
+        "clinics automation Pakistan",
+        "custom clinics software",
+        "AI WhatsApp receptionist price Pakistan"
+      ],
+      "meta_title": "AI Receptionist for Clinics in Pakistan | Wafa Smart Tech",
+      "meta_description": "Clinics in Pakistan: AI WhatsApp receptionist from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Clinics: solves missed appointments and after-hours calls. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Clinics",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Receptionist for Clinics in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-hospitals",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/hospitals",
+      "url": "/industries/hospitals.html",
+      "canonical": "https://wafasmart.tech/industries/hospitals.html",
+      "hreflang_group": "pk-industry-hospitals",
+      "primary_keyword": "AI Patient Booking Agent for Hospitals in Pakistan",
+      "secondary_keywords": [
+        "best ai patient booking agent for hospitals in pakistan",
+        "hospitals software Pakistan",
+        "hospitals automation Pakistan",
+        "custom hospitals software",
+        "AI patient booking agent price Pakistan"
+      ],
+      "meta_title": "AI Patient Booking Agent for Hospitals in Pakistan",
+      "meta_description": "Hospitals in Pakistan: AI patient booking agent from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Hospitals: solves call-centre overload and patient no-shows. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Hospitals",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Patient Booking Agent for Hospitals in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-dental-centers",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/dental-centers",
+      "url": "/industries/dental-centers.html",
+      "canonical": "https://wafasmart.tech/industries/dental-centers.html",
+      "hreflang_group": "pk-industry-dental-centers",
+      "primary_keyword": "Dental Clinic Management Software in Pakistan",
+      "secondary_keywords": [
+        "best dental clinic management software in pakistan",
+        "dental centers software Pakistan",
+        "dental centers automation Pakistan",
+        "custom dental centers software",
+        "dental clinic software price Pakistan"
+      ],
+      "meta_title": "Dental Clinic Management Software in Pakistan",
+      "meta_description": "Dental Centers in Pakistan: dental clinic software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Dental Centers: solves double bookings and paper records. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Dental Centers",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Dental Clinic Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-pharmacies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/pharmacies",
+      "url": "/industries/pharmacies.html",
+      "canonical": "https://wafasmart.tech/industries/pharmacies.html",
+      "hreflang_group": "pk-industry-pharmacies",
+      "primary_keyword": "Pharmacy POS Software in Pakistan",
+      "secondary_keywords": [
+        "best pharmacy pos software in pakistan",
+        "pharmacies software Pakistan",
+        "pharmacies automation Pakistan",
+        "custom pharmacies software",
+        "pharmacy POS software price Pakistan"
+      ],
+      "meta_title": "Pharmacy POS Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Pharmacies in Pakistan: pharmacy POS software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pharmacies: solves expiry tracking and manual stock counts. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Pharmacies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Pharmacy POS Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-real-estate-agencies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/real-estate-agencies",
+      "url": "/industries/real-estate-agencies.html",
+      "canonical": "https://wafasmart.tech/industries/real-estate-agencies.html",
+      "hreflang_group": "pk-industry-real-estate-agencies",
+      "primary_keyword": "Real Estate CRM Software in Pakistan",
+      "secondary_keywords": [
+        "best real estate crm software in pakistan",
+        "real estate agencies software Pakistan",
+        "real estate agencies automation Pakistan",
+        "custom real estate agencies software",
+        "real estate CRM price Pakistan"
+      ],
+      "meta_title": "Real Estate CRM Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Real Estate Agencies in Pakistan: real estate CRM from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Real Estate Agencies: solves leads lost across WhatsApp and Facebook. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Real Estate Agencies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Real Estate CRM Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-travel-umrah-agencies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/travel-umrah-agencies",
+      "url": "/industries/travel-umrah-agencies.html",
+      "canonical": "https://wafasmart.tech/industries/travel-umrah-agencies.html",
+      "hreflang_group": "pk-industry-travel-umrah-agencies",
+      "primary_keyword": "Umrah Travel Agency ERP Software in Pakistan",
+      "secondary_keywords": [
+        "best umrah travel agency erp software in pakistan",
+        "travel and umrah agencies software Pakistan",
+        "travel and umrah agencies automation Pakistan",
+        "custom travel and umrah agencies software",
+        "travel agency ERP price Pakistan"
+      ],
+      "meta_title": "Umrah Travel Agency ERP Software in Pakistan",
+      "meta_description": "travel agency ERP for travel and umrah agencies in Pakistan by Wafa Smart Tech. Fixed rates, free demo, full code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Travel and Umrah Agencies: solves manual bookings and agent reconciliation. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Travel and Umrah Agencies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Umrah Travel Agency ERP Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-schools",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/schools",
+      "url": "/industries/schools.html",
+      "canonical": "https://wafasmart.tech/industries/schools.html",
+      "hreflang_group": "pk-industry-schools",
+      "primary_keyword": "AI Admission Agent for Schools in Pakistan",
+      "secondary_keywords": [
+        "best ai admission agent for schools in pakistan",
+        "schools software Pakistan",
+        "schools automation Pakistan",
+        "custom schools software",
+        "AI admission agent price Pakistan"
+      ],
+      "meta_title": "AI Admission Agent for Schools in Pakistan | Wafa Smart Tech",
+      "meta_description": "Schools in Pakistan: AI admission agent from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Schools: solves slow admissions and parent follow-ups. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Schools",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Admission Agent for Schools in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-colleges",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/colleges",
+      "url": "/industries/colleges.html",
+      "canonical": "https://wafasmart.tech/industries/colleges.html",
+      "hreflang_group": "pk-industry-colleges",
+      "primary_keyword": "College ERP Management Software in Pakistan",
+      "secondary_keywords": [
+        "best college erp management software in pakistan",
+        "colleges software Pakistan",
+        "colleges automation Pakistan",
+        "custom colleges software",
+        "college ERP price Pakistan"
+      ],
+      "meta_title": "College ERP Management Software in Pakistan",
+      "meta_description": "Colleges in Pakistan: college ERP from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Colleges: solves fees, attendance and exams in spreadsheets. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Colleges",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need College ERP Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-academies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/academies",
+      "url": "/industries/academies.html",
+      "canonical": "https://wafasmart.tech/industries/academies.html",
+      "hreflang_group": "pk-industry-academies",
+      "primary_keyword": "Academy Management Software in Pakistan",
+      "secondary_keywords": [
+        "best academy management software in pakistan",
+        "academies software Pakistan",
+        "academies automation Pakistan",
+        "custom academies software",
+        "academy management software price Pakistan"
+      ],
+      "meta_title": "Academy Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Academies in Pakistan: academy management software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Academies: solves batch scheduling and fee recovery. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Academies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Academy Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-supermarkets",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/supermarkets",
+      "url": "/industries/supermarkets.html",
+      "canonical": "https://wafasmart.tech/industries/supermarkets.html",
+      "hreflang_group": "pk-industry-supermarkets",
+      "primary_keyword": "Supermarket POS Software in Pakistan",
+      "secondary_keywords": [
+        "best supermarket pos software in pakistan",
+        "supermarkets software Pakistan",
+        "supermarkets automation Pakistan",
+        "custom supermarkets software",
+        "supermarket POS price Pakistan"
+      ],
+      "meta_title": "Supermarket POS Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Supermarkets in Pakistan: supermarket POS from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Supermarkets: solves queue times and stock-outs. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Supermarkets",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Supermarket POS Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-restaurants",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/restaurants",
+      "url": "/industries/restaurants.html",
+      "canonical": "https://wafasmart.tech/industries/restaurants.html",
+      "hreflang_group": "pk-industry-restaurants",
+      "primary_keyword": "Restaurant POS Software in Pakistan",
+      "secondary_keywords": [
+        "best restaurant pos software in pakistan",
+        "restaurants software Pakistan",
+        "restaurants automation Pakistan",
+        "custom restaurants software",
+        "restaurant POS price Pakistan"
+      ],
+      "meta_title": "Restaurant POS Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Restaurants in Pakistan: restaurant POS from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Restaurants: solves order errors and delivery chaos. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Restaurants",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Restaurant POS Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-textile-factories",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/textile-factories",
+      "url": "/industries/textile-factories.html",
+      "canonical": "https://wafasmart.tech/industries/textile-factories.html",
+      "hreflang_group": "pk-industry-textile-factories",
+      "primary_keyword": "Garment Factory ERP Software in Pakistan",
+      "secondary_keywords": [
+        "best garment factory erp software in pakistan",
+        "garment and textile factories software Pakistan",
+        "garment and textile factories automation Pakistan",
+        "custom garment and textile factories software",
+        "garment factory ERP price Pakistan"
+      ],
+      "meta_title": "Garment Factory ERP Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "garment factory ERP for garment and textile factories in Pakistan by Wafa Smart Tech. Fixed rates, free demo, full code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Garment and Textile Factories: solves production tracking and export documentation. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Garment and Textile Factories",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Garment Factory ERP Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-construction-companies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/construction-companies",
+      "url": "/industries/construction-companies.html",
+      "canonical": "https://wafasmart.tech/industries/construction-companies.html",
+      "hreflang_group": "pk-industry-construction-companies",
+      "primary_keyword": "Construction ERP Software in Pakistan",
+      "secondary_keywords": [
+        "best construction erp software in pakistan",
+        "construction companies software Pakistan",
+        "construction companies automation Pakistan",
+        "custom construction companies software",
+        "construction ERP price Pakistan"
+      ],
+      "meta_title": "Construction ERP Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Construction Companies in Pakistan: construction ERP from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Construction Companies: solves site costs and material theft. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Construction Companies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Construction ERP Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-logistics-courier",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/logistics-courier",
+      "url": "/industries/logistics-courier.html",
+      "canonical": "https://wafasmart.tech/industries/logistics-courier.html",
+      "hreflang_group": "pk-industry-logistics-courier",
+      "primary_keyword": "Courier Logistics Software in Pakistan",
+      "secondary_keywords": [
+        "best courier logistics software in pakistan",
+        "logistics and courier firms software Pakistan",
+        "logistics and courier firms automation Pakistan",
+        "custom logistics and courier firms software",
+        "courier logistics software price Pakistan"
+      ],
+      "meta_title": "Courier Logistics Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "courier logistics software for logistics and courier firms in Pakistan by Wafa Smart Tech. Fixed rates, free demo, full code. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Logistics and Courier Firms: solves manual dispatching and COD reconciliation. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Logistics and Courier Firms",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Courier Logistics Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-law-firms",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/law-firms",
+      "url": "/industries/law-firms.html",
+      "canonical": "https://wafasmart.tech/industries/law-firms.html",
+      "hreflang_group": "pk-industry-law-firms",
+      "primary_keyword": "Law Firm Management Software in Pakistan",
+      "secondary_keywords": [
+        "best law firm management software in pakistan",
+        "law firms software Pakistan",
+        "law firms automation Pakistan",
+        "custom law firms software",
+        "law firm management software price Pakistan"
+      ],
+      "meta_title": "Law Firm Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Law Firms in Pakistan: law firm management software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Law Firms: solves case files, hearings and billing. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Law Firms",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Law Firm Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-ecommerce-brands",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/ecommerce-brands",
+      "url": "/industries/ecommerce-brands.html",
+      "canonical": "https://wafasmart.tech/industries/ecommerce-brands.html",
+      "hreflang_group": "pk-industry-ecommerce-brands",
+      "primary_keyword": "E-commerce Automation Software in Pakistan",
+      "secondary_keywords": [
+        "best e-commerce automation software in pakistan",
+        "e-commerce brands software Pakistan",
+        "e-commerce brands automation Pakistan",
+        "custom e-commerce brands software",
+        "e-commerce automation price Pakistan"
+      ],
+      "meta_title": "E-commerce Automation Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "E-commerce Brands in Pakistan: e-commerce automation from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "E-commerce Brands: solves manual order processing and stock sync. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "E-commerce Brands",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need E-commerce Automation Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-hotels",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/hotels",
+      "url": "/industries/hotels.html",
+      "canonical": "https://wafasmart.tech/industries/hotels.html",
+      "hreflang_group": "pk-industry-hotels",
+      "primary_keyword": "Hotel Management Software in Pakistan",
+      "secondary_keywords": [
+        "best hotel management software in pakistan",
+        "hotels software Pakistan",
+        "hotels automation Pakistan",
+        "custom hotels software",
+        "hotel management software price Pakistan"
+      ],
+      "meta_title": "Hotel Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Hotels in Pakistan: hotel management software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Hotels: solves OTA sync and overbooking. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Hotels",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Hotel Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-car-rentals",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/car-rentals",
+      "url": "/industries/car-rentals.html",
+      "canonical": "https://wafasmart.tech/industries/car-rentals.html",
+      "hreflang_group": "pk-industry-car-rentals",
+      "primary_keyword": "Car Rental Management Software in Pakistan",
+      "secondary_keywords": [
+        "best car rental management software in pakistan",
+        "car rentals software Pakistan",
+        "car rentals automation Pakistan",
+        "custom car rentals software",
+        "car rental software price Pakistan"
+      ],
+      "meta_title": "Car Rental Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Car Rentals in Pakistan: car rental software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Car Rentals: solves vehicle availability and deposit tracking. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Car Rentals",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Car Rental Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-gyms",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/gyms",
+      "url": "/industries/gyms.html",
+      "canonical": "https://wafasmart.tech/industries/gyms.html",
+      "hreflang_group": "pk-industry-gyms",
+      "primary_keyword": "Gym Management Software in Pakistan",
+      "secondary_keywords": [
+        "best gym management software in pakistan",
+        "gyms software Pakistan",
+        "gyms automation Pakistan",
+        "custom gyms software",
+        "gym management software price Pakistan"
+      ],
+      "meta_title": "Gym Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Gyms in Pakistan: gym management software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Gyms: solves membership renewals and attendance. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Gyms",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Gym Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-salons",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/salons",
+      "url": "/industries/salons.html",
+      "canonical": "https://wafasmart.tech/industries/salons.html",
+      "hreflang_group": "pk-industry-salons",
+      "primary_keyword": "Salon Booking Software in Pakistan",
+      "secondary_keywords": [
+        "best salon booking software in pakistan",
+        "salons software Pakistan",
+        "salons automation Pakistan",
+        "custom salons software",
+        "salon booking software price Pakistan"
+      ],
+      "meta_title": "Salon Booking Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Salons in Pakistan: salon booking software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Salons: solves no-shows and double bookings. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Salons",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Salon Booking Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-distributors",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/distributors",
+      "url": "/industries/distributors.html",
+      "canonical": "https://wafasmart.tech/industries/distributors.html",
+      "hreflang_group": "pk-industry-distributors",
+      "primary_keyword": "Distributor ERP Software in Pakistan",
+      "secondary_keywords": [
+        "best distributor erp software in pakistan",
+        "distributors software Pakistan",
+        "distributors automation Pakistan",
+        "custom distributors software",
+        "distributor ERP price Pakistan"
+      ],
+      "meta_title": "Distributor ERP Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Distributors in Pakistan: distributor ERP from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Distributors: solves route sales and credit control. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Distributors",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Distributor ERP Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-wholesale-traders",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/wholesale-traders",
+      "url": "/industries/wholesale-traders.html",
+      "canonical": "https://wafasmart.tech/industries/wholesale-traders.html",
+      "hreflang_group": "pk-industry-wholesale-traders",
+      "primary_keyword": "Wholesale POS Software in Pakistan",
+      "secondary_keywords": [
+        "best wholesale pos software in pakistan",
+        "wholesale traders software Pakistan",
+        "wholesale traders automation Pakistan",
+        "custom wholesale traders software",
+        "wholesale POS price Pakistan"
+      ],
+      "meta_title": "Wholesale POS Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Wholesale Traders in Pakistan: wholesale POS from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Wholesale Traders: solves credit ledgers and bulk pricing. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Wholesale Traders",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Wholesale POS Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-accounting-firms",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/accounting-firms",
+      "url": "/industries/accounting-firms.html",
+      "canonical": "https://wafasmart.tech/industries/accounting-firms.html",
+      "hreflang_group": "pk-industry-accounting-firms",
+      "primary_keyword": "Accounting Firm ERP Software in Pakistan",
+      "secondary_keywords": [
+        "best accounting firm erp software in pakistan",
+        "accounting firms software Pakistan",
+        "accounting firms automation Pakistan",
+        "custom accounting firms software",
+        "accounting firm ERP price Pakistan"
+      ],
+      "meta_title": "Accounting Firm ERP Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Accounting Firms in Pakistan: accounting firm ERP from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Accounting Firms: solves client deadlines and reconciliations. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Accounting Firms",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Accounting Firm ERP Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-solar-companies",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/solar-companies",
+      "url": "/industries/solar-companies.html",
+      "canonical": "https://wafasmart.tech/industries/solar-companies.html",
+      "hreflang_group": "pk-industry-solar-companies",
+      "primary_keyword": "Solar Company CRM Software in Pakistan",
+      "secondary_keywords": [
+        "best solar company crm software in pakistan",
+        "solar companies software Pakistan",
+        "solar companies automation Pakistan",
+        "custom solar companies software",
+        "solar company CRM price Pakistan"
+      ],
+      "meta_title": "Solar Company CRM Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "Solar Companies in Pakistan: solar company CRM from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Solar Companies: solves lead follow-ups and site surveys. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "Solar Companies",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Solar Company CRM Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-industry-ngos",
+      "silo": 2,
+      "silo_name": "Industry Verticals",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "slug": "industries/ngos",
+      "url": "/industries/ngos.html",
+      "canonical": "https://wafasmart.tech/industries/ngos.html",
+      "hreflang_group": "pk-industry-ngos",
+      "primary_keyword": "NGO Management Software in Pakistan",
+      "secondary_keywords": [
+        "best ngo management software in pakistan",
+        "ngos software Pakistan",
+        "ngos automation Pakistan",
+        "custom ngos software",
+        "NGO management software price Pakistan"
+      ],
+      "meta_title": "NGO Management Software in Pakistan | Wafa Smart Tech",
+      "meta_description": "NGOs in Pakistan: NGO management software from Wafa Smart Tech. Fixed PKR rates, 3 free demos, full code ownership. WhatsApp +92 324 6627054.",
+      "local_context_hook": "NGOs: solves donor reporting and project tracking. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+      "theme": "industry",
+      "city": null,
+      "industry": "NGOs",
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need NGO Management Software in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/services-directory.html",
+        "/pricing.html",
+        "/ai-agents.html",
+        "/pos-billing-inventory-software-pakistan.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-riyadh-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العليا، الملقا، حي الأعمال",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay وتابي وتمارا",
+      "slug": "ar/riyadh/web",
+      "url": "/ar/riyadh/web.html",
+      "canonical": "https://wafasmart.tech/ar/riyadh/web.html",
+      "hreflang_group": "ar-riyadh-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في الرياض",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في الرياض",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية الرياض",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في الرياض",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في الرياض",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية الرياض"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في الرياض | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في الرياض من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الرياض (العليا، الملقا، حي الأعمال): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay وتابي وتمارا، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "الرياض",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في الرياض لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-riyadh-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العليا، الملقا، حي الأعمال",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay وتابي وتمارا",
+      "slug": "ar/riyadh/erp",
+      "url": "/ar/riyadh/erp.html",
+      "canonical": "https://wafasmart.tech/ar/riyadh/erp.html",
+      "hreflang_group": "ar-riyadh-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في الرياض",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في الرياض",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS الرياض",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في الرياض",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في الرياض",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS الرياض"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في الرياض | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في الرياض من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الرياض (العليا، الملقا، حي الأعمال): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay وتابي وتمارا، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "erp",
+      "city": "الرياض",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في الرياض لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-riyadh-zatca",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العليا، الملقا، حي الأعمال",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay وتابي وتمارا",
+      "slug": "ar/riyadh/zatca",
+      "url": "/ar/riyadh/zatca.html",
+      "canonical": "https://wafasmart.tech/ar/riyadh/zatca.html",
+      "hreflang_group": "ar-riyadh-zatca",
+      "primary_keyword": "برنامج الفوترة الإلكترونية ZATCA في الرياض",
+      "secondary_keywords": [
+        "أفضل الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الرياض",
+        "شركة الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الرياض",
+        "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA للشركات في الرياض",
+        "أسعار الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الرياض",
+        "نظام الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الرياض"
+      ],
+      "meta_title": "برنامج الفوترة الإلكترونية ZATCA في الرياض | وفا سمارت تك",
+      "meta_description": "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الرياض مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "الرياض (العليا، الملقا، حي الأعمال): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay وتابي وتمارا، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "zatca",
+      "city": "الرياض",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج الفوترة الإلكترونية ZATCA في الرياض لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-riyadh-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العليا، الملقا، حي الأعمال",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay وتابي وتمارا",
+      "slug": "ar/riyadh/ai",
+      "url": "/ar/riyadh/ai.html",
+      "canonical": "https://wafasmart.tech/ar/riyadh/ai.html",
+      "hreflang_group": "ar-riyadh-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في الرياض",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الرياض",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الرياض",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في الرياض",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الرياض",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الرياض"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في الرياض | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في الرياض من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الرياض (العليا، الملقا، حي الأعمال): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay وتابي وتمارا، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "ai",
+      "city": "الرياض",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في الرياض لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jeddah-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الروضة، الحمراء، طريق الملك",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jeddah/web",
+      "url": "/ar/jeddah/web.html",
+      "canonical": "https://wafasmart.tech/ar/jeddah/web.html",
+      "hreflang_group": "ar-jeddah-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في جدة",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في جدة",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية جدة",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في جدة",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في جدة",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية جدة"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في جدة | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في جدة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "جدة (الروضة، الحمراء، طريق الملك): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "جدة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في جدة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jeddah-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الروضة، الحمراء، طريق الملك",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jeddah/erp",
+      "url": "/ar/jeddah/erp.html",
+      "canonical": "https://wafasmart.tech/ar/jeddah/erp.html",
+      "hreflang_group": "ar-jeddah-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في جدة",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في جدة",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS جدة",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في جدة",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في جدة",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS جدة"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في جدة | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في جدة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "جدة (الروضة، الحمراء، طريق الملك): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "erp",
+      "city": "جدة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في جدة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jeddah-zatca",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الروضة، الحمراء، طريق الملك",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jeddah/zatca",
+      "url": "/ar/jeddah/zatca.html",
+      "canonical": "https://wafasmart.tech/ar/jeddah/zatca.html",
+      "hreflang_group": "ar-jeddah-zatca",
+      "primary_keyword": "برنامج الفوترة الإلكترونية ZATCA في جدة",
+      "secondary_keywords": [
+        "أفضل الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في جدة",
+        "شركة الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA جدة",
+        "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA للشركات في جدة",
+        "أسعار الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في جدة",
+        "نظام الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA جدة"
+      ],
+      "meta_title": "برنامج الفوترة الإلكترونية ZATCA في جدة | وفا سمارت تك",
+      "meta_description": "برنامج الفوترة الإلكترونية ZATCA في جدة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "جدة (الروضة، الحمراء، طريق الملك): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "zatca",
+      "city": "جدة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج الفوترة الإلكترونية ZATCA في جدة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jeddah-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الروضة، الحمراء، طريق الملك",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jeddah/ai",
+      "url": "/ar/jeddah/ai.html",
+      "canonical": "https://wafasmart.tech/ar/jeddah/ai.html",
+      "hreflang_group": "ar-jeddah-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في جدة",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في جدة",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات جدة",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في جدة",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في جدة",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات جدة"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في جدة | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في جدة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "جدة (الروضة، الحمراء، طريق الملك): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "ai",
+      "city": "جدة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في جدة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dammam-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الفيصلية، الشاطئ، طريق الملك فهد",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/dammam/web",
+      "url": "/ar/dammam/web.html",
+      "canonical": "https://wafasmart.tech/ar/dammam/web.html",
+      "hreflang_group": "ar-dammam-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في الدمام",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في الدمام",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية الدمام",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في الدمام",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في الدمام",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية الدمام"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في الدمام | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في الدمام من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الدمام (الفيصلية، الشاطئ، طريق الملك فهد): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "الدمام",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في الدمام لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dammam-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الفيصلية، الشاطئ، طريق الملك فهد",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/dammam/erp",
+      "url": "/ar/dammam/erp.html",
+      "canonical": "https://wafasmart.tech/ar/dammam/erp.html",
+      "hreflang_group": "ar-dammam-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في الدمام",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في الدمام",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS الدمام",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في الدمام",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في الدمام",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS الدمام"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في الدمام | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في الدمام من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الدمام (الفيصلية، الشاطئ، طريق الملك فهد): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "erp",
+      "city": "الدمام",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في الدمام لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dammam-zatca",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الفيصلية، الشاطئ، طريق الملك فهد",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/dammam/zatca",
+      "url": "/ar/dammam/zatca.html",
+      "canonical": "https://wafasmart.tech/ar/dammam/zatca.html",
+      "hreflang_group": "ar-dammam-zatca",
+      "primary_keyword": "برنامج الفوترة الإلكترونية ZATCA في الدمام",
+      "secondary_keywords": [
+        "أفضل الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الدمام",
+        "شركة الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الدمام",
+        "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA للشركات في الدمام",
+        "أسعار الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الدمام",
+        "نظام الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الدمام"
+      ],
+      "meta_title": "برنامج الفوترة الإلكترونية ZATCA في الدمام | وفا سمارت تك",
+      "meta_description": "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الدمام مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "الدمام (الفيصلية، الشاطئ، طريق الملك فهد): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "zatca",
+      "city": "الدمام",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج الفوترة الإلكترونية ZATCA في الدمام لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-khobar-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العقربية، الحزام الذهبي",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/khobar/web",
+      "url": "/ar/khobar/web.html",
+      "canonical": "https://wafasmart.tech/ar/khobar/web.html",
+      "hreflang_group": "ar-khobar-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في الخبر",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في الخبر",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية الخبر",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في الخبر",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في الخبر",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية الخبر"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في الخبر | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في الخبر من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الخبر (العقربية، الحزام الذهبي): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "الخبر",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في الخبر لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-khobar-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العقربية، الحزام الذهبي",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/khobar/ai",
+      "url": "/ar/khobar/ai.html",
+      "canonical": "https://wafasmart.tech/ar/khobar/ai.html",
+      "hreflang_group": "ar-khobar-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في الخبر",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الخبر",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الخبر",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في الخبر",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الخبر",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الخبر"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في الخبر | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في الخبر من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الخبر (العقربية، الحزام الذهبي): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "ai",
+      "city": "الخبر",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في الخبر لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-makkah-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العزيزية، الششة، المسفلة",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/makkah/web",
+      "url": "/ar/makkah/web.html",
+      "canonical": "https://wafasmart.tech/ar/makkah/web.html",
+      "hreflang_group": "ar-makkah-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في مكة المكرمة",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في مكة المكرمة",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية مكة المكرمة",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في مكة المكرمة",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في مكة المكرمة",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية مكة المكرمة"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في مكة المكرمة | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في مكة المكرمة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "مكة المكرمة (العزيزية، الششة، المسفلة): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "مكة المكرمة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في مكة المكرمة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-makkah-travel",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العزيزية، الششة، المسفلة",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/makkah/travel",
+      "url": "/ar/makkah/travel.html",
+      "canonical": "https://wafasmart.tech/ar/makkah/travel.html",
+      "hreflang_group": "ar-makkah-travel",
+      "primary_keyword": "برنامج إدارة شركات السفر والعمرة في مكة المكرمة",
+      "secondary_keywords": [
+        "أفضل نظام إدارة الحجوزات والعمرة وشركات السفر في مكة المكرمة",
+        "شركة نظام إدارة الحجوزات والعمرة وشركات السفر مكة المكرمة",
+        "نظام إدارة الحجوزات والعمرة وشركات السفر للشركات في مكة المكرمة",
+        "أسعار نظام إدارة الحجوزات والعمرة وشركات السفر في مكة المكرمة",
+        "نظام نظام إدارة الحجوزات والعمرة وشركات السفر مكة المكرمة"
+      ],
+      "meta_title": "برنامج إدارة شركات السفر والعمرة في مكة المكرمة",
+      "meta_description": "نظام إدارة الحجوزات والعمرة وشركات السفر في مكة المكرمة مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "مكة المكرمة (العزيزية، الششة، المسفلة): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "travel",
+      "city": "مكة المكرمة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج إدارة شركات السفر والعمرة في مكة المكرمة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-makkah-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العزيزية، الششة، المسفلة",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/makkah/ai",
+      "url": "/ar/makkah/ai.html",
+      "canonical": "https://wafasmart.tech/ar/makkah/ai.html",
+      "hreflang_group": "ar-makkah-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في مكة المكرمة",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في مكة المكرمة",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات مكة المكرمة",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في مكة المكرمة",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في مكة المكرمة",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات مكة المكرمة"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في مكة المكرمة | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في مكة المكرمة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "مكة المكرمة (العزيزية، الششة، المسفلة): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "ai",
+      "city": "مكة المكرمة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في مكة المكرمة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-madinah-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "قباء، العوالي، المنطقة المركزية",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/madinah/web",
+      "url": "/ar/madinah/web.html",
+      "canonical": "https://wafasmart.tech/ar/madinah/web.html",
+      "hreflang_group": "ar-madinah-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في المدينة المنورة",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في المدينة المنورة",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية المدينة المنورة",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في المدينة المنورة",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في المدينة المنورة",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية المدينة المنورة"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في المدينة المنورة | وفا سمارت تك",
+      "meta_description": "تصميم المواقع وتطوير المتاجر الإلكترونية في المدينة المنورة مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "المدينة المنورة (قباء، العوالي، المنطقة المركزية): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "المدينة المنورة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في المدينة المنورة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-madinah-travel",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "قباء، العوالي، المنطقة المركزية",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/madinah/travel",
+      "url": "/ar/madinah/travel.html",
+      "canonical": "https://wafasmart.tech/ar/madinah/travel.html",
+      "hreflang_group": "ar-madinah-travel",
+      "primary_keyword": "برنامج إدارة شركات السفر والعمرة في المدينة المنورة",
+      "secondary_keywords": [
+        "أفضل نظام إدارة الحجوزات والعمرة وشركات السفر في المدينة المنورة",
+        "شركة نظام إدارة الحجوزات والعمرة وشركات السفر المدينة المنورة",
+        "نظام إدارة الحجوزات والعمرة وشركات السفر للشركات في المدينة المنورة",
+        "أسعار نظام إدارة الحجوزات والعمرة وشركات السفر في المدينة المنورة",
+        "نظام نظام إدارة الحجوزات والعمرة وشركات السفر المدينة المنورة"
+      ],
+      "meta_title": "برنامج إدارة شركات السفر والعمرة في المدينة المنورة",
+      "meta_description": "نظام إدارة الحجوزات والعمرة وشركات السفر في المدينة المنورة مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "المدينة المنورة (قباء، العوالي، المنطقة المركزية): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "travel",
+      "city": "المدينة المنورة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج إدارة شركات السفر والعمرة في المدينة المنورة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jubail-industrial",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الجبيل الصناعية، حي الفاتح",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jubail/industrial",
+      "url": "/ar/jubail/industrial.html",
+      "canonical": "https://wafasmart.tech/ar/jubail/industrial.html",
+      "hreflang_group": "ar-jubail-industrial",
+      "primary_keyword": "برنامج ERP للمصانع في الجبيل",
+      "secondary_keywords": [
+        "أفضل نظام ERP للمصانع والإنتاج والمخازن في الجبيل",
+        "شركة نظام ERP للمصانع والإنتاج والمخازن الجبيل",
+        "نظام ERP للمصانع والإنتاج والمخازن للشركات في الجبيل",
+        "أسعار نظام ERP للمصانع والإنتاج والمخازن في الجبيل",
+        "نظام نظام ERP للمصانع والإنتاج والمخازن الجبيل"
+      ],
+      "meta_title": "برنامج ERP للمصانع في الجبيل | وفا سمارت تك",
+      "meta_description": "برنامج ERP للمصانع في الجبيل من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "الجبيل (الجبيل الصناعية، حي الفاتح): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "industrial",
+      "city": "الجبيل",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج ERP للمصانع في الجبيل لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-jubail-zatca",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "الجبيل الصناعية، حي الفاتح",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/jubail/zatca",
+      "url": "/ar/jubail/zatca.html",
+      "canonical": "https://wafasmart.tech/ar/jubail/zatca.html",
+      "hreflang_group": "ar-jubail-zatca",
+      "primary_keyword": "برنامج الفوترة الإلكترونية ZATCA في الجبيل",
+      "secondary_keywords": [
+        "أفضل الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الجبيل",
+        "شركة الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الجبيل",
+        "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA للشركات في الجبيل",
+        "أسعار الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الجبيل",
+        "نظام الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA الجبيل"
+      ],
+      "meta_title": "برنامج الفوترة الإلكترونية ZATCA في الجبيل | وفا سمارت تك",
+      "meta_description": "الفوترة الإلكترونية المتوافقة مع المرحلة الثانية من ZATCA في الجبيل مع وفا سمارت تك. أسعار ثابتة، 3 عروض مجانية، كود المصدر كامل. واتساب +92 324 6627054.",
+      "local_context_hook": "الجبيل (الجبيل الصناعية، حي الفاتح): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "zatca",
+      "city": "الجبيل",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج الفوترة الإلكترونية ZATCA في الجبيل لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-tabuk-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العزيزية، حي الورود، المهرجان",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/tabuk/web",
+      "url": "/ar/tabuk/web.html",
+      "canonical": "https://wafasmart.tech/ar/tabuk/web.html",
+      "hreflang_group": "ar-tabuk-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في تبوك",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في تبوك",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية تبوك",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في تبوك",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في تبوك",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية تبوك"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في تبوك | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في تبوك من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "تبوك (العزيزية، حي الورود، المهرجان): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "web",
+      "city": "تبوك",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في تبوك لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-tabuk-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "districts": "العزيزية، حي الورود، المهرجان",
+      "tax_body": "ZATCA",
+      "gateways": "مدى وSTC Pay",
+      "slug": "ar/tabuk/ai",
+      "url": "/ar/tabuk/ai.html",
+      "canonical": "https://wafasmart.tech/ar/tabuk/ai.html",
+      "hreflang_group": "ar-tabuk-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في تبوك",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في تبوك",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات تبوك",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في تبوك",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في تبوك",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات تبوك"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في تبوك | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في تبوك من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع ZATCA. واتساب +92 324 6627054.",
+      "local_context_hook": "تبوك (العزيزية، حي الورود، المهرجان): متوافق مع المرحلة الثانية من ZATCA، ضريبة القيمة المضافة 15%، مدفوعات مدى وSTC Pay، وواجهة عربية RTL ودعم فني بالعربية.",
+      "theme": "ai",
+      "city": "تبوك",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في تبوك لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dubai-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "Business Bay، DIFC، ديرة",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr وStripe",
+      "slug": "ar/dubai/web",
+      "url": "/ar/dubai/web.html",
+      "canonical": "https://wafasmart.tech/ar/dubai/web.html",
+      "hreflang_group": "ar-dubai-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في دبي",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في دبي",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية دبي",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في دبي",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في دبي",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية دبي"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في دبي | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في دبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "دبي (Business Bay، DIFC، ديرة): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr وStripe، وواجهة عربية RTL.",
+      "theme": "web",
+      "city": "دبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في دبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dubai-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "Business Bay، DIFC، ديرة",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr وStripe",
+      "slug": "ar/dubai/erp",
+      "url": "/ar/dubai/erp.html",
+      "canonical": "https://wafasmart.tech/ar/dubai/erp.html",
+      "hreflang_group": "ar-dubai-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في دبي",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في دبي",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS دبي",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في دبي",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في دبي",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS دبي"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في دبي | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في دبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "دبي (Business Bay، DIFC، ديرة): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr وStripe، وواجهة عربية RTL.",
+      "theme": "erp",
+      "city": "دبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في دبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dubai-fta",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "Business Bay، DIFC، ديرة",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr وStripe",
+      "slug": "ar/dubai/fta",
+      "url": "/ar/dubai/fta.html",
+      "canonical": "https://wafasmart.tech/ar/dubai/fta.html",
+      "hreflang_group": "ar-dubai-fta",
+      "primary_keyword": "برنامج الفوترة الإلكترونية في دبي",
+      "secondary_keywords": [
+        "أفضل الفوترة الإلكترونية وإدارة ضريبة القيمة المضافة في دبي",
+        "شركة الفوترة الإلكترونية وإدارة ضريبة القيمة المضافة دبي",
+        "الفوترة الإلكترونية وإدارة ضريبة القيمة المضافة للشركات في دبي",
+        "أسعار الفوترة الإلكترونية وإدارة ضريبة القيمة المضافة في دبي",
+        "نظام الفوترة الإلكترونية وإدارة ضريبة القيمة المضافة دبي"
+      ],
+      "meta_title": "برنامج الفوترة الإلكترونية في دبي | وفا سمارت تك",
+      "meta_description": "برنامج الفوترة الإلكترونية في دبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "دبي (Business Bay، DIFC، ديرة): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr وStripe، وواجهة عربية RTL.",
+      "theme": "fta",
+      "city": "دبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج الفوترة الإلكترونية في دبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-dubai-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "Business Bay، DIFC، ديرة",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr وStripe",
+      "slug": "ar/dubai/ai",
+      "url": "/ar/dubai/ai.html",
+      "canonical": "https://wafasmart.tech/ar/dubai/ai.html",
+      "hreflang_group": "ar-dubai-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في دبي",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في دبي",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات دبي",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في دبي",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في دبي",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات دبي"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في دبي | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في دبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "دبي (Business Bay، DIFC، ديرة): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr وStripe، وواجهة عربية RTL.",
+      "theme": "ai",
+      "city": "دبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في دبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-abu-dhabi-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "المركزية، الخالدية، جزيرة الريم",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/abu-dhabi/web",
+      "url": "/ar/abu-dhabi/web.html",
+      "canonical": "https://wafasmart.tech/ar/abu-dhabi/web.html",
+      "hreflang_group": "ar-abu-dhabi-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في أبوظبي",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في أبوظبي",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية أبوظبي",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في أبوظبي",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في أبوظبي",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية أبوظبي"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في أبوظبي | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في أبوظبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "أبوظبي (المركزية، الخالدية، جزيرة الريم): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "web",
+      "city": "أبوظبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في أبوظبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-abu-dhabi-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "المركزية، الخالدية، جزيرة الريم",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/abu-dhabi/erp",
+      "url": "/ar/abu-dhabi/erp.html",
+      "canonical": "https://wafasmart.tech/ar/abu-dhabi/erp.html",
+      "hreflang_group": "ar-abu-dhabi-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في أبوظبي",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في أبوظبي",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS أبوظبي",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في أبوظبي",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في أبوظبي",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS أبوظبي"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في أبوظبي | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في أبوظبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "أبوظبي (المركزية، الخالدية، جزيرة الريم): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "erp",
+      "city": "أبوظبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في أبوظبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-abu-dhabi-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "المركزية، الخالدية، جزيرة الريم",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/abu-dhabi/ai",
+      "url": "/ar/abu-dhabi/ai.html",
+      "canonical": "https://wafasmart.tech/ar/abu-dhabi/ai.html",
+      "hreflang_group": "ar-abu-dhabi-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في أبوظبي",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في أبوظبي",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات أبوظبي",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في أبوظبي",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في أبوظبي",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات أبوظبي"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في أبوظبي | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في أبوظبي من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "أبوظبي (المركزية، الخالدية، جزيرة الريم): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "ai",
+      "city": "أبوظبي",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في أبوظبي لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-sharjah-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الخان، المجاز، الممزر",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/sharjah/web",
+      "url": "/ar/sharjah/web.html",
+      "canonical": "https://wafasmart.tech/ar/sharjah/web.html",
+      "hreflang_group": "ar-sharjah-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في الشارقة",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في الشارقة",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية الشارقة",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في الشارقة",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في الشارقة",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية الشارقة"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في الشارقة | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في الشارقة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "الشارقة (الخان، المجاز، الممزر): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "web",
+      "city": "الشارقة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في الشارقة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-sharjah-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الخان، المجاز، الممزر",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/sharjah/erp",
+      "url": "/ar/sharjah/erp.html",
+      "canonical": "https://wafasmart.tech/ar/sharjah/erp.html",
+      "hreflang_group": "ar-sharjah-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في الشارقة",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في الشارقة",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS الشارقة",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في الشارقة",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في الشارقة",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS الشارقة"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في الشارقة | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في الشارقة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "الشارقة (الخان، المجاز، الممزر): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "erp",
+      "city": "الشارقة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في الشارقة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-sharjah-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الخان، المجاز، الممزر",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/sharjah/ai",
+      "url": "/ar/sharjah/ai.html",
+      "canonical": "https://wafasmart.tech/ar/sharjah/ai.html",
+      "hreflang_group": "ar-sharjah-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في الشارقة",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الشارقة",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الشارقة",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في الشارقة",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في الشارقة",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات الشارقة"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في الشارقة | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في الشارقة من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "الشارقة (الخان، المجاز، الممزر): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "ai",
+      "city": "الشارقة",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في الشارقة لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-ajman-web",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الراشدية، النعيمية، كورنيش عجمان",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/ajman/web",
+      "url": "/ar/ajman/web.html",
+      "canonical": "https://wafasmart.tech/ar/ajman/web.html",
+      "hreflang_group": "ar-ajman-web",
+      "primary_keyword": "تصميم مواقع إلكترونية في عجمان",
+      "secondary_keywords": [
+        "أفضل تصميم المواقع وتطوير المتاجر الإلكترونية في عجمان",
+        "شركة تصميم المواقع وتطوير المتاجر الإلكترونية عجمان",
+        "تصميم المواقع وتطوير المتاجر الإلكترونية للشركات في عجمان",
+        "أسعار تصميم المواقع وتطوير المتاجر الإلكترونية في عجمان",
+        "نظام تصميم المواقع وتطوير المتاجر الإلكترونية عجمان"
+      ],
+      "meta_title": "تصميم مواقع إلكترونية في عجمان | وفا سمارت تك",
+      "meta_description": "تصميم مواقع إلكترونية في عجمان من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "عجمان (الراشدية، النعيمية، كورنيش عجمان): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "web",
+      "city": "عجمان",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج تصميم مواقع إلكترونية في عجمان لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-ajman-erp",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الراشدية، النعيمية، كورنيش عجمان",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/ajman/erp",
+      "url": "/ar/ajman/erp.html",
+      "canonical": "https://wafasmart.tech/ar/ajman/erp.html",
+      "hreflang_group": "ar-ajman-erp",
+      "primary_keyword": "برنامج محاسبة ومخازن في عجمان",
+      "secondary_keywords": [
+        "أفضل برنامج المحاسبة والمخازن ونقاط البيع POS في عجمان",
+        "شركة برنامج المحاسبة والمخازن ونقاط البيع POS عجمان",
+        "برنامج المحاسبة والمخازن ونقاط البيع POS للشركات في عجمان",
+        "أسعار برنامج المحاسبة والمخازن ونقاط البيع POS في عجمان",
+        "نظام برنامج المحاسبة والمخازن ونقاط البيع POS عجمان"
+      ],
+      "meta_title": "برنامج محاسبة ومخازن في عجمان | وفا سمارت تك",
+      "meta_description": "برنامج محاسبة ومخازن في عجمان من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "عجمان (الراشدية، النعيمية، كورنيش عجمان): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "erp",
+      "city": "عجمان",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج برنامج محاسبة ومخازن في عجمان لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-ajman-ai",
+      "silo": 3,
+      "silo_name": "Gulf Markets",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "districts": "الراشدية، النعيمية، كورنيش عجمان",
+      "tax_body": "FTA",
+      "gateways": "PayTabs وTelr",
+      "slug": "ar/ajman/ai",
+      "url": "/ar/ajman/ai.html",
+      "canonical": "https://wafasmart.tech/ar/ajman/ai.html",
+      "hreflang_group": "ar-ajman-ai",
+      "primary_keyword": "وكلاء الذكاء الاصطناعي في عجمان",
+      "secondary_keywords": [
+        "أفضل وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في عجمان",
+        "شركة وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات عجمان",
+        "وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات للشركات في عجمان",
+        "أسعار وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات في عجمان",
+        "نظام وكلاء الذكاء الاصطناعي وأتمتة الواتساب والمكالمات عجمان"
+      ],
+      "meta_title": "وكلاء الذكاء الاصطناعي في عجمان | وفا سمارت تك",
+      "meta_description": "وكلاء الذكاء الاصطناعي في عجمان من وفا سمارت تك: أسعار ثابتة، 3 نماذج مجانية، تسليم سريع، كود المصدر كامل ومتوافق مع FTA. واتساب +92 324 6627054.",
+      "local_context_hook": "عجمان (الراشدية، النعيمية، كورنيش عجمان): متوافق مع متطلبات FTA، ضريبة القيمة المضافة 5% وضريبة الشركات 9%، مدفوعات PayTabs وTelr، وواجهة عربية RTL.",
+      "theme": "ai",
+      "city": "عجمان",
+      "industry": null,
+      "schema_types": [
+        "Service",
+        "LocalBusiness",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج وكلاء الذكاء الاصطناعي في عجمان لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/ar/index.html",
+        "/services-directory.html",
+        "/pricing.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-ai-agent-development-course-pakistan",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Build WhatsApp + voice AI agents with real projects and deployment.",
+      "slug": "courses/ai-agent-development-course-pakistan",
+      "url": "/courses/ai-agent-development-course-pakistan.html",
+      "canonical": "https://wafasmart.tech/courses/ai-agent-development-course-pakistan.html",
+      "hreflang_group": "pk-eng-ai-agent-development-course-pakistan",
+      "primary_keyword": "AI Agent Development Course in Pakistan",
+      "secondary_keywords": [
+        "ai agent development course in pakistan 2026",
+        "ai agent development course in pakistan fee",
+        "ai agent development course in pakistan syllabus",
+        "best ai agent development course in pakistan",
+        "ai agent development course in pakistan online"
+      ],
+      "meta_title": "AI Agent Development Course in Pakistan | Wafa Smart Tech",
+      "meta_description": "AI Agent Development Course in Pakistan from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Build WhatsApp + voice AI agents with real projects and deployment. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Agent Development Course in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-whatsapp-automation-course-pakistan",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "WhatsApp Cloud API, templates, chatbots and CRM handover.",
+      "slug": "courses/whatsapp-automation-course-pakistan",
+      "url": "/courses/whatsapp-automation-course-pakistan.html",
+      "canonical": "https://wafasmart.tech/courses/whatsapp-automation-course-pakistan.html",
+      "hreflang_group": "pk-eng-whatsapp-automation-course-pakistan",
+      "primary_keyword": "WhatsApp Automation Course in Pakistan",
+      "secondary_keywords": [
+        "whatsapp automation course in pakistan 2026",
+        "whatsapp automation course in pakistan fee",
+        "whatsapp automation course in pakistan syllabus",
+        "best whatsapp automation course in pakistan",
+        "whatsapp automation course in pakistan online"
+      ],
+      "meta_title": "WhatsApp Automation Course in Pakistan | Wafa Smart Tech",
+      "meta_description": "WhatsApp Automation Course in Pakistan from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: WhatsApp Cloud API, templates, chatbots and CRM handover. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need WhatsApp Automation Course in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-laravel-erp-development-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Architect multi-module ERP with Laravel, MySQL and role-based access.",
+      "slug": "courses/laravel-erp-development-course",
+      "url": "/courses/laravel-erp-development-course.html",
+      "canonical": "https://wafasmart.tech/courses/laravel-erp-development-course.html",
+      "hreflang_group": "pk-eng-laravel-erp-development-course",
+      "primary_keyword": "Laravel ERP Development Course",
+      "secondary_keywords": [
+        "laravel erp development course 2026",
+        "laravel erp development course fee",
+        "laravel erp development course syllabus",
+        "best laravel erp development course",
+        "laravel erp development course online"
+      ],
+      "meta_title": "Laravel ERP Development Course | Wafa Smart Tech",
+      "meta_description": "Laravel ERP Development Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Architect multi-module ERP with Laravel, MySQL and role-based access. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Laravel ERP Development Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-nextjs-seo-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "App Router, metadata, Core Web Vitals and structured data for ranking.",
+      "slug": "courses/nextjs-seo-course",
+      "url": "/courses/nextjs-seo-course.html",
+      "canonical": "https://wafasmart.tech/courses/nextjs-seo-course.html",
+      "hreflang_group": "pk-eng-nextjs-seo-course",
+      "primary_keyword": "Next.js SEO Course",
+      "secondary_keywords": [
+        "next.js seo course 2026",
+        "next.js seo course fee",
+        "next.js seo course syllabus",
+        "best next.js seo course",
+        "next.js seo course online"
+      ],
+      "meta_title": "Next.js SEO Course | Wafa Smart Tech",
+      "meta_description": "Next.js SEO Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: App Router, metadata, Core Web Vitals and structured data for ranking. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Next.js SEO Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-pos-hardware-setup-pakistan",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Thermal printers, cash drawers, barcode scanners and FBR POS setup.",
+      "slug": "courses/pos-hardware-setup-pakistan",
+      "url": "/courses/pos-hardware-setup-pakistan.html",
+      "canonical": "https://wafasmart.tech/courses/pos-hardware-setup-pakistan.html",
+      "hreflang_group": "pk-eng-pos-hardware-setup-pakistan",
+      "primary_keyword": "POS Hardware Setup Guide for Pakistan",
+      "secondary_keywords": [
+        "pos hardware setup guide for pakistan 2026",
+        "pos hardware setup guide for pakistan fee",
+        "pos hardware setup guide for pakistan syllabus",
+        "best pos hardware setup guide for pakistan",
+        "pos hardware setup guide for pakistan online"
+      ],
+      "meta_title": "POS Hardware Setup Guide for Pakistan | Wafa Smart Tech",
+      "meta_description": "POS Hardware Setup Guide for Pakistan from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Thermal printers, cash drawers, barcode scanners and FBR POS setup. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need POS Hardware Setup Guide for Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-ai-voice-agent-development-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Telephony, speech-to-text, LLM prompts and call logging.",
+      "slug": "courses/ai-voice-agent-development-course",
+      "url": "/courses/ai-voice-agent-development-course.html",
+      "canonical": "https://wafasmart.tech/courses/ai-voice-agent-development-course.html",
+      "hreflang_group": "pk-eng-ai-voice-agent-development-course",
+      "primary_keyword": "AI Voice Agent Development Course",
+      "secondary_keywords": [
+        "ai voice agent development course 2026",
+        "ai voice agent development course fee",
+        "ai voice agent development course syllabus",
+        "best ai voice agent development course",
+        "ai voice agent development course online"
+      ],
+      "meta_title": "AI Voice Agent Development Course | Wafa Smart Tech",
+      "meta_description": "AI Voice Agent Development Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Telephony, speech-to-text, LLM prompts and call logging. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Voice Agent Development Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-full-stack-ai-bootcamp-pakistan",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "React, Next.js, APIs and production AI agent deployment.",
+      "slug": "courses/full-stack-ai-bootcamp-pakistan",
+      "url": "/courses/full-stack-ai-bootcamp-pakistan.html",
+      "canonical": "https://wafasmart.tech/courses/full-stack-ai-bootcamp-pakistan.html",
+      "hreflang_group": "pk-eng-full-stack-ai-bootcamp-pakistan",
+      "primary_keyword": "Full-Stack AI Bootcamp in Pakistan",
+      "secondary_keywords": [
+        "full-stack ai bootcamp in pakistan 2026",
+        "full-stack ai bootcamp in pakistan fee",
+        "full-stack ai bootcamp in pakistan syllabus",
+        "best full-stack ai bootcamp in pakistan",
+        "full-stack ai bootcamp in pakistan online"
+      ],
+      "meta_title": "Full-Stack AI Bootcamp in Pakistan | Wafa Smart Tech",
+      "meta_description": "Full-Stack AI Bootcamp in Pakistan from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: React, Next.js, APIs and production AI agent deployment. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Full-Stack AI Bootcamp in Pakistan for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-react-dashboard-erp-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Build admin dashboards, charts, tables and auth for ERP products.",
+      "slug": "courses/react-dashboard-erp-course",
+      "url": "/courses/react-dashboard-erp-course.html",
+      "canonical": "https://wafasmart.tech/courses/react-dashboard-erp-course.html",
+      "hreflang_group": "pk-eng-react-dashboard-erp-course",
+      "primary_keyword": "React Dashboard Course for ERP",
+      "secondary_keywords": [
+        "react dashboard course for erp 2026",
+        "react dashboard course for erp fee",
+        "react dashboard course for erp syllabus",
+        "best react dashboard course for erp",
+        "react dashboard course for erp online"
+      ],
+      "meta_title": "React Dashboard Course for ERP | Wafa Smart Tech",
+      "meta_description": "React Dashboard Course for ERP from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Build admin dashboards, charts, tables and auth for ERP products. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need React Dashboard Course for ERP for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-php-mysql-pos-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Billing, inventory, receipts and reporting with PHP and MySQL.",
+      "slug": "courses/php-mysql-pos-course",
+      "url": "/courses/php-mysql-pos-course.html",
+      "canonical": "https://wafasmart.tech/courses/php-mysql-pos-course.html",
+      "hreflang_group": "pk-eng-php-mysql-pos-course",
+      "primary_keyword": "PHP MySQL Course for POS Systems",
+      "secondary_keywords": [
+        "php mysql course for pos systems 2026",
+        "php mysql course for pos systems fee",
+        "php mysql course for pos systems syllabus",
+        "best php mysql course for pos systems",
+        "php mysql course for pos systems online"
+      ],
+      "meta_title": "PHP MySQL Course for POS Systems | Wafa Smart Tech",
+      "meta_description": "PHP MySQL Course for POS Systems from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Billing, inventory, receipts and reporting with PHP and MySQL. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need PHP MySQL Course for POS Systems for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-whatsapp-cloud-api-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Meta Cloud API, webhooks, media messages and compliance.",
+      "slug": "courses/whatsapp-cloud-api-course",
+      "url": "/courses/whatsapp-cloud-api-course.html",
+      "canonical": "https://wafasmart.tech/courses/whatsapp-cloud-api-course.html",
+      "hreflang_group": "pk-eng-whatsapp-cloud-api-course",
+      "primary_keyword": "WhatsApp Cloud API Integration Course",
+      "secondary_keywords": [
+        "whatsapp cloud api integration course 2026",
+        "whatsapp cloud api integration course fee",
+        "whatsapp cloud api integration course syllabus",
+        "best whatsapp cloud api integration course",
+        "whatsapp cloud api integration course online"
+      ],
+      "meta_title": "WhatsApp Cloud API Integration Course | Wafa Smart Tech",
+      "meta_description": "WhatsApp Cloud API Integration Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Meta Cloud API, webhooks, media messages and compliance. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need WhatsApp Cloud API Integration Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-n8n-automation-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Connect WhatsApp, Sheets, CRM and payments with n8n workflows.",
+      "slug": "courses/n8n-automation-course",
+      "url": "/courses/n8n-automation-course.html",
+      "canonical": "https://wafasmart.tech/courses/n8n-automation-course.html",
+      "hreflang_group": "pk-eng-n8n-automation-course",
+      "primary_keyword": "n8n Automation Course for Business",
+      "secondary_keywords": [
+        "n8n automation course for business 2026",
+        "n8n automation course for business fee",
+        "n8n automation course for business syllabus",
+        "best n8n automation course for business",
+        "n8n automation course for business online"
+      ],
+      "meta_title": "n8n Automation Course for Business | Wafa Smart Tech",
+      "meta_description": "n8n Automation Course for Business from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Connect WhatsApp, Sheets, CRM and payments with n8n workflows. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need n8n Automation Course for Business for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-erp-architecture-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Modules, data model, permissions, audit logs and scaling.",
+      "slug": "courses/erp-architecture-course",
+      "url": "/courses/erp-architecture-course.html",
+      "canonical": "https://wafasmart.tech/courses/erp-architecture-course.html",
+      "hreflang_group": "pk-eng-erp-architecture-course",
+      "primary_keyword": "ERP Architecture Course",
+      "secondary_keywords": [
+        "erp architecture course 2026",
+        "erp architecture course fee",
+        "erp architecture course syllabus",
+        "best erp architecture course",
+        "erp architecture course online"
+      ],
+      "meta_title": "ERP Architecture Course | Wafa Smart Tech",
+      "meta_description": "ERP Architecture Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Modules, data model, permissions, audit logs and scaling. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need ERP Architecture Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-fbr-pos-integration-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "FBR invoice QR, POS ID registration and daily reporting.",
+      "slug": "courses/fbr-pos-integration-guide",
+      "url": "/courses/fbr-pos-integration-guide.html",
+      "canonical": "https://wafasmart.tech/courses/fbr-pos-integration-guide.html",
+      "hreflang_group": "pk-eng-fbr-pos-integration-guide",
+      "primary_keyword": "FBR POS Integration Guide",
+      "secondary_keywords": [
+        "fbr pos integration guide 2026",
+        "fbr pos integration guide fee",
+        "fbr pos integration guide syllabus",
+        "best fbr pos integration guide",
+        "fbr pos integration guide online"
+      ],
+      "meta_title": "FBR POS Integration Guide | Wafa Smart Tech",
+      "meta_description": "FBR POS Integration Guide from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: FBR invoice QR, POS ID registration and daily reporting. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need FBR POS Integration Guide for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-eng-mada-integration-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "angle": "تكامل مدى و3-D Secure والاسترداد في المتاجر السعودية.",
+      "slug": "ar/guides/mada-integration-guide",
+      "url": "/ar/guides/mada-integration-guide.html",
+      "canonical": "https://wafasmart.tech/ar/guides/mada-integration-guide.html",
+      "hreflang_group": "ar-eng-mada-integration-guide",
+      "primary_keyword": "دليل ربط الدفع بمدى",
+      "secondary_keywords": [
+        "دليل ربط الدفع بمدى 2026",
+        "شرح دليل ربط الدفع بمدى",
+        "تكامل دليل ربط الدفع بمدى",
+        "دليل دليل ربط الدفع بمدى",
+        "مثال دليل ربط الدفع بمدى"
+      ],
+      "meta_title": "دليل ربط الدفع بمدى | وفا سمارت تك",
+      "meta_description": "دليل ربط الدفع بمدى من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.",
+      "local_context_hook": "تكامل مدى و3-D Secure والاسترداد في المتاجر السعودية. السعودية/الإمارات: ZATCA/FTA، مدى/PayTabs، واجهة عربية RTL وأمثلة كود جاهزة.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج دليل ربط الدفع بمدى لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-eng-zatca-phase-2-integration",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "ar-SA",
+      "dir": "rtl",
+      "angle": "XML وQR والتوقيع الرقمي والربط مع منصة فاتورة.",
+      "slug": "ar/guides/zatca-phase-2-integration",
+      "url": "/ar/guides/zatca-phase-2-integration.html",
+      "canonical": "https://wafasmart.tech/ar/guides/zatca-phase-2-integration.html",
+      "hreflang_group": "ar-eng-zatca-phase-2-integration",
+      "primary_keyword": "دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية",
+      "secondary_keywords": [
+        "دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية 2026",
+        "شرح دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية",
+        "تكامل دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية",
+        "دليل دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية",
+        "مثال دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية"
+      ],
+      "meta_title": "دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية",
+      "meta_description": "دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.",
+      "local_context_hook": "XML وQR والتوقيع الرقمي والربط مع منصة فاتورة. السعودية/الإمارات: ZATCA/FTA، مدى/PayTabs، واجهة عربية RTL وأمثلة كود جاهزة.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج دليل تكامل الفوترة الإلكترونية ZATCA المرحلة الثانية لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "ar-eng-paytabs-integration-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "ar-AE",
+      "dir": "rtl",
+      "angle": "تكامل PayTabs وTelr و3-D Secure للمتاجر الإماراتية.",
+      "slug": "ar/guides/paytabs-integration-guide",
+      "url": "/ar/guides/paytabs-integration-guide.html",
+      "canonical": "https://wafasmart.tech/ar/guides/paytabs-integration-guide.html",
+      "hreflang_group": "ar-eng-paytabs-integration-guide",
+      "primary_keyword": "دليل ربط الدفع مع PayTabs",
+      "secondary_keywords": [
+        "دليل ربط الدفع مع PayTabs 2026",
+        "شرح دليل ربط الدفع مع PayTabs",
+        "تكامل دليل ربط الدفع مع PayTabs",
+        "دليل دليل ربط الدفع مع PayTabs",
+        "مثال دليل ربط الدفع مع PayTabs"
+      ],
+      "meta_title": "دليل ربط الدفع مع PayTabs | وفا سمارت تك",
+      "meta_description": "دليل ربط الدفع مع PayTabs من وفا سمارت تك: دليل عملي بالعربية خطوة بخطوة مع أمثلة كود ومشروع تطبيقي. واتساب +92 324 6627054.",
+      "local_context_hook": "تكامل PayTabs وTelr و3-D Secure للمتاجر الإماراتية. السعودية/الإمارات: ZATCA/FTA، مدى/PayTabs، واجهة عربية RTL وأمثلة كود جاهزة.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "مرحباً وفا سمارت تك، أحتاج دليل ربط الدفع مع PayTabs لشركتي. أرجو إرسال الأسعار الثابتة وعرض تجريبي مجاني.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-clinic-management-system-build-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Appointments, EMR, billing and AI reminders end to end.",
+      "slug": "courses/clinic-management-system-build-guide",
+      "url": "/courses/clinic-management-system-build-guide.html",
+      "canonical": "https://wafasmart.tech/courses/clinic-management-system-build-guide.html",
+      "hreflang_group": "pk-eng-clinic-management-system-build-guide",
+      "primary_keyword": "Clinic Management System Build Guide",
+      "secondary_keywords": [
+        "clinic management system build guide 2026",
+        "clinic management system build guide fee",
+        "clinic management system build guide syllabus",
+        "best clinic management system build guide",
+        "clinic management system build guide online"
+      ],
+      "meta_title": "Clinic Management System Build Guide | Wafa Smart Tech",
+      "meta_description": "Clinic Management System Build Guide from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Appointments, EMR, billing and AI reminders end to end. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Clinic Management System Build Guide for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-travel-umrah-portal-build-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Packages, bookings, payments and agent commissions.",
+      "slug": "courses/travel-umrah-portal-build-guide",
+      "url": "/courses/travel-umrah-portal-build-guide.html",
+      "canonical": "https://wafasmart.tech/courses/travel-umrah-portal-build-guide.html",
+      "hreflang_group": "pk-eng-travel-umrah-portal-build-guide",
+      "primary_keyword": "Travel and Umrah Portal Build Guide",
+      "secondary_keywords": [
+        "travel and umrah portal build guide 2026",
+        "travel and umrah portal build guide fee",
+        "travel and umrah portal build guide syllabus",
+        "best travel and umrah portal build guide",
+        "travel and umrah portal build guide online"
+      ],
+      "meta_title": "Travel and Umrah Portal Build Guide | Wafa Smart Tech",
+      "meta_description": "Travel and Umrah Portal Build Guide from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Packages, bookings, payments and agent commissions. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Travel and Umrah Portal Build Guide for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-ai-receptionist-build-guide",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "24/7 WhatsApp and voice receptionist with human handover.",
+      "slug": "courses/ai-receptionist-build-guide",
+      "url": "/courses/ai-receptionist-build-guide.html",
+      "canonical": "https://wafasmart.tech/courses/ai-receptionist-build-guide.html",
+      "hreflang_group": "pk-eng-ai-receptionist-build-guide",
+      "primary_keyword": "AI Receptionist Build Guide",
+      "secondary_keywords": [
+        "ai receptionist build guide 2026",
+        "ai receptionist build guide fee",
+        "ai receptionist build guide syllabus",
+        "best ai receptionist build guide",
+        "ai receptionist build guide online"
+      ],
+      "meta_title": "AI Receptionist Build Guide | Wafa Smart Tech",
+      "meta_description": "AI Receptionist Build Guide from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: 24/7 WhatsApp and voice receptionist with human handover. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Article",
+        "HowTo",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need AI Receptionist Build Guide for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    },
+    {
+      "id": "pk-eng-multi-tenant-saas-course",
+      "silo": 4,
+      "silo_name": "Engineering and Courses",
+      "locale": "en-PK",
+      "dir": "ltr",
+      "angle": "Tenant isolation, billing, onboarding and scaling on Next.js.",
+      "slug": "courses/multi-tenant-saas-course",
+      "url": "/courses/multi-tenant-saas-course.html",
+      "canonical": "https://wafasmart.tech/courses/multi-tenant-saas-course.html",
+      "hreflang_group": "pk-eng-multi-tenant-saas-course",
+      "primary_keyword": "Multi-Tenant SaaS Course",
+      "secondary_keywords": [
+        "multi-tenant saas course 2026",
+        "multi-tenant saas course fee",
+        "multi-tenant saas course syllabus",
+        "best multi-tenant saas course",
+        "multi-tenant saas course online"
+      ],
+      "meta_title": "Multi-Tenant SaaS Course | Wafa Smart Tech",
+      "meta_description": "Multi-Tenant SaaS Course from Wafa Smart Tech: step-by-step lessons, real code and a deployable project. WhatsApp +92 324 6627054.",
+      "local_context_hook": "Pakistan: Tenant isolation, billing, onboarding and scaling on Next.js. FBR/PRA/SRB context where relevant, JazzCash/EasyPaisa/Raast, Urdu/English instruction and freelance/agency career tracks.",
+      "theme": "course",
+      "city": null,
+      "industry": null,
+      "schema_types": [
+        "Course",
+        "FAQPage"
+      ],
+      "whatsapp_message": "Hello Wafa Smart Tech, I need Multi-Tenant SaaS Course for my business. Please share fixed pricing and a free demo.",
+      "internal_links": [
+        "/web-development-course-pakistan.html",
+        "/services-directory.html",
+        "/contact.html"
+      ]
+    }
+  ]
+}

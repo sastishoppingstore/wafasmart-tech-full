@@ -55,4 +55,4 @@ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entr
 if(matchMedia('(hover:hover) and (pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.service-card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`translateY(-8px) perspective(900px) rotateX(${-y*3}deg) rotateY(${x*4}deg)`});card.addEventListener('pointerleave',()=>card.style.transform='')})}
 const dateInput=document.getElementById('depart');const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
 </script>
-</body></html>
+<script src="/assets/js/celebrate.079cf558.js" defer></script><script src="/assets/js/celebrate.079cf558.js" defer></script></body></html>

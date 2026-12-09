@@ -1,0 +1,3592 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "pkr 14",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 62,
+      "doc_frequency": 29,
+      "relevance_score": 1138.5,
+      "cluster": "pkr",
+      "urls": [
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/pricing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html"
+      ]
+    },
+    {
+      "keyword": "web development",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 55,
+      "doc_frequency": 15,
+      "relevance_score": 596.12,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-course-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ]
+    },
+    {
+      "keyword": "blog trending schemes",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 493.35,
+      "cluster": "trending",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "erp web guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 493.35,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "pos erp web",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 493.35,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "web guides 2026",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 493.35,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "erp web",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 24,
+      "doc_frequency": 23,
+      "relevance_score": 482.62,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web",
+        "https://wafasmart.tech/management-system.html"
+      ]
+    },
+    {
+      "keyword": "source code",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 33,
+      "doc_frequency": 33,
+      "relevance_score": 457.88,
+      "cluster": "source",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/ecommerce-website-lahore.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "blog trending",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 429.0,
+      "cluster": "trending",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "guides 2026",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 429.0,
+      "cluster": "guides",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "pos erp",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 429.0,
+      "cluster": "erp",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "trending schemes",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 429.0,
+      "cluster": "trending",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "web guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 429.0,
+      "cluster": "web",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "bills and business",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 411.12,
+      "cluster": "business",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "guides for pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 411.12,
+      "cluster": "pakistan",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "practical 2026 guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 411.12,
+      "cluster": "practical",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "business software",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 24,
+      "doc_frequency": 24,
+      "relevance_score": 406.0,
+      "cluster": "business",
+      "urls": [
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web",
+        "https://wafasmart.tech/terms.html"
+      ]
+    },
+    {
+      "keyword": "2026 guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 357.5,
+      "cluster": "guides",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "pakistan schemes",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 357.5,
+      "cluster": "pakistan",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "practical 2026",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 357.5,
+      "cluster": "practical",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "000 fixed",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 20,
+      "doc_frequency": 19,
+      "relevance_score": 319.12,
+      "cluster": "fixed",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "2026 pakistan guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 246.68,
+      "cluster": "pakistan",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "card and laptop",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 246.68,
+      "cluster": "card",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "hosting and freelancing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 246.68,
+      "cluster": "hosting",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "school and travel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 246.68,
+      "cluster": "travel",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "travel software prices",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 246.68,
+      "cluster": "software",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "free demos",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 24,
+      "doc_frequency": 17,
+      "relevance_score": 236.25,
+      "cluster": "free",
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html"
+      ]
+    },
+    {
+      "keyword": "000 scheme",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "scheme",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "2026 pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "pakistan",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "fuel subsidy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "subsidy",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "laptop checks",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "checks",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "pakistan guides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "pakistan",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "sehat card",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "card",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "software prices",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "software",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "travel software",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 22,
+      "relevance_score": 214.5,
+      "cluster": "software",
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "keyword": "fixed pkr",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 19,
+      "doc_frequency": 19,
+      "relevance_score": 184.0,
+      "cluster": "pkr",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/blog/ai-receptionist-pakistan-price.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/recovery.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "ai agents",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 19,
+      "doc_frequency": 12,
+      "relevance_score": 156.0,
+      "cluster": "ai",
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/expertise.html",
+        "https://wafasmart.tech/portfolio.html",
+        "https://wafasmart.tech/pricing.html",
+        "https://wafasmart.tech/services.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html"
+      ]
+    },
+    {
+      "keyword": "30 day support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 16,
+      "relevance_score": 138.0,
+      "cluster": "support",
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "demo designs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 17,
+      "relevance_score": 133.88,
+      "cluster": "designs",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "pkr 25",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 9,
+      "relevance_score": 128.38,
+      "cluster": "pkr",
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-automation-lahore.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/blog/ai-receptionist-pakistan-price.html",
+        "https://wafasmart.tech/pricing.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/whatsapp-bot.html",
+        "https://wafasmart.tech/whatsapp-chatbot-pakistan.html"
+      ]
+    },
+    {
+      "keyword": "fixed rates",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 10,
+      "relevance_score": 126.0,
+      "cluster": "fixed",
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-saudi-arabia.html"
+      ]
+    },
+    {
+      "keyword": "000 demo designs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 122.91,
+      "cluster": "designs",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "code and 30",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 122.91,
+      "cluster": "code",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "day support included",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 122.91,
+      "cluster": "support",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "30 day",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 16,
+      "relevance_score": 120.0,
+      "cluster": "day",
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "day support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 16,
+      "relevance_score": 120.0,
+      "cluster": "support",
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "wafa smart",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 12,
+      "relevance_score": 118.0,
+      "cluster": "wafa",
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/admin.html",
+        "https://wafasmart.tech/blog/ai-receptionist-pakistan-price.html",
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/portfolio.html",
+        "https://wafasmart.tech/privacy.html",
+        "https://wafasmart.tech/services.html",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/terms.html",
+        "https://wafasmart.tech/tools/index.html"
+      ]
+    },
+    {
+      "keyword": "wafa smart tech",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 11,
+      "relevance_score": 114.28,
+      "cluster": "wafa",
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/admin.html",
+        "https://wafasmart.tech/blog/ai-receptionist-pakistan-price.html",
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/portfolio.html",
+        "https://wafasmart.tech/privacy.html",
+        "https://wafasmart.tech/services.html",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/terms.html"
+      ]
+    },
+    {
+      "keyword": "000 demo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 106.88,
+      "cluster": "demo",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "keyword": "support included",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 106.88,
+      "cluster": "support",
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does source code work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/ecommerce-website-lahore.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "question": "What is source code?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/ecommerce-website-lahore.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ]
+    },
+    {
+      "question": "How does pkr 14 work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/pricing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html"
+      ]
+    },
+    {
+      "question": "What is pkr 14?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/pricing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html"
+      ]
+    },
+    {
+      "question": "How does erp web work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web",
+        "https://wafasmart.tech/management-system.html"
+      ]
+    },
+    {
+      "question": "What is erp web?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web",
+        "https://wafasmart.tech/management-system.html"
+      ]
+    },
+    {
+      "question": "How does blog trending schemes work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "How does erp web guides work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "How does pos erp web work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "How does web guides 2026 work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "What is blog trending schemes?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "What is erp web guides?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "What is pos erp web?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "What is web guides 2026?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ]
+    },
+    {
+      "question": "How does web development work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-course-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ]
+    },
+    {
+      "question": "What is web development?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-course-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ]
+    },
+    {
+      "question": "Domain vs Hosting: What Is the Difference?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog/domain-vs-hosting-explained.html"
+      ]
+    },
+    {
+      "question": "How to Compress an Image to 50KB for Pakistani Forms?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog/compress-image-to-50kb-pakistan.html"
+      ]
+    },
+    {
+      "question": "How to Compress an Image to 50KB for Pakistani Online Forms | Wafa Smart Tech?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://wafasmart.tech/blog/compress-image-to-50kb-pakistan.html"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "pkr 14",
+      "page_count": 25,
+      "urls": [
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html",
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "erp web",
+      "page_count": 23,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web",
+        "https://wafasmart.tech/management-system.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "2026 guides",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "bills and business",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "blog trending",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "blog trending schemes",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "business software",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "erp web guides",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "guides 2026",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "guides for pakistan",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "pakistan schemes",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "pos erp",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "pos erp web",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "practical 2026",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "practical 2026 guides",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "trending schemes",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "web guides",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "web guides 2026",
+      "page_count": 22,
+      "urls": [
+        "https://wafasmart.tech/blog.html",
+        "https://wafasmart.tech/blog.html?topic=ads",
+        "https://wafasmart.tech/blog.html?topic=agents",
+        "https://wafasmart.tech/blog.html?topic=ai",
+        "https://wafasmart.tech/blog.html?topic=all",
+        "https://wafasmart.tech/blog.html?topic=apps",
+        "https://wafasmart.tech/blog.html?topic=bills",
+        "https://wafasmart.tech/blog.html?topic=bisp",
+        "https://wafasmart.tech/blog.html?topic=build",
+        "https://wafasmart.tech/blog.html?topic=citizen",
+        "https://wafasmart.tech/blog.html?topic=money",
+        "https://wafasmart.tech/blog.html?topic=pak",
+        "https://wafasmart.tech/blog.html?topic=realty",
+        "https://wafasmart.tech/blog.html?topic=recovery",
+        "https://wafasmart.tech/blog.html?topic=retail",
+        "https://wafasmart.tech/blog.html?topic=schemes",
+        "https://wafasmart.tech/blog.html?topic=sim",
+        "https://wafasmart.tech/blog.html?topic=software",
+        "https://wafasmart.tech/blog.html?topic=trav",
+        "https://wafasmart.tech/blog.html?topic=trending",
+        "https://wafasmart.tech/blog.html?topic=uae",
+        "https://wafasmart.tech/blog.html?topic=web"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "000 fixed",
+      "page_count": 18,
+      "urls": [
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/courier-logistics.html",
+        "https://wafasmart.tech/ecommerce-store.html",
+        "https://wafasmart.tech/hospital-website.html",
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/job-portal.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/pos-billing.html",
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html",
+        "https://wafasmart.tech/travel-agency.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/website-design.html",
+        "https://wafasmart.tech/whatsapp-bot.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "web development",
+      "page_count": 15,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-course-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-faisalabad.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-islamabad.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-multan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "free demos",
+      "page_count": 9,
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-gujranwala.html",
+        "https://wafasmart.tech/web-development-hyderabad.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/web-development-peshawar.html",
+        "https://wafasmart.tech/website-design-lahore.html"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "fixed rates",
+      "page_count": 8,
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-karachi.html",
+        "https://wafasmart.tech/web-development-lahore.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pkr 25",
+      "page_count": 7,
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/ai-automation-lahore.html",
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/voice-agents.html",
+        "https://wafasmart.tech/whatsapp-bot.html",
+        "https://wafasmart.tech/whatsapp-chatbot-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "check 2026",
+      "page_count": 6,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-hunar-program-check.html",
+        "https://wafasmart.tech/blog/benazir-income-support-payment-check.html",
+        "https://wafasmart.tech/blog/benazir-nashonuma-program-check.html",
+        "https://wafasmart.tech/blog/bisp-13500-qist-status-check.html",
+        "https://wafasmart.tech/blog/bisp-eligibility-check-2026.html",
+        "https://wafasmart.tech/blog/cm-punjab-solar-panel-scheme-check.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lahore pkr",
+      "page_count": 6,
+      "urls": [
+        "https://wafasmart.tech/ai-automation-lahore.html",
+        "https://wafasmart.tech/ecommerce-website-lahore.html",
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-lahore.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai agents",
+      "page_count": 5,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-agents.html",
+        "https://wafasmart.tech/expertise.html",
+        "https://wafasmart.tech/voice-agents.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "check online",
+      "page_count": 5,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-taleemi-wazaif-check-online.html",
+        "https://wafasmart.tech/blog/bisp-8171-check-online-cnic.html",
+        "https://wafasmart.tech/blog/driving-licence-check-online-punjab.html",
+        "https://wafasmart.tech/blog/ehsaas-program-check-online.html",
+        "https://wafasmart.tech/blog/electricity-bill-check-online-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "step by step",
+      "page_count": 5,
+      "urls": [
+        "https://wafasmart.tech/blog/bisp-8171-check-online-cnic.html",
+        "https://wafasmart.tech/blog/bisp-registration-online-2026.html",
+        "https://wafasmart.tech/blog/error-establishing-database-connection-fix.html",
+        "https://wafasmart.tech/blog/white-screen-of-death-php-error-fix.html",
+        "https://wafasmart.tech/blog/wordpress-malware-removal-cleanup.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wafa smart",
+      "page_count": 5,
+      "urls": [
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/admin.html",
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/tools/index.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pkr 20",
+      "page_count": 4,
+      "urls": [
+        "https://wafasmart.tech/ecommerce-website-lahore.html",
+        "https://wafasmart.tech/management-system.html",
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/pos-billing.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "smart tech",
+      "page_count": 4,
+      "urls": [
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/admin.html",
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/demos.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wafa smart tech",
+      "page_count": 4,
+      "urls": [
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/admin.html",
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/demos.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cm punjab",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/blog/cm-punjab-apna-ghar-scheme-2026.html",
+        "https://wafasmart.tech/blog/cm-punjab-solar-panel-scheme-check.html",
+        "https://wafasmart.tech/blog/cm-punjab-youth-loan-scheme-2026.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "development company",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "fixed pkr",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/recovery.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lahore fixed",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lahore pkr 14",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/seo-services-lahore.html",
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-lahore.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "online 2026",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-taleemi-wazaif-check-online.html",
+        "https://wafasmart.tech/blog/bisp-registration-online-2026.html",
+        "https://wafasmart.tech/blog/ehsaas-program-check-online.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pakistan fixed",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pakistan pkr",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-pakistan.html",
+        "https://wafasmart.tech/whatsapp-chatbot-pakistan.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "programme check",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-hunar-program-check.html",
+        "https://wafasmart.tech/blog/benazir-nashonuma-program-check.html",
+        "https://wafasmart.tech/blog/ehsaas-program-check-online.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "software house",
+      "page_count": 3,
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/software-house-rawalpindi.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai receptionist",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/ai-receptionist.html",
+        "https://wafasmart.tech/blog/ai-receptionist-pakistan-price.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "best web",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "best web development",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/team.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "booking pkr",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/travel-agency.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "booking pkr 14",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/travel-agency.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "building material",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/building-material-calculator-guide.html",
+        "https://wafasmart.tech/blog/building-material-cost-dubai-sharjah-2026.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "check online 2026",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-taleemi-wazaif-check-online.html",
+        "https://wafasmart.tech/blog/ehsaas-program-check-online.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "company in pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/web-development-company-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "custom software",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/expertise.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "development in lahore",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/mobile-app-development-lahore.html",
+        "https://wafasmart.tech/web-development-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "fixed pkr 14",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-development-pakistan.html"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "fixed prices",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/contact.html",
+        "https://wafasmart.tech/pricing.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "hacked website",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/hacked-website-recovery-pakistan.html",
+        "https://wafasmart.tech/recovery.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lahore 3d",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/website-design-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lahore fixed rates",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/software-house-lahore.html",
+        "https://wafasmart.tech/web-development-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "mobile first",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-designing-lahore.html",
+        "https://wafasmart.tech/website-design-lahore.html"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "pakistan 2026",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/electricity-bill-check-online-pakistan.html",
+        "https://wafasmart.tech/blog/erp-software-small-business-pakistan-2026.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "pakistan fixed rates",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/software-house-pakistan.html",
+        "https://wafasmart.tech/web-development-company-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pakistan pkr 14",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-development-company-pakistan.html",
+        "https://wafasmart.tech/web-development-pakistan.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "portal pkr",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "portal pkr 14",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/property-portal.html",
+        "https://wafasmart.tech/school-website.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "portals ai",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/services.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "pos ai",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/about.html",
+        "https://wafasmart.tech/portfolio.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "programme check 2026",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/benazir-hunar-program-check.html",
+        "https://wafasmart.tech/blog/benazir-nashonuma-program-check.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "punjab 2026",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/domicile-certificate-check-online-punjab.html",
+        "https://wafasmart.tech/blog/driving-licence-check-online-punjab.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "rawalpindi fixed",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "rawalpindi fixed rates",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/software-house-rawalpindi.html",
+        "https://wafasmart.tech/web-development-rawalpindi.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "scheme 2026",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/cm-punjab-apna-ghar-scheme-2026.html",
+        "https://wafasmart.tech/blog/cm-punjab-youth-loan-scheme-2026.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sites from pkr",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-development-dubai.html",
+        "https://wafasmart.tech/web-development-islamabad.html"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "travel agency",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/blog/b2b-hotel-portal-wholesale-bed-bank-travel.html",
+        "https://wafasmart.tech/travel-agency.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "travel portals",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/services.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "travel portals ai",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/demos.html",
+        "https://wafasmart.tech/services.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "voice from pkr",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/ai-agents-pakistan.html",
+        "https://wafasmart.tech/ai-automation-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "web designing",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/web-designing-company-lahore.html",
+        "https://wafasmart.tech/web-designing-lahore.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "web development company",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/",
+        "https://wafasmart.tech/web-development-company-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "website booking",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/travel-agency.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "website booking pkr",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/hotel-website.html",
+        "https://wafasmart.tech/travel-agency.html"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "website design",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/website-design-lahore.html",
+        "https://wafasmart.tech/website-design-saudi-arabia.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "whatsapp chatbot",
+      "page_count": 2,
+      "urls": [
+        "https://wafasmart.tech/whatsapp-bot.html",
+        "https://wafasmart.tech/whatsapp-chatbot-pakistan.html"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

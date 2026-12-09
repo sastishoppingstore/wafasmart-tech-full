@@ -82,5 +82,5 @@ const today=new Date(),minDate=new Date(today.getTime()-today.getTimezoneOffset(
 const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});$$('.reveal').forEach(el=>io.observe(el));
 if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){$$('.service-card').forEach(card=>{card.addEventListener('mousemove',e=>{let r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`translateY(-5px) perspective(650px) rotateX(${-y*4}deg) rotateY(${x*4}deg)`});card.addEventListener('mouseleave',()=>card.style.transform='')})}
 </script>
-</body>
+<script src="/assets/js/celebrate.079cf558.js" defer></script><script src="/assets/js/celebrate.079cf558.js" defer></script></body>
 </html>

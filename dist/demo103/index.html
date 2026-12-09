@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>WAFA Umrah Taxi | وافا تاكسي العمرة</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (English) & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#070D19',
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#1E3A8A',
+            },
+            gold: {
+              400: '#FACC15',
+              500: '#D4AF37',
+              600: '#B59020',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --font-en: 'Plus Jakarta Sans', sans-serif;
+      --font-ar: 'Cairo', sans-serif;
+    }
+    html[dir="ltr"] body { font-family: var(--font-en); }
+    html[dir="rtl"] body { font-family: var(--font-ar); }
+
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* 3D Service Card */
+    .perspective-container { perspective: 1200px; }
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .card-3d:hover {
+      box-shadow: 0 22px 45px -12px rgba(212, 175, 55, 0.25), 0 10px 25px -5px rgba(15, 23, 42, 0.15);
+      border-color: rgba(212, 175, 55, 0.65);
+    }
+    .card-3d-inner { transform: translateZ(24px); }
+
+    /* Hero Slider */
+    .hero-slide {
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out, transform 6s ease-out;
+      transform: scale(1.06);
+    }
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .glass-dark {
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-light {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    @media (max-width: 768px) {
+      body { padding-bottom: 78px; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-gold-500 selection:text-navy-900">
+
+  <!-- ==================== 1. TOP UTILITY BAR ==================== -->
+  <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-gold-500 font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-i18n="topBadge">24/7 Haramain & Airport Dispatch</span>
+        </span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline" data-i18n="topCoverage">Makkah • Madinah • Jeddah • Taif</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, I want to book a ride.')" class="hover:text-emerald-400 transition flex items-center gap-1 font-semibold cursor-pointer" dir="ltr">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-400"></i>
+          +92 307 6843990
+        </button>
+
+        <button onclick="openAdminGate()" class="bg-gold-500/15 hover:bg-gold-500 text-gold-400 hover:text-navy-950 px-2.5 py-1 rounded-full font-bold transition flex items-center gap-1 cursor-pointer">
+          <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+          <span>Admin</span>
+        </button>
+
+        <button onclick="toggleLanguage()" class="bg-white/10 hover:bg-gold-500 hover:text-navy-950 text-white px-2.5 py-1 rounded-full font-bold transition flex items-center gap-1 cursor-pointer">
+          <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+          <span id="topLangLabel">العربية</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. APP HEADER / NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 glass-light border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-700 flex items-center justify-center text-gold-500 shadow-md border border-gold-500/30 group-hover:scale-105 transition">
+          <i data-lucide="car-front" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-lg leading-none text-navy-900 tracking-tight" data-i18n="brandName">WAFA UMRAH TAXI</div>
+          <div class="text-[11px] font-semibold text-gold-600 mt-0.5" data-i18n="brandTagline">VIP Haramain Transport</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#home" class="hover:text-gold-600 transition" data-i18n="navHome">Home</a>
+        <a href="#services" class="hover:text-gold-600 transition" data-i18n="navServices">3D Services</a>
+        <a href="#fleet" class="hover:text-gold-600 transition" data-i18n="navFleet">22+ Fleet</a>
+        <a href="#routes" class="hover:text-gold-600 transition" data-i18n="navRoutes">Routes & Fares</a>
+        <a href="#packages" class="hover:text-gold-600 transition" data-i18n="navPackages">Packages</a>
+        <a href="#faq" class="hover:text-gold-600 transition" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button onclick="toggleLanguage()" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-100 hover:bg-slate-200 text-navy-900 text-xs font-extrabold transition cursor-pointer">
+          <span id="navLangLabel">عربي</span>
+        </button>
+        <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, I want to book a taxi now.')" class="bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md shadow-gold-500/25 transition active:scale-95 flex items-center gap-1.5 cursor-pointer">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="bookNowBtn">Book Now</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION WITH IMAGES & INSTANT BOOKING ==================== -->
+  <section id="home" class="relative min-h-[640px] lg:min-h-[680px] flex items-center overflow-hidden bg-navy-950">
+    <div class="absolute inset-0 z-0" id="heroSliderContainer">
+      <img id="heroImg0" src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1920&q=85" alt="Makkah Haram" class="hero-slide active absolute inset-0 w-full h-full object-cover" />
+      <img id="heroImg1" src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=1920&q=85" alt="Madinah Masjid Nabawi" class="hero-slide absolute inset-0 w-full h-full object-cover" />
+      <img id="heroImg2" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1920&q=85" alt="Luxury VIP Fleet" class="hero-slide absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/80 to-navy-950/55"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 py-12 lg:py-16 w-full grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 text-white space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/15 border border-gold-500/40 text-gold-400 text-xs font-bold">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          <span data-i18n="heroBadge">Official Licensed Umrah & VIP Taxi Service</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold leading-tight tracking-tight">
+          <span data-i18n="heroTitle1">Peaceful & Luxury</span>
+          <span class="block text-transparent bg-clip-text bg-gradient-to-r from-gold-400 via-gold-500 to-amber-200" data-i18n="heroTitle2">Umrah Taxi Across Saudi Arabia</span>
+        </h1>
+
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed" data-i18n="heroDesc">
+          Door-to-door transport between Jeddah Airport, Makkah, Madinah, and Ziyarat sites. 22+ modern vehicles with live price & photo updates via built-in Admin.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#fleet" class="bg-white text-navy-950 hover:bg-gold-400 font-extrabold text-sm px-5 py-3 rounded-2xl shadow-lg transition flex items-center gap-2">
+            <i data-lucide="car" class="w-4 h-4 text-gold-600"></i>
+            <span data-i18n="exploreFleetBtn">Explore 22+ Cars</span>
+          </a>
+          <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, I want to book a taxi.')" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-5 py-3 rounded-2xl shadow-lg transition flex items-center gap-2 cursor-pointer">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span data-i18n="whatsappBtn">WhatsApp (+92 307 6843990)</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 pt-2">
+          <button onclick="setHeroSlide(0)" class="hero-dot w-8 h-1.5 rounded-full bg-gold-500 transition-all cursor-pointer"></button>
+          <button onclick="setHeroSlide(1)" class="hero-dot w-3 h-1.5 rounded-full bg-white/40 transition-all cursor-pointer"></button>
+          <button onclick="setHeroSlide(2)" class="hero-dot w-3 h-1.5 rounded-full bg-white/40 transition-all cursor-pointer"></button>
+        </div>
+      </div>
+
+      <!-- Instant Booking Form -->
+      <div class="lg:col-span-5">
+        <div class="glass-light rounded-3xl p-5 sm:p-6 shadow-2xl border border-white/60">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600" data-i18n="bookingSub">Instant Reservation</span>
+              <h2 class="text-xl font-extrabold text-navy-900" data-i18n="bookingTitle">Book Your Umrah Ride</h2>
+            </div>
+            <div class="w-10 h-10 rounded-2xl bg-navy-900 text-gold-500 flex items-center justify-center">
+              <i data-lucide="navigation" class="w-5 h-5"></i>
+            </div>
+          </div>
+
+          <form id="heroBookingForm" onsubmit="handleHeroBooking(event)" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="lblPickup">Pickup Location</label>
+                <select id="heroPickup" class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500">
+                  <option value="Jeddah Airport (KAIA)">Jeddah Airport (KAIA)</option>
+                  <option value="Makkah Hotel">Makkah Hotel</option>
+                  <option value="Madinah Hotel">Madinah Hotel</option>
+                  <option value="Madinah Airport">Madinah Airport</option>
+                  <option value="Haramain Train Station">Haramain Train Station</option>
+                  <option value="Taif City">Taif City</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="lblDropoff">Drop-off Destination</label>
+                <select id="heroDropoff" class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500">
+                  <option value="Makkah Hotel">Makkah Hotel</option>
+                  <option value="Madinah Hotel">Madinah Hotel</option>
+                  <option value="Jeddah Airport (KAIA)">Jeddah Airport (KAIA)</option>
+                  <option value="Makkah Ziyarat Tour">Makkah Ziyarat Tour</option>
+                  <option value="Madinah Ziyarat Tour">Madinah Ziyarat Tour</option>
+                  <option value="Taif Day Trip">Taif Day Trip</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="lblVehicle">Select Vehicle (22+ Available)</label>
+              <select id="heroVehicle" class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500"></select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="lblDate">Pickup Date</label>
+                <input type="date" id="heroDate" required class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="lblPassengers">Passengers</label>
+                <input type="number" id="heroPax" min="1" max="50" value="4" required class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input type="text" id="heroName" required placeholder="Your Name / الاسم" class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500" />
+              <input type="tel" id="heroPhone" required placeholder="Your Phone / جوالك" class="w-full px-3 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-gold-500" />
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span data-i18n="submitBookingBtn">Book Now on WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. TRUST METRICS ==================== -->
+  <section class="max-w-7xl mx-auto px-4 -mt-6 relative z-20">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="bg-white rounded-2xl p-4 shadow-md border border-slate-100 flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-600 flex items-center justify-center shrink-0">
+          <i data-lucide="clock" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-navy-900 text-sm sm:text-base" data-i18n="stat1Title">24/7 Punctual</div>
+          <div class="text-xs text-slate-500" data-i18n="stat1Sub">Flight tracking included</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 shadow-md border border-slate-100 flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
+          <i data-lucide="badge-dollar-sign" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-navy-900 text-sm sm:text-base" data-i18n="stat2Title">Editable Rates</div>
+          <div class="text-xs text-slate-500" data-i18n="stat2Sub">Update anytime in Admin</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 shadow-md border border-slate-100 flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-600 flex items-center justify-center shrink-0">
+          <i data-lucide="car-front" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-navy-900 text-sm sm:text-base" data-i18n="stat3Title">22+ Vehicles</div>
+          <div class="text-xs text-slate-500" data-i18n="stat3Sub">2024–2026 Models</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 shadow-md border border-slate-100 flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-purple-500/15 text-purple-600 flex items-center justify-center shrink-0">
+          <i data-lucide="languages" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-navy-900 text-sm sm:text-base" data-i18n="stat4Title">Arabic & English</div>
+          <div class="text-xs text-slate-500" data-i18n="stat4Sub">Full RTL & LTR UI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. 3D SERVICE CARDS ==================== -->
+  <section id="services" class="max-w-7xl mx-auto px-4 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 text-gold-600 text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="srvBadge">Premium Pilgrimage Transport</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900" data-i18n="srvTitle">Our 3D Umrah & Chauffeur Services</h2>
+      <p class="text-slate-600 text-sm sm:text-base mt-2" data-i18n="srvSubtitle">Hover or tap any 3D card and click Book Now to message +92 307 6843990 directly.</p>
+    </div>
+    <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 perspective-container"></div>
+  </section>
+
+  <!-- ==================== 6. 22+ FLEET VEHICLES ==================== -->
+  <section id="fleet" class="bg-navy-950 text-white py-16 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="fleetBadge">22+ Modern Vehicles</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold" data-i18n="fleetTitle">Choose Your Ideal Vehicle</h2>
+          <p class="text-slate-400 text-sm mt-1" data-i18n="fleetSub">Prices and images can be changed anytime from the Admin panel.</p>
+        </div>
+
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="fleetFilters">
+          <button onclick="filterFleet('all')" data-filter="all" class="fleet-tab active px-4 py-2 rounded-xl text-xs font-extrabold bg-gold-500 text-navy-950 whitespace-nowrap cursor-pointer">All (22)</button>
+          <button onclick="filterFleet('sedan')" data-filter="sedan" class="fleet-tab px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 text-white hover:bg-white/20 whitespace-nowrap cursor-pointer">Sedan (6)</button>
+          <button onclick="filterFleet('suv')" data-filter="suv" class="fleet-tab px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 text-white hover:bg-white/20 whitespace-nowrap cursor-pointer">VIP SUV (6)</button>
+          <button onclick="filterFleet('van')" data-filter="van" class="fleet-tab px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 text-white hover:bg-white/20 whitespace-nowrap cursor-pointer">Family Van (6)</button>
+          <button onclick="filterFleet('bus')" data-filter="bus" class="fleet-tab px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 text-white hover:bg-white/20 whitespace-nowrap cursor-pointer">Group Bus (4)</button>
+        </div>
+      </div>
+
+      <div id="fleetGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. ROUTES & PACKAGES ==================== -->
+  <section id="routes" class="max-w-7xl mx-auto px-4 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block px-3 py-1 rounded-full bg-navy-900/10 text-navy-900 text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="routeBadge">Transparent Pricing</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900" data-i18n="routeTitle">Popular Umrah Routes & Fares</h2>
+    </div>
+    <div id="routesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </section>
+
+  <section id="packages" class="bg-slate-100 py-14 px-4 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-600 text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="pkgBadge">All-In-One Pilgrim Bundles</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900" data-i18n="pkgTitle">Complete Umrah Transport Packages</h2>
+      </div>
+      <div id="packagesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FAQ ==================== -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 py-14">
+    <div class="text-center mb-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900" data-i18n="faqTitle">Frequently Asked Questions</h2>
+    </div>
+    <div id="faqList" class="space-y-3"></div>
+  </section>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="bg-navy-950 text-slate-300 pt-12 pb-24 md:pb-12 px-4 border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
+      <span>© 2026 WAFA Umrah Taxi. WhatsApp: +92 307 6843990</span>
+      <div class="flex items-center gap-4">
+        <button onclick="openAdminGate()" class="text-gold-400 hover:underline font-bold cursor-pointer">Open Admin Panel</button>
+        <span>English & العربية</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MOBILE APP BOTTOM DOCK ==================== -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-50 glass-dark border-t border-white/15 px-2 py-2 flex items-center justify-around text-[11px] font-bold text-slate-300">
+    <a href="#home" class="flex flex-col items-center gap-0.5 text-gold-400">
+      <i data-lucide="home" class="w-5 h-5"></i>
+      <span data-i18n="navHome">Home</span>
+    </a>
+    <a href="#services" class="flex flex-col items-center gap-0.5 hover:text-gold-400">
+      <i data-lucide="sparkles" class="w-5 h-5"></i>
+      <span data-i18n="appServices">Services</span>
+    </a>
+    <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, I want to book a ride now.')" class="flex flex-col items-center justify-center -mt-6 w-14 h-14 rounded-full bg-gradient-to-tr from-gold-600 to-gold-400 text-navy-950 shadow-lg shadow-gold-500/40 border-4 border-navy-950 cursor-pointer">
+      <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </button>
+    <a href="#fleet" class="flex flex-col items-center gap-0.5 hover:text-gold-400">
+      <i data-lucide="car" class="w-5 h-5"></i>
+      <span data-i18n="appFleet">22+ Cars</span>
+    </a>
+    <button onclick="openAdminGate()" class="flex flex-col items-center gap-0.5 text-gold-400 cursor-pointer">
+      <i data-lucide="shield" class="w-5 h-5"></i>
+      <span>Admin</span>
+    </button>
+  </nav>
+
+  <!-- ==================== DESKTOP FLOATING WHATSAPP BUTTON ==================== -->
+  <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, I want to book now.')" class="hidden md:flex fixed bottom-6 right-6 z-50 items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm px-5 py-3.5 rounded-full shadow-2xl transition hover:scale-105 cursor-pointer">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span>Book Now (+92 307 6843990)</span>
+  </button>
+
+  <!-- ==================== BUILT-IN ADMIN PANEL MODAL ==================== -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/85 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-4xl w-full p-6 shadow-2xl border border-slate-200 relative my-8">
+      <button onclick="closeAdminModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-700 cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Admin PIN Gate -->
+      <div id="adminLoginBox" class="max-w-sm mx-auto py-6 text-center space-y-4">
+        <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center mx-auto">
+          <i data-lucide="lock" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-extrabold text-navy-900">Admin Panel Access</h3>
+        <p class="text-xs text-slate-500">Enter Admin PIN to edit vehicle prices & images (Default PIN: <strong class="text-navy-900">1234</strong>)</p>
+        <input type="password" id="adminPinInput" placeholder="Enter PIN (1234)" class="w-full px-4 py-2.5 rounded-xl bg-slate-100 border border-slate-300 text-center font-extrabold tracking-widest" />
+        <button onclick="verifyAdminPin()" class="w-full py-3 rounded-xl bg-navy-900 hover:bg-gold-500 text-white hover:text-navy-950 font-extrabold text-sm transition cursor-pointer">
+          Unlock Admin
+        </button>
+      </div>
+
+      <!-- Admin Editor Dashboard -->
+      <div id="adminDashboard" class="hidden space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4">
+          <div>
+            <span class="text-xs font-extrabold text-gold-600 uppercase">WAFA Umrah Taxi CMS</span>
+            <h3 class="text-xl font-extrabold text-navy-900">Edit Prices, Hero & Vehicle Images</h3>
+          </div>
+          <button onclick="resetAdminDefaults()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-extrabold cursor-pointer">
+            Reset Default Prices & Images
+          </button>
+        </div>
+
+        <!-- Hero & WhatsApp Settings -->
+        <div class="grid sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">WhatsApp Number (Country Code + Number)</label>
+            <input type="text" id="adminWaInput" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm font-bold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Hero Banner Image URL (Slide 1)</label>
+            <input type="text" id="adminHeroImgInput" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm font-semibold" />
+          </div>
+        </div>
+
+        <!-- Fleet Price & Image Editor -->
+        <div>
+          <h4 class="font-extrabold text-sm text-navy-900 mb-3">Vehicles Price & Image Editor (22 Cars)</h4>
+          <div id="adminFleetList" class="max-h-80 overflow-y-auto space-y-2.5 pr-1"></div>
+        </div>
+
+        <div class="flex justify-end gap-3 pt-2">
+          <button onclick="closeAdminModal()" class="px-4 py-2.5 rounded-xl bg-slate-200 text-slate-800 text-xs font-extrabold cursor-pointer">Close</button>
+          <button onclick="saveAdminChanges()" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold shadow cursor-pointer">
+            Save & Apply Changes
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    const DEFAULT_WHATSAPP = "923076843990";
+    const ADMIN_PIN = "1234";
+    const STORAGE_KEY = "wafa_umrah_taxi_v1";
+
+    let currentLang = "en";
+
+    const i18n = {
+      en: {
+        topBadge: "24/7 Haramain & Airport Dispatch",
+        topCoverage: "Makkah • Madinah • Jeddah • Taif",
+        brandName: "WAFA UMRAH TAXI",
+        brandTagline: "VIP Haramain Transport",
+        navHome: "Home",
+        navServices: "3D Services",
+        navFleet: "22+ Fleet",
+        navRoutes: "Routes & Fares",
+        navPackages: "Packages",
+        navFaq: "FAQ",
+        bookNowBtn: "Book Now",
+        heroBadge: "Official Licensed Umrah & VIP Taxi Service",
+        heroTitle1: "Peaceful & Luxury",
+        heroTitle2: "Umrah Taxi Across Saudi Arabia",
+        heroDesc: "Door-to-door transport between Jeddah Airport, Makkah, Madinah, and Ziyarat sites. 22+ modern vehicles with live price & photo updates via built-in Admin.",
+        exploreFleetBtn: "Explore 22+ Cars",
+        whatsappBtn: "WhatsApp (+92 307 6843990)",
+        bookingSub: "Instant Reservation",
+        bookingTitle: "Book Your Umrah Ride",
+        lblPickup: "Pickup Location",
+        lblDropoff: "Drop-off Destination",
+        lblVehicle: "Select Vehicle (22+ Available)",
+        lblDate: "Pickup Date",
+        lblPassengers: "Passengers",
+        submitBookingBtn: "Book Now on WhatsApp",
+        stat1Title: "24/7 Punctual",
+        stat1Sub: "Flight tracking included",
+        stat2Title: "Editable Rates",
+        stat2Sub: "Update anytime in Admin",
+        stat3Title: "22+ Vehicles",
+        stat3Sub: "2024–2026 Models",
+        stat4Title: "Arabic & English",
+        stat4Sub: "Full RTL & LTR UI",
+        srvBadge: "Premium Pilgrimage Transport",
+        srvTitle: "Our 3D Umrah & Chauffeur Services",
+        srvSubtitle: "Hover or tap any 3D card and click Book Now to message +92 307 6843990 directly.",
+        fleetBadge: "22+ Modern Vehicles",
+        fleetTitle: "Choose Your Ideal Vehicle",
+        fleetSub: "Prices and images can be changed anytime from the Admin panel.",
+        routeBadge: "Transparent Pricing",
+        routeTitle: "Popular Umrah Routes & Fares",
+        pkgBadge: "All-In-One Pilgrim Bundles",
+        pkgTitle: "Complete Umrah Transport Packages",
+        faqTitle: "Frequently Asked Questions",
+        appServices: "Services",
+        appFleet: "22+ Cars"
+      },
+      ar: {
+        topBadge: "خدمة توصيل الحرمين والمطارات ٢٤/٧",
+        topCoverage: "مكة المكرمة • المدينة المنورة • جدة • الطائف",
+        brandName: "وافا تاكسي العمرة",
+        brandTagline: "نقل المعتمرين وكبار الشخصيات",
+        navHome: "الرئيسية",
+        navServices: "خدماتنا 3D",
+        navFleet: "الأسطول (+٢٢)",
+        navRoutes: "المسارات والأسعار",
+        navPackages: "الباقات",
+        navFaq: "الأسئلة الشائعة",
+        bookNowBtn: "احجز الآن",
+        heroBadge: "خدمة تاكسي عمرة مرخصة ومعتمدة في السعودية",
+        heroTitle1: "رحلة عمرة مريحة وآمنة",
+        heroTitle2: "بأحدث السيارات الفاخرة في المملكة",
+        heroDesc: "نقل من الباب إلى الباب بين مطار جدة ومكة والمدينة والمزارات مع أكثر من ٢٢ سيارة وإمكانية تعديل الأسعار والصور مباشرة من لوحة الإدارة.",
+        exploreFleetBtn: "تصفح +٢٢ سيارة",
+        whatsappBtn: "واتساب (+92 307 6843990)",
+        bookingSub: "حجز فوري ومباشر",
+        bookingTitle: "احجز رحلتك الآن",
+        lblPickup: "موقع الانطلاق",
+        lblDropoff: "وجهة الوصول",
+        lblVehicle: "اختر السيارة (+٢٢ سيارة متوفرة)",
+        lblDate: "تاريخ الرحلة",
+        lblPassengers: "عدد الركاب",
+        submitBookingBtn: "احجز الآن عبر واتساب",
+        stat1Title: "التزام بالمواعيد ٢٤/٧",
+        stat1Sub: "متابعة رحلات الطيران",
+        stat2Title: "أسعار قابلة للتعديل",
+        stat2Sub: "تحديث فوري من الإدارة",
+        stat3Title: "+٢٢ سيارة حديثة",
+        stat3Sub: "موديلات ٢٠٢٤ - ٢٠٢٦",
+        stat4Title: "عربي وإنجليزي",
+        stat4Sub: "دعم كامل للغة العربية",
+        srvBadge: "خدمات نقل المعتمرين",
+        srvTitle: "خدماتنا المميزة بتصميم ثلاثي الأبعاد",
+        srvSubtitle: "اختر الخدمة واضغط احجز الآن للتواصل المباشر عبر واتساب.",
+        fleetBadge: "أسطول يضم أكثر من ٢٢ سيارة",
+        fleetTitle: "اختر السيارة المناسبة لعائلتك",
+        fleetSub: "يمكن تغيير الأسعار والصور في أي وقت من لوحة التحكم Admin.",
+        routeBadge: "أسعار واضحة وثابتة",
+        routeTitle: "أشهر مسارات العمرة والأسعار",
+        pkgBadge: "باقات العمرة المتكاملة",
+        pkgTitle: "باقات التوصيل الشاملة للمعتمرين",
+        faqTitle: "الأسئلة الشائعة",
+        appServices: "الخدمات",
+        appFleet: "+٢٢ سيارة"
+      }
+    };
+
+    const defaultFleet = [
+      { id: 1, cat: "sedan", nameEn: "Toyota Camry 2025", nameAr: "تويوتا كامري ٢٠٢٥", pax: 4, bags: 3, price: "200 SAR", img: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=600&q=80", tag: "Best Value" },
+      { id: 2, cat: "sedan", nameEn: "Hyundai Sonata 2025", nameAr: "هيونداي سوناتا ٢٠٢٥", pax: 4, bags: 3, price: "200 SAR", img: "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=600&q=80", tag: "Comfort" },
+      { id: 3, cat: "sedan", nameEn: "Toyota Corolla 2024", nameAr: "تويوتا كورولا ٢٠٢٤", pax: 3, bags: 2, price: "180 SAR", img: "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=600&q=80", tag: "Economy" },
+      { id: 4, cat: "sedan", nameEn: "Hyundai Elantra 2025", nameAr: "هيونداي إلنترا ٢٠٢٥", pax: 3, bags: 2, price: "180 SAR", img: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80", tag: "Economy" },
+      { id: 5, cat: "sedan", nameEn: "Lexus ES 350 VIP", nameAr: "لكزس ES 350 فاخرة", pax: 4, bags: 3, price: "350 SAR", img: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80", tag: "Executive" },
+      { id: 6, cat: "sedan", nameEn: "Ford Taurus 2025", nameAr: "فورد تورس ٢٠٢٥", pax: 4, bags: 3, price: "230 SAR", img: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80", tag: "Spacious" },
+
+      { id: 7, cat: "suv", nameEn: "GMC Yukon XL 2025", nameAr: "جمس يوكن XL ٢٠٢٥", pax: 7, bags: 6, price: "450 SAR", img: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80", tag: "VIP Popular" },
+      { id: 8, cat: "suv", nameEn: "Chevrolet Tahoe 2025", nameAr: "شيفروليه تاهو ٢٠٢٥", pax: 7, bags: 6, price: "450 SAR", img: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80", tag: "VIP Family" },
+      { id: 9, cat: "suv", nameEn: "Cadillac Escalade VIP", nameAr: "كاديلاك إسكاليد VIP", pax: 7, bags: 6, price: "650 SAR", img: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80", tag: "Royal VIP" },
+      { id: 10, cat: "suv", nameEn: "Toyota Land Cruiser 2025", nameAr: "تويوتا لاندكروزر ٢٠٢٥", pax: 7, bags: 5, price: "500 SAR", img: "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?auto=format&fit=crop&w=600&q=80", tag: "Luxury 4x4" },
+      { id: 11, cat: "suv", nameEn: "Toyota Fortuner 2024", nameAr: "تويوتا فورتشنر ٢٠٢٤", pax: 6, bags: 4, price: "320 SAR", img: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80", tag: "Family SUV" },
+      { id: 12, cat: "suv", nameEn: "Ford Expedition Max", nameAr: "فورد إكسبيديشن ماكس", pax: 7, bags: 6, price: "440 SAR", img: "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=600&q=80", tag: "XL Comfort" },
+
+      { id: 13, cat: "van", nameEn: "Hyundai Staria 2025", nameAr: "هيونداي ستاريا ٢٠٢٥", pax: 7, bags: 7, price: "300 SAR", img: "https://images.unsplash.com/photo-1632245889029-e406faaa34cd?auto=format&fit=crop&w=600&q=80", tag: "Most Booked" },
+      { id: 14, cat: "van", nameEn: "Hyundai H1 Family Van", nameAr: "هيونداي H1 عائلي", pax: 8, bags: 7, price: "280 SAR", img: "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=600&q=80", tag: "Spacious" },
+      { id: 15, cat: "van", nameEn: "Toyota HiAce High-Roof", nameAr: "تويوتا هايس سقف عالي", pax: 11, bags: 10, price: "350 SAR", img: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=600&q=80", tag: "11 Seater" },
+      { id: 16, cat: "van", nameEn: "Toyota Innova 2025", nameAr: "تويوتا إنوفا ٢٠٢٥", pax: 6, bags: 4, price: "250 SAR", img: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=600&q=80", tag: "Mid Family" },
+      { id: 17, cat: "van", nameEn: "Kia Carnival VIP Van", nameAr: "كيا كرنفال VIP", pax: 7, bags: 5, price: "340 SAR", img: "https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=600&q=80", tag: "Luxury Van" },
+      { id: 18, cat: "van", nameEn: "Mercedes V-Class VIP", nameAr: "مرسيدس في كلاس VIP", pax: 7, bags: 6, price: "750 SAR", img: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80", tag: "Executive Van" },
+
+      { id: 19, cat: "bus", nameEn: "Toyota Coaster 22-Seater", nameAr: "تويوتا كوستر ٢٢ راكب", pax: 22, bags: 20, price: "650 SAR", img: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=600&q=80", tag: "22 Seater" },
+      { id: 20, cat: "bus", nameEn: "Mercedes Sprinter 18-Seater", nameAr: "مرسيدس سبرنتر ١٨ راكب", pax: 18, bags: 16, price: "700 SAR", img: "https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=600&q=80", tag: "VIP Minibus" },
+      { id: 21, cat: "bus", nameEn: "Luxury Coach 35-Seater", nameAr: "حافلة سياحية ٣٥ راكب", pax: 35, bags: 35, price: "950 SAR", img: "https://images.unsplash.com/photo-1570125909517-53cb21c89ff2?auto=format&fit=crop&w=600&q=80", tag: "Umrah Group" },
+      { id: 22, cat: "bus", nameEn: "VIP Pilgrims Bus 50-Seater", nameAr: "باص معتمرين ٥٠ راكب", pax: 50, bags: 50, price: "1200 SAR", img: "https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&w=600&q=80", tag: "50 Seater" }
+    ];
+
+    const servicesData = [
+      { icon: "plane-landing", badgeEn: "Airport Pickup", badgeAr: "استقبال بالمطار", titleEn: "Jeddah Airport to Makkah", titleAr: "مطار جدة إلى مكة", descEn: "Flight-monitored pickup from KAIA directly to your Makkah hotel.", descAr: "استقبال مباشر من مطار جدة إلى فندقك في مكة.", price: "200 SAR" },
+      { icon: "route", badgeEn: "Intercity VIP", badgeAr: "بين المدن", titleEn: "Makkah to Madinah Transfer", titleAr: "توصيل مكة إلى المدينة", descEn: "Comfortable highway transfer with optional Miqat stop.", descAr: "رحلة مريحة بين مكة والمدينة مع إمكانية التوقف في الميقات.", price: "450 SAR" },
+      { icon: "compass", badgeEn: "Guided Ziyarat", badgeAr: "مزارات مكة", titleEn: "Makkah Ziyarat Tour", titleAr: "جولة مزارات مكة", descEn: "Visit Jabal al-Noor, Arafat, Mina, and Muzdalifah.", descAr: "زيارة جبل النور، عرفات، منى، ومزدلفة.", price: "250 SAR" },
+      { icon: "landmark", badgeEn: "Sacred Landmarks", badgeAr: "مزارات المدينة", titleEn: "Madinah Ziyarat Tour", titleAr: "جولة مزارات المدينة", descEn: "Visit Masjid Quba, Mount Uhud, and Qiblatayn.", descAr: "زيارة مسجد قباء، جبل أحد، ومسجد القبلتين.", price: "220 SAR" },
+      { icon: "train", badgeEn: "Station Taxi", badgeAr: "محطة القطار", titleEn: "Haramain Train Station", titleAr: "محطة قطار الحرمين", descEn: "Fast pickup & drop-off at Makkah, Madinah, or Jeddah stations.", descAr: "توصيل سريع إلى محطات قطار الحرمين.", price: "120 SAR" },
+      { icon: "crown", badgeEn: "Group & VIP", badgeAr: "كبار الشخصيات", titleEn: "VIP SUV & Pilgrim Buses", titleAr: "سيارات VIP وحافلات", descEn: "GMC Yukon, Staria, and 22–50 seater buses for groups.", descAr: "جمس يوكن، ستاريا، وحافلات للمجموعات.", price: "Custom" }
+    ];
+
+    const routesData = [
+      { fromEn: "Jeddah Airport (KAIA)", toEn: "Makkah Hotel", fromAr: "مطار جدة", toAr: "فندق مكة", time: "75 Mins", sedan: "200 SAR", gmc: "450 SAR" },
+      { fromEn: "Makkah Hotel", toEn: "Madinah Hotel", fromAr: "فندق مكة", toAr: "فندق المدينة", time: "4.5 Hrs", sedan: "450 SAR", gmc: "800 SAR" },
+      { fromEn: "Madinah Hotel", toEn: "Madinah Airport", fromAr: "فندق المدينة", toAr: "مطار المدينة", time: "30 Mins", sedan: "150 SAR", gmc: "300 SAR" }
+    ];
+
+    const packagesData = [
+      { titleEn: "Essential Umrah Transfer", titleAr: "باقة العمرة الأساسية", price: "850 SAR", featsEn: ["Jeddah Airport → Makkah", "Makkah Ziyarat", "Makkah → Madinah", "Madinah → Airport"], featsAr: ["مطار جدة ← مكة", "مزارات مكة", "مكة ← المدينة", "المدينة ← المطار"], featured: false },
+      { titleEn: "Complete Family VIP Bundle", titleAr: "باقة العائلة VIP المتكاملة", price: "1,450 SAR", featsEn: ["VIP Airport Meet & Greet", "Makkah & Madinah Ziyarat", "Intercity Highway Ride", "24/7 WhatsApp Support"], featsAr: ["استقبال VIP بالمطار", "مزارات مكة والمدينة", "نقل بين المدن", "دعم واتساب ٢٤/٧"], featured: true },
+      { titleEn: "Ziyarat & Station Combo", titleAr: "باقة المزارات والمحطات", price: "590 SAR", featsEn: ["Train Station Transfers", "Makkah Historical Sites", "Madinah Sacred Sites", "Flexible Timing"], featsAr: ["توصيل محطة القطار", "مزارات مكة", "مزارات المدينة", "مرونة في المواعيد"], featured: false }
+    ];
+
+    const faqData = [
+      { qEn: "How does Book Now work?", aEn: "Every Book Now button opens WhatsApp directly with +92 307 6843990 with your selected ride details.", qAr: "كيف يعمل زر احجز الآن؟", aAr: "يفتح زر الحجز واتساب مباشرة على الرقم +92 307 6843990 مع تفاصيل رحلتك." },
+      { qEn: "Can I change prices and vehicle photos myself?", aEn: "Yes! Click Admin in the top bar, enter PIN 1234, update any price or image URL, and save.", aAr: "هل يمكنني تغيير الأسعار والصور بنفسي؟", aAr: "نعم، اضغط على Admin وأدخل الرمز 1234 لتعديل الأسعار والصور فوراً." }
+    ];
+
+    // Load or initialize saved state
+    function loadState() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try {
+          return JSON.parse(saved);
+        } catch (e) {}
+      }
+      return {
+        whatsapp: DEFAULT_WHATSAPP,
+        heroImg0: "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1920&q=85",
+        fleet: JSON.parse(JSON.stringify(defaultFleet))
+      };
+    }
+
+    let appState = loadState();
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+    }
+
+    function sendQuickWhatsApp(message) {
+      const cleanNum = (appState.whatsapp || DEFAULT_WHATSAPP).replace(/[^\d]/g, "");
+      const url = `https://wa.me/${cleanNum}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    function renderAll() {
+      document.getElementById("heroImg0").src = appState.heroImg0;
+      renderServices();
+      renderFleet("all");
+      populateHeroVehicleSelect();
+      renderRoutes();
+      renderPackages();
+      renderFAQ();
+      applyLanguageText();
+      lucide.createIcons();
+    }
+
+    function renderServices() {
+      const grid = document.getElementById("servicesGrid");
+      grid.innerHTML = servicesData.map(srv => {
+        const title = currentLang === "ar" ? srv.titleAr : srv.titleEn;
+        const desc = currentLang === "ar" ? srv.descAr : srv.descEn;
+        const badge = currentLang === "ar" ? srv.badgeAr : srv.badgeEn;
+        const btnText = currentLang === "ar" ? "احجز الآن" : "Book Now";
+
+        return `
+          <div onmousemove="handle3DTilt(event, this)" onmouseleave="reset3DTilt(this)"
+               class="card-3d relative bg-white rounded-3xl p-6 border border-slate-200 shadow-md flex flex-col justify-between group">
+            <div class="card-3d-inner">
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-700 text-gold-400 flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                  <i data-lucide="${srv.icon}" class="w-7 h-7"></i>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-600 text-xs font-extrabold">${badge}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-navy-900 mb-2">${title}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">${desc}</p>
+            </div>
+            <div class="card-3d-inner pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="font-extrabold text-navy-900 text-base">${srv.price}</span>
+              <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, Book Now: ${srv.titleEn} (${srv.price})')"
+                      class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs transition flex items-center gap-1.5 cursor-pointer">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span>${btnText}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function handle3DTilt(e, card) {
+      const rect = card.getBoundingClientRect();
+      const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -7;
+      const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 7;
+      card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+    }
+
+    function reset3DTilt(card) {
+      card.style.transform = `rotateX(0deg) rotateY(0deg) scale(1)`;
+    }
+
+    function renderFleet(category) {
+      const grid = document.getElementById("fleetGrid");
+      const filtered = category === "all" ? appState.fleet : appState.fleet.filter(v => v.cat === category);
+
+      grid.innerHTML = filtered.map(car => {
+        const name = currentLang === "ar" ? car.nameAr : car.nameEn;
+        const btnLabel = currentLang === "ar" ? "احجز الآن" : "Book Now";
+
+        return `
+          <div class="bg-navy-900 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/60 transition group flex flex-col justify-between shadow-lg">
+            <div>
+              <div class="relative h-40 overflow-hidden bg-slate-800">
+                <img src="${car.img}" alt="${name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy-950/85 text-gold-400 text-[11px] font-extrabold border border-gold-500/30">${car.tag}</span>
+                <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-lg bg-black/70 text-white text-[10px] font-bold">#${car.id}</span>
+              </div>
+              <div class="p-4">
+                <h3 class="font-extrabold text-base text-white">${name}</h3>
+                <div class="flex items-center gap-3 mt-2 text-xs text-slate-300">
+                  <span class="inline-flex items-center gap-1 bg-white/5 px-2.5 py-1 rounded-lg">
+                    <i data-lucide="users" class="w-3.5 h-3.5 text-gold-400"></i> ${car.pax} Pax
+                  </span>
+                  <span class="inline-flex items-center gap-1 bg-white/5 px-2.5 py-1 rounded-lg">
+                    <i data-lucide="briefcase" class="w-3.5 h-3.5 text-gold-400"></i> ${car.bags} Bags
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="px-4 pb-4 pt-2 flex items-center justify-between border-t border-white/10">
+              <span class="text-sm font-extrabold text-gold-400">${car.price}</span>
+              <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, Book Now Vehicle: ${car.nameEn} - ${car.price}')"
+                      class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs transition cursor-pointer">
+                ${btnLabel}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+      lucide.createIcons();
+    }
+
+    function filterFleet(cat) {
+      document.querySelectorAll(".fleet-tab").forEach(btn => {
+        btn.className = btn.dataset.filter === cat
+          ? "fleet-tab active px-4 py-2 rounded-xl text-xs font-extrabold bg-gold-500 text-navy-950 whitespace-nowrap cursor-pointer"
+          : "fleet-tab px-4 py-2 rounded-xl text-xs font-extrabold bg-white/10 text-white hover:bg-white/20 whitespace-nowrap cursor-pointer";
+      });
+      renderFleet(cat);
+    }
+
+    function populateHeroVehicleSelect() {
+      const select = document.getElementById("heroVehicle");
+      select.innerHTML = appState.fleet.map(v => {
+        const name = currentLang === "ar" ? v.nameAr : v.nameEn;
+        return `<option value="${v.nameEn} (${v.price})">${name} - ${v.price}</option>`;
+      }).join("");
+    }
+
+    function renderRoutes() {
+      const grid = document.getElementById("routesGrid");
+      grid.innerHTML = routesData.map(r => {
+        const from = currentLang === "ar" ? r.fromAr : r.fromEn;
+        const to = currentLang === "ar" ? r.toAr : r.toEn;
+        return `
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm">
+            <div class="text-xs font-bold text-gold-600 mb-1">${r.time}</div>
+            <div class="font-extrabold text-navy-900 text-base mb-3">${from} → ${to}</div>
+            <div class="flex items-center justify-between text-xs mb-4 bg-slate-50 p-3 rounded-xl">
+              <span>Sedan: <strong>${r.sedan}</strong></span>
+              <span>GMC VIP: <strong>${r.gmc}</strong></span>
+            </div>
+            <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, Book Route: ${r.fromEn} to ${r.toEn}')"
+                    class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs transition cursor-pointer">
+              ${currentLang === "ar" ? "احجز الآن" : "Book Now"}
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderPackages() {
+      const grid = document.getElementById("packagesGrid");
+      grid.innerHTML = packagesData.map(pkg => {
+        const title = currentLang === "ar" ? pkg.titleAr : pkg.titleEn;
+        const feats = currentLang === "ar" ? pkg.featsAr : pkg.featsEn;
+        return `
+          <div class="rounded-3xl p-6 ${pkg.featured ? 'bg-navy-900 text-white ring-2 ring-gold-500 shadow-xl' : 'bg-white text-navy-900 border border-slate-200'} flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-extrabold mb-1">${title}</h3>
+              <div class="text-2xl font-extrabold text-gold-500 my-3">${pkg.price}</div>
+              <ul class="space-y-2 text-xs sm:text-sm ${pkg.featured ? 'text-slate-300' : 'text-slate-600'} mb-6">
+                ${feats.map(f => `<li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-500 shrink-0"></i> ${f}</li>`).join("")}
+              </ul>
+            </div>
+            <button onclick="sendQuickWhatsApp('Assalamu Alaikum WAFA Umrah Taxi, Book Package: ${pkg.titleEn} (${pkg.price})')"
+                    class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm transition cursor-pointer">
+              ${currentLang === "ar" ? "احجز الآن" : "Book Now"}
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderFAQ() {
+      const list = document.getElementById("faqList");
+      list.innerHTML = faqData.map(item => `
+        <details class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <summary class="font-extrabold text-sm text-navy-900 cursor-pointer">${currentLang === "ar" ? item.qAr : item.qEn}</summary>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 pt-2 border-t border-slate-100">${currentLang === "ar" ? item.aAr : item.aEn}</p>
+        </details>
+      `).join("");
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === "en" ? "ar" : "en";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.getElementById("topLangLabel").textContent = currentLang === "ar" ? "English" : "العربية";
+      document.getElementById("navLangLabel").textContent = currentLang === "ar" ? "EN" : "عربي";
+      renderAll();
+    }
+
+    function applyLanguageText() {
+      const dict = i18n[currentLang];
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".hero-slide");
+    const dots = document.querySelectorAll(".hero-dot");
+    function setHeroSlide(index) {
+      currentSlide = index;
+      slides.forEach((s, i) => s.classList.toggle("active", i === index));
+      dots.forEach((d, i) => {
+        d.className = i === index ? "hero-dot w-8 h-1.5 rounded-full bg-gold-500 transition-all cursor-pointer" : "hero-dot w-3 h-1.5 rounded-full bg-white/40 transition-all cursor-pointer";
+      });
+    }
+    setInterval(() => setHeroSlide((currentSlide + 1) % slides.length), 5000);
+
+    function handleHeroBooking(e) {
+      e.preventDefault();
+      const pickup = document.getElementById("heroPickup").value;
+      const dropoff = document.getElementById("heroDropoff").value;
+      const vehicle = document.getElementById("heroVehicle").value;
+      const date = document.getElementById("heroDate").value;
+      const pax = document.getElementById("heroPax").value;
+      const name = document.getElementById("heroName").value;
+      const phone = document.getElementById("heroPhone").value;
+
+      const msg = `Assalamu Alaikum WAFA Umrah Taxi,\n*New Ride Booking*\n• Name: ${name}\n• Phone: ${phone}\n• Pickup: ${pickup}\n• Drop-off: ${dropoff}\n• Vehicle: ${vehicle}\n• Date: ${date}\n• Passengers: ${pax}`;
+      sendQuickWhatsApp(msg);
+    }
+
+    // Admin Modal Logic
+    function openAdminGate() {
+      const modal = document.getElementById("adminModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.getElementById("adminLoginBox").classList.remove("hidden");
+      document.getElementById("adminDashboard").classList.add("hidden");
+    }
+
+    function closeAdminModal() {
+      const modal = document.getElementById("adminModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function verifyAdminPin() {
+      const pin = document.getElementById("adminPinInput").value.trim();
+      if (pin === ADMIN_PIN) {
+        document.getElementById("adminLoginBox").classList.add("hidden");
+        document.getElementById("adminDashboard").classList.remove("hidden");
+        populateAdminEditor();
+      } else {
+        alert("Wrong PIN! Default PIN is 1234");
+      }
+    }
+
+    function populateAdminEditor() {
+      document.getElementById("adminWaInput").value = appState.whatsapp;
+      document.getElementById("adminHeroImgInput").value = appState.heroImg0;
+
+      const list = document.getElementById("adminFleetList");
+      list.innerHTML = appState.fleet.map((car, idx) => `
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-xs">
+          <div class="sm:col-span-4 font-extrabold text-navy-900">#${car.id} ${car.nameEn}</div>
+          <div class="sm:col-span-3">
+            <input type="text" data-price-idx="${idx}" value="${car.price}" placeholder="Price" class="w-full px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 font-bold" />
+          </div>
+          <div class="sm:col-span-5">
+            <input type="text" data-img-idx="${idx}" value="${car.img}" placeholder="Image URL" class="w-full px-2.5 py-1.5 rounded-lg bg-white border border-slate-300" />
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function saveAdminChanges() {
+      appState.whatsapp = document.getElementById("adminWaInput").value.trim() || DEFAULT_WHATSAPP;
+      appState.heroImg0 = document.getElementById("adminHeroImgInput").value.trim() || appState.heroImg0;
+
+      document.querySelectorAll("[data-price-idx]").forEach(input => {
+        const idx = Number(input.getAttribute("data-price-idx"));
+        appState.fleet[idx].price = input.value.trim();
+      });
+
+      document.querySelectorAll("[data-img-idx]").forEach(input => {
+        const idx = Number(input.getAttribute("data-img-idx"));
+        appState.fleet[idx].img = input.value.trim();
+      });
+
+      saveState();
+      renderAll();
+      closeAdminModal();
+      alert("Changes saved successfully!");
+    }
+
+    function resetAdminDefaults() {
+      localStorage.removeItem(STORAGE_KEY);
+      appState = loadState();
+      renderAll();
+      populateAdminEditor();
+      alert("Default prices & images restored.");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("heroDate").value = new Date().toISOString().split("T")[0];
+      renderAll();
+    });
+  </script>
+</body>
+</html>

@@ -24,7 +24,7 @@
 - `dist/_headers` exists but firebase.json `ignore` excludes it; headers live in firebase.json only.
 
 **Design tokens (from `dist/assets/css/styles.css` :root, line 14):**
-`--bg:#050d20 --bg-2:#08152e --bg-3:#0c1c3d --line:rgba(148,169,255,.16) --line-2:rgba(148,169,255,.3) --txt:#eaf0ff --txt-2:#aab8e6 --txt-3:#7382ad --cy:#f4c430 (gold) --vi:#2f6bff --mg:#ff4d5e --gr:#25d366 --am:#ffd166 --grad:linear-gradient(115deg,#ffd75e,#f4c430 45%,#5aa2ff) --r-lg:26px --r-md:18px --r-sm:12px --nav-h:74px --maxw:1200px` Font stack `--ff:"Segoe UI Variable Display","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,system-ui,sans-serif` (already system fonts; Urdu: Noto Nastaliq via styles.css). Brand: "WAFA Smart Tech", WhatsApp +92 324 6627054, email info@wafasmart.tech, canonical base `https://wafasmart.tech`, pages use `.html` extensions and `?`-free URLs.
+`--bg:#050d20 --bg-2:#08152e --bg-3:#0c1c3d --line:rgba(148,169,255,.16) --line-2:rgba(148,169,255,.3) --txt:#eaf0ff --txt-2:#aab8e6 --txt-3:#7382ad --cy:#f4c430 (gold) --vi:#2f6bff --mg:#ff4d5e --gr:#25d366 --am:#ffd166 --grad:linear-gradient(115deg,#ffd75e,#f4c430 45%,#5aa2ff) --r-lg:26px --r-md:18px --r-sm:12px --nav-h:74px --maxw:1200px` Font stack `--ff:"Segoe UI Variable Display","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,system-ui,sans-serif` (already system fonts; Urdu: Noto Nastaliq via styles.css). Brand: "WAFA Smart Tech", WhatsApp +92 324 6627054, email devcommunitypk@gmail.com, canonical base `https://wafasmart.tech`, pages use `.html` extensions and `?`-free URLs.
 
 **Weights (gzipped):** styles.css 15.0 KB, main.js ~6 KB. Budget for tools pages is comfortable.
 

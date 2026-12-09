@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>TAF Electronics Store | Solar Inverters, Lithium Batteries & Protection Gear</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif'],
+          },
+          colors: {
+            app: {
+              bg: '#F8FAFC',
+              card: '#FFFFFF',
+              dark: '#0F172A',
+              slate: '#1E293B',
+              sky: '#0284C7',
+              amber: '#F59E0B',
+              emerald: '#10B981'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+      padding-bottom: 78px; /* Space for fixed mobile app bottom tab bar */
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* Hide scrollbar for horizontal app chips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Native App Glass Header */
+    .app-header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+    }
+
+    /* Native App Bottom Navigation Bar */
+    .app-bottom-nav {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid #E2E8F0;
+      padding-bottom: env(safe-area-inset-bottom, 6px);
+    }
+
+    /* 3D Animated Product Cards */
+    .card-3d-wrapper {
+      perspective: 1100px;
+    }
+
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+      position: relative;
+      will-change: transform;
+      background: #FFFFFF;
+    }
+
+    .card-3d:hover {
+      border-color: rgba(2, 132, 199, 0.45);
+      box-shadow: 0 20px 38px -12px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(2, 132, 199, 0.12);
+    }
+
+    .card-3d-glare {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255, 255, 255, 0.65), transparent 58%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      z-index: 20;
+    }
+
+    .card-3d:hover .card-3d-glare {
+      opacity: 1;
+    }
+
+    .card-3d-img-box {
+      transform: translateZ(18px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-3d:hover .card-3d-img-box img {
+      transform: scale(1.07);
+    }
+
+    /* Slide-up Mobile Bottom Sheet Animation */
+    @keyframes slideUpSheet {
+      from {
+        transform: translateY(100%);
+        opacity: 0.5;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeScaleModal {
+      from {
+        transform: scale(0.96);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .sheet-animate {
+      animation: slideUpSheet 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (min-width: 640px) {
+      .sheet-animate {
+        animation: fadeScaleModal 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/20 selection:text-sky-900">
+
+  <!-- ==================== 1. TOP APP ANNOUNCEMENT STRIP & STICKY APP HEADER ==================== -->
+  <div class="bg-slate-900 text-white text-[11px] sm:text-xs py-1.5 px-3 text-center font-medium">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2">
+      <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+      <span>Nationwide Safe Cargo & COD • 100% Genuine Tier-1 Solar Gear</span>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 app-header">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-15 py-2.5 gap-2.5">
+        <!-- Brand App Icon + Name -->
+        <a href="#home" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-slate-900 via-sky-900 to-sky-600 flex items-center justify-center shadow-md shadow-sky-900/15 border border-sky-400/20">
+            <span class="font-display font-extrabold text-sm text-amber-400 tracking-tighter">TAF</span>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-base sm:text-lg text-slate-900 block leading-none">
+              TAF <span class="text-sky-600">Electronics</span>
+            </span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mt-0.5">Solar Store App</span>
+          </div>
+        </a>
+
+        <!-- App-Style Live Search Input (Desktop & Tablet) -->
+        <div class="hidden md:flex flex-1 max-w-md mx-4 relative">
+          <input id="desktopSearchInput" type="search" oninput="handleSearch(this.value)"
+            placeholder="Search inverter, lithium battery, DB box, breaker..."
+            class="w-full pl-10 pr-4 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200/70 focus:bg-white border border-slate-200 focus:border-sky-500 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none transition-all" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+          </svg>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-xs xl:text-sm font-semibold text-slate-600">
+          <a href="#home" class="hover:text-sky-600 transition-colors">Home</a>
+          <a href="#products" class="hover:text-sky-600 transition-colors">Catalog (12)</a>
+          <a href="#calculator" class="hover:text-sky-600 transition-colors">Load Calc</a>
+          <a href="#why-us" class="hover:text-sky-600 transition-colors">Why Us</a>
+          <a href="#reviews" class="hover:text-sky-600 transition-colors">Reviews</a>
+          <a href="#contact" class="hover:text-sky-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right App Actions -->
+        <div class="flex items-center gap-2">
+          <!-- Mobile Search Toggle Button -->
+          <button type="button" onclick="toggleMobileSearch()" aria-label="Search Products"
+            class="md:hidden w-10 h-10 rounded-2xl bg-slate-100 active:bg-slate-200 text-slate-700 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+            </svg>
+          </button>
+
+          <!-- Express Order / Cart Counter Pill -->
+          <button type="button" onclick="openCheckoutModal(0)"
+            class="h-10 px-3 sm:px-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-white text-xs font-bold flex items-center gap-2 shadow-sm transition-all">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden sm:inline">Checkout</span>
+            <span id="headerOrderCount" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1 text-[11px] font-extrabold rounded-full bg-amber-400 text-slate-950">0</span>
+          </button>
+
+          <!-- Direct WhatsApp Icon Pill -->
+          <a href="https://wa.me/923246627054?text=Assalam-o-Alaikum%20TAF%20Electronics%20Store!%20I%20need%20help%20choosing%20solar%20items." target="_blank" rel="noopener"
+            class="h-10 px-3 sm:px-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm shadow-emerald-500/20 transition-all">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span class="hidden sm:inline">WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Expandable Mobile Search Bar -->
+      <div id="mobileSearchBar" class="hidden md:hidden pb-3">
+        <div class="relative">
+          <input id="mobileSearchInput" type="search" oninput="handleSearch(this.value)"
+            placeholder="Search 12 solar products..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-slate-100 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm text-slate-900 focus:outline-none" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. APP HERO BANNER CARD ==================== -->
+  <section id="home" class="pt-4 pb-6 sm:pt-8 sm:pb-12">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="relative rounded-[28px] sm:rounded-[36px] bg-gradient-to-br from-slate-950 via-slate-900 to-sky-950 text-white p-6 sm:p-10 lg:p-12 overflow-hidden shadow-xl shadow-slate-900/15">
+        <!-- Ambient Glow -->
+        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-sky-500/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-amber-500/15 blur-3xl pointer-events-none"></div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-7 space-y-4 sm:space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs font-bold">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Official Solar & Backup Power Store
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-[1.12] tracking-tight">
+              Hybrid Inverters, Lithium Batteries &
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-amber-300">Solar Protection</span>
+            </h1>
+
+            <p class="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed">
+              Order genuine IP65 Hybrid Inverters, LiFePO4 Battery Banks, Pre-Wired Protection DB Boxes, and DC Breakers with instant Checkout or direct WhatsApp ordering.
+            </p>
+
+            <!-- App Action Pills -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#products"
+                class="flex-1 sm:flex-initial min-h-[46px] px-6 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 active:scale-95 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-amber-400/20 transition-all">
+                <span>Browse 12 Products</span>
+                <span>↓</span>
+              </a>
+
+              <a href="https://wa.me/923246627054?text=Assalam-o-Alaikum%20TAF%20Electronics%20Store!%20Please%20share%20latest%20Solar%20System%20rates." target="_blank" rel="noopener"
+                class="flex-1 sm:flex-initial min-h-[46px] px-6 py-3 rounded-2xl bg-white/10 hover:bg-white/15 active:scale-95 border border-white/15 text-white font-bold text-sm flex items-center justify-center gap-2 transition-all">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>WhatsApp Desk</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Real Featured Photo Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-white/15 p-3.5 sm:p-4 shadow-2xl">
+              <div class="relative rounded-2xl overflow-hidden aspect-[16/10] bg-slate-800">
+                <img
+                  src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f172a/38bdf8?text=TAF+Solar+Power+Solutions';"
+                  alt="TAF Electronics Solar Panels and Inverter System"
+                  class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                <div class="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between">
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-500 text-slate-950 text-[10px] font-extrabold uppercase">Ready Stock</span>
+                    <p class="font-display font-bold text-white text-sm sm:text-base mt-1">Complete Home & Commercial Solar Kits</p>
+                  </div>
+                  <span class="text-amber-300 font-display font-extrabold text-sm sm:text-base">5-Yr Warranty</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. LIVE TRUST & DELIVERY METRICS STRIP ==================== -->
+  <section class="pb-4">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
+        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center font-bold text-base shrink-0">✓</div>
+          <div>
+            <p class="font-bold text-slate-900 text-xs sm:text-sm">100% Original</p>
+            <p class="text-[11px] text-slate-500">Serial Verified Gear</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-base shrink-0">⚡</div>
+          <div>
+            <p class="font-bold text-slate-900 text-xs sm:text-sm">Fast Dispatch</p>
+            <p class="text-[11px] text-slate-500">24–48h Nationwide</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-base shrink-0">₨</div>
+          <div>
+            <p class="font-bold text-slate-900 text-xs sm:text-sm">COD & IBFT</p>
+            <p class="text-[11px] text-slate-500">Flexible Payments</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-base shrink-0">★</div>
+          <div>
+            <p class="font-bold text-slate-900 text-xs sm:text-sm">4.9/5 Rating</p>
+            <p class="text-[11px] text-slate-500">12,000+ Happy Buyers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. STICKY APP HORIZONTAL CATEGORY CHIPS ==================== -->
+  <section id="categories" class="sticky top-[60px] z-30 bg-[#F8FAFC]/95 backdrop-blur-md border-y border-slate-200/80 py-2.5">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div id="categoryFilterBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar snap-x">
+        <button data-filter="all" class="filter-btn snap-start px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition-all whitespace-nowrap">
+          All Solar Gear (12)
+        </button>
+        <button data-filter="inverters" class="filter-btn snap-start px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-sky-400 transition-all whitespace-nowrap">
+          Hybrid Inverters
+        </button>
+        <button data-filter="batteries" class="filter-btn snap-start px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-sky-400 transition-all whitespace-nowrap">
+          Lithium Batteries
+        </button>
+        <button data-filter="protection" class="filter-btn snap-start px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-sky-400 transition-all whitespace-nowrap">
+          DB Boxes & Breakers
+        </button>
+        <button data-filter="accessories" class="filter-btn snap-start px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-sky-400 transition-all whitespace-nowrap">
+          Cables & Accessories
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. 12-PRODUCT 3D INTERACTIVE CATALOG GRID (REAL PHOTOS) ==================== -->
+  <section id="products" class="py-8 sm:py-14">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6 sm:mb-10">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-sky-600">TAF Direct Catalog</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+            Featured Solar & Power Products
+          </h2>
+        </div>
+        <p id="productCountLabel" class="text-xs sm:text-sm font-semibold text-slate-500">Showing 12 of 12 verified items</p>
+      </div>
+
+      <!-- 12 Product Cards Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
+        <!-- Populated dynamically with Real Images & Dual Buttons -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. INTERACTIVE SOLAR LOAD & BATTERY ESTIMATOR ==================== -->
+  <section id="calculator" class="py-10 sm:py-16 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-slate-900 text-white p-5 sm:p-9 shadow-xl">
+        <div class="grid lg:grid-cols-12 gap-7 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30">
+              Smart Load Estimator
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl">
+              Find Your Ideal <span class="text-sky-400">Inverter & Lithium Bank</span>
+            </h2>
+            <p class="text-slate-400 text-xs sm:text-sm">
+              Tap + or − to select appliances you want to run simultaneously:
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              <div class="p-3.5 rounded-2xl bg-slate-800/80 border border-slate-700/80 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-sm">Ceiling Fans (80W)</p>
+                  <p class="text-[11px] text-slate-400">Inverter / AC-DC</p>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" onclick="updateLoad('fans', -1)" class="w-9 h-9 rounded-xl bg-slate-700 active:scale-95 font-bold text-lg">−</button>
+                  <span id="count-fans" class="w-6 text-center font-extrabold text-sky-400">4</span>
+                  <button type="button" onclick="updateLoad('fans', 1)" class="w-9 h-9 rounded-xl bg-sky-500 active:scale-95 font-bold text-lg">+</button>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-800/80 border border-slate-700/80 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-sm">LED Lights (15W)</p>
+                  <p class="text-[11px] text-slate-400">Home Bulbs</p>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" onclick="updateLoad('lights', -1)" class="w-9 h-9 rounded-xl bg-slate-700 active:scale-95 font-bold text-lg">−</button>
+                  <span id="count-lights" class="w-6 text-center font-extrabold text-sky-400">8</span>
+                  <button type="button" onclick="updateLoad('lights', 1)" class="w-9 h-9 rounded-xl bg-sky-500 active:scale-95 font-bold text-lg">+</button>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-800/80 border border-slate-700/80 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-sm">1.5 Ton Inverter AC</p>
+                  <p class="text-[11px] text-slate-400">1500W Running</p>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" onclick="updateLoad('ac', -1)" class="w-9 h-9 rounded-xl bg-slate-700 active:scale-95 font-bold text-lg">−</button>
+                  <span id="count-ac" class="w-6 text-center font-extrabold text-amber-400">1</span>
+                  <button type="button" onclick="updateLoad('ac', 1)" class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 active:scale-95 font-bold text-lg">+</button>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-800/80 border border-slate-700/80 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-sm">Refrigerator (250W)</p>
+                  <p class="text-[11px] text-slate-400">Inverter Fridge</p>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" onclick="updateLoad('fridge', -1)" class="w-9 h-9 rounded-xl bg-slate-700 active:scale-95 font-bold text-lg">−</button>
+                  <span id="count-fridge" class="w-6 text-center font-extrabold text-sky-400">1</span>
+                  <button type="button" onclick="updateLoad('fridge', 1)" class="w-9 h-9 rounded-xl bg-sky-500 active:scale-95 font-bold text-lg">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-slate-950/90 border border-slate-800 p-5 space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <span class="text-xs font-semibold text-slate-400">Total Running Load</span>
+                <span id="totalWattsDisplay" class="font-display font-extrabold text-2xl text-amber-400">2,190 W</span>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                  <span class="text-[10px] font-extrabold uppercase tracking-wider text-sky-400">Recommended Inverter</span>
+                  <p id="recInverterDisplay" class="font-display font-bold text-sm sm:text-base text-white mt-0.5">6kW Dual MPPT Hybrid Solar Inverter</p>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                  <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">Recommended Lithium Battery</span>
+                  <p id="recBatteryDisplay" class="font-display font-bold text-sm sm:text-base text-white mt-0.5">51.2V 100Ah Wall-Mount LiFePO4 Battery</p>
+                </div>
+              </div>
+
+              <a id="calcWhatsappBtn" href="https://wa.me/923246627054?text=Assalam-o-Alaikum%20TAF%20Electronics!%20My%20estimated%20load%20is%202190W.%20Please%20send%20package%20price." target="_blank" rel="noopener"
+                class="w-full min-h-[46px] py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all">
+                <span>Request Package Quote on WhatsApp</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. WHY CHOOSE US (6-CARD GRID) ==================== -->
+  <section id="why-us" class="py-12 sm:py-18">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-sky-600">Why Choose TAF</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 mt-1">Built for Safe & Long-Lasting Solar</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center font-extrabold text-lg mb-3">01</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">100% Genuine Tier-1 Stock</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Factory-sealed hybrid inverters, Grade-A LiFePO4 cells, and certified DC breakers with verifiable serial codes.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center font-extrabold text-lg mb-3">02</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">Up to 5-Year Official Warranty</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Full warranty coverage on inverters and 6,000+ cycle life guarantee on our wall and rack lithium batteries.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-extrabold text-lg mb-3">03</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">Pre-Wired Safety DB Boxes</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Ready-to-mount AC/DC protection boxes fitted with 1000V SPD surge arrestors, MCCB breakers, and VA relays.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-extrabold text-lg mb-3">04</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">Shock-Proof Wooden Packing</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Heavy inverters and battery banks are crated with high-density foam for zero-damage cargo delivery.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center font-extrabold text-lg mb-3">05</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">COD, Bank IBFT & Wallets</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Pay via Cash on Delivery, Meezan Bank IBFT, JazzCash, or EasyPaisa with instant digital order receipts.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center font-extrabold text-lg mb-3">06</div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">Free WhatsApp Engineer Help</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Live guidance on BMS settings, battery DIP switches, and MPPT string sizing for your electrician.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. ABOUT TAF ELECTRONICS STORE ==================== -->
+  <section id="about" class="py-12 sm:py-16 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-slate-200 aspect-[4/3] bg-slate-100">
+            <img
+              src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/0f172a/f59e0b?text=TAF+Electronics+Engineering+Lab';"
+              alt="TAF Electronics Store Testing and Solar Hardware Facility"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-amber-600">About TAF Electronics Store</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+            Pakistan's Reliable Hub for Solar Power & Protection Electronics
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Since 2018, <strong>TAF Electronics Store</strong> has supplied thousands of homeowners, solar EPC installers, and commercial facilities with tested, reliable power electronics. From high-efficiency hybrid solar inverters to industrial DC protection gear, we deliver complete peace of mind.
+          </p>
+
+          <div class="grid grid-cols-3 gap-3 pt-2">
+            <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-sky-600">12K+</p>
+              <p class="text-[11px] font-semibold text-slate-500 mt-0.5">Orders Delivered</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-amber-600">850+</p>
+              <p class="text-[11px] font-semibold text-slate-500 mt-0.5">Solar Installers</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-emerald-600">100%</p>
+              <p class="text-[11px] font-semibold text-slate-500 mt-0.5">Tested Stock</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. VERIFIED CUSTOMER REVIEWS ==================== -->
+  <section id="reviews" class="py-12 sm:py-18">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-8 sm:mb-12">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-emerald-600">Verified Buyer Reviews</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Trusted Across Pakistan</h2>
+      </div>
+
+      <div class="flex md:grid md:grid-cols-3 gap-4 overflow-x-auto no-scrollbar snap-x pb-2">
+        <div class="min-w-[285px] sm:min-w-[320px] md:min-w-0 snap-start bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-amber-400 text-sm">★★★★★</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Verified Buyer</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              "Ordered the 6kW Dual MPPT Hybrid Inverter and 51.2V 100Ah Wall Lithium Battery. Arrived in Lahore in safe wooden packing. Running my 1.5 Ton AC without any fluctuation!"
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-slate-900 text-xs sm:text-sm">Usman Tariq</p>
+              <p class="text-[11px] text-slate-400">DHA Phase 6, Lahore</p>
+            </div>
+            <span class="text-[11px] font-bold text-sky-600">6kW + LiFePO4</span>
+          </div>
+        </div>
+
+        <div class="min-w-[285px] sm:min-w-[320px] md:min-w-0 snap-start bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-amber-400 text-sm">★★★★★</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Verified Buyer</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              "The Pre-Wired AC/DC Solar DB Box is top notch. Genuine 1000V SPD, neat copper wiring, and digital voltage protector already mounted. Saved me hours on site."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-slate-900 text-xs sm:text-sm">Engr. Kamran Siddiqui</p>
+              <p class="text-[11px] text-slate-400">Gulshan-e-Iqbal, Karachi</p>
+            </div>
+            <span class="text-[11px] font-bold text-sky-600">Solar DB Box</span>
+          </div>
+        </div>
+
+        <div class="min-w-[285px] sm:min-w-[320px] md:min-w-0 snap-start bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-amber-400 text-sm">★★★★★</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Verified Buyer</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              "Ordered 100A ATS, 6mm TUV DC Solar Cable roll, and MC4 connectors via WhatsApp. Quick response and fair wholesale pricing. Will definitely buy again."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-slate-900 text-xs sm:text-sm">Bilal Ahmed Khan</p>
+              <p class="text-[11px] text-slate-400">F-10 Markaz, Islamabad</p>
+            </div>
+            <span class="text-[11px] font-bold text-sky-600">ATS & DC Wire</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. SOLAR BUYER FAQ ACCORDION ==================== -->
+  <section id="faq" class="py-12 sm:py-16 bg-white border-y border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-sky-600">Help Center</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-3">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/90 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-xs sm:text-sm">
+            <span>Do your Hybrid Inverters work without a battery during daytime?</span>
+            <span class="faq-icon text-sky-600 text-lg font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Yes, both our 6kW and 10kW Hybrid Inverters support battery-less operation directly from solar panels and grid, and seamlessly integrate with 48V/51.2V LiFePO4 batteries.
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/90 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-xs sm:text-sm">
+            <span>How does the Order Now checkout & payment process work?</span>
+            <span class="faq-icon text-sky-600 text-lg font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Tap "Order Now" on any item to open the Checkout Drawer, enter your delivery address, and proceed to the Payment screen where you can choose Cash on Delivery (COD), Meezan Bank IBFT, or JazzCash/EasyPaisa.
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/90 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between font-bold text-slate-900 text-xs sm:text-sm">
+            <span>What is the warranty on Lithium LiFePO4 Batteries?</span>
+            <span class="faq-icon text-sky-600 text-lg font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Our Grade-A LiFePO4 Wall and Rack Lithium Batteries are rated for 6,000+ cycles at 80% DoD and include a 5-year official warranty.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 11. CONTACT & STORE LOCATION CARD ==================== -->
+  <section id="contact" class="py-12 sm:py-18">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-6 sm:gap-8">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-amber-600">Contact Us</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Need a Custom Solar Quote?</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Visit our flagship display center or send your Bill of Quantities (BOQ) directly on WhatsApp for installer & wholesale pricing.
+          </p>
+
+          <div class="space-y-3 pt-1">
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+              <p class="text-xs font-extrabold text-slate-900">Store Address</p>
+              <p class="text-xs text-slate-600 mt-0.5">Lahore, Sharqpur Road</p>
+            </div>
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+              <p class="text-xs font-extrabold text-slate-900">WhatsApp & Call Hotline</p>
+              <p class="text-xs text-slate-600 mt-0.5">+92 324 6627054 | Mon–Sat: 10:00 AM – 9:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contactForm" class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-sm space-y-4">
+            <h3 class="font-display font-bold text-lg text-slate-900">Quick Store Inquiry</h3>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <input type="text" required placeholder="Your Full Name *" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+              <input type="tel" required placeholder="WhatsApp Number (03XX-XXXXXXX) *" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+            </div>
+            <textarea rows="3" required placeholder="Write your required items (Inverter kW, Lithium Battery, DB Box)..." class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none"></textarea>
+            <button type="submit" class="w-full min-h-[46px] py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-white font-bold text-sm transition-all">
+              Send Message
+            </button>
+            <div id="contactSuccessMsg" class="hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold text-center">
+              Message received! Our solar engineer will reply on your WhatsApp shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 12. APP FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-400 pt-12 pb-10">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-slate-800">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-sky-600 flex items-center justify-center font-display font-extrabold text-sm text-amber-300">TAF</div>
+            <span class="font-display font-extrabold text-base text-white">TAF Electronics Store</span>
+          </div>
+          <p class="text-xs leading-relaxed">
+            Genuine Hybrid Inverters, LiFePO4 Lithium Batteries, MCCB Breakers & Pre-Wired Protection DB Boxes delivered nationwide.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-xs uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#home" class="hover:text-white">Home</a></li>
+            <li><a href="#products" class="hover:text-white">12 Solar Products</a></li>
+            <li><a href="#calculator" class="hover:text-white">Solar Load Estimator</a></li>
+            <li><a href="#reviews" class="hover:text-white">Customer Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-xs uppercase tracking-wider mb-3">Categories</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#products" onclick="filterProducts('inverters')" class="hover:text-white">Hybrid Solar Inverters</a></li>
+            <li><a href="#products" onclick="filterProducts('batteries')" class="hover:text-white">LiFePO4 Lithium Batteries</a></li>
+            <li><a href="#products" onclick="filterProducts('protection')" class="hover:text-white">AC/DC DB Boxes & Breakers</a></li>
+            <li><a href="#products" onclick="filterProducts('accessories')" class="hover:text-white">Solar Cables & MC4 Kits</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-display font-bold text-white text-xs uppercase tracking-wider">Instant Support</h4>
+          <a href="https://wa.me/923246627054?text=Assalam-o-Alaikum%20TAF%20Electronics%20Store!" target="_blank" rel="noopener"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-xs">
+            <span>Chat on WhatsApp →</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+        <p>© 2026 TAF Electronics Store. All Rights Reserved.</p>
+        <p>COD • Meezan Bank IBFT • JazzCash • EasyPaisa</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FIXED NATIVE MOBILE APP BOTTOM NAVIGATION BAR ==================== -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 app-bottom-nav px-2 pt-1.5" aria-label="Mobile App Navigation">
+    <div class="grid grid-cols-5 gap-1">
+      <a href="#home" class="bottom-tab flex flex-col items-center justify-center py-1 rounded-xl text-sky-600 font-bold text-[10px]">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="#products" class="bottom-tab flex flex-col items-center justify-center py-1 rounded-xl text-slate-500 hover:text-sky-600 font-semibold text-[10px]">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+        <span>Products</span>
+      </a>
+      <a href="#calculator" class="bottom-tab flex flex-col items-center justify-center py-1 rounded-xl text-slate-500 hover:text-sky-600 font-semibold text-[10px]">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>Solar Calc</span>
+      </a>
+      <button type="button" onclick="openCheckoutModal(0)" class="bottom-tab flex flex-col items-center justify-center py-1 rounded-xl text-slate-500 hover:text-sky-600 font-semibold text-[10px]">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+        <span>Order Now</span>
+      </button>
+      <a href="https://wa.me/923246627054?text=Assalam-o-Alaikum%20TAF%20Electronics%20Store!" target="_blank" rel="noopener" class="flex flex-col items-center justify-center py-1 rounded-xl text-emerald-600 font-bold text-[10px]">
+        <svg class="w-5 h-5 mb-0.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== SLIDE-UP BOTTOM SHEET CHECKOUT & PAYMENT MODAL ==================== -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/75 backdrop-blur-sm">
+    <div class="sheet-animate bg-white w-full sm:max-w-xl rounded-t-[30px] sm:rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <!-- Mobile Bottom Sheet Drag Handle -->
+      <div class="sm:hidden pt-2.5 pb-1 flex justify-center bg-white">
+        <div class="w-11 h-1.5 rounded-full bg-slate-300"></div>
+      </div>
+
+      <!-- Modal Header -->
+      <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between bg-white">
+        <div>
+          <h3 class="font-display font-extrabold text-base sm:text-lg text-slate-900">TAF Express Checkout</h3>
+          <p id="modalStepSubtitle" class="text-xs font-semibold text-sky-600">Step 1 of 2: Shipping Details</p>
+        </div>
+        <button type="button" onclick="closeCheckoutModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">
+          ✕
+        </button>
+      </div>
+
+      <!-- Step Progress Bar -->
+      <div class="w-full h-1.5 bg-slate-100">
+        <div id="checkoutProgressBar" class="h-full bg-gradient-to-r from-sky-500 to-amber-400 transition-all duration-300" style="width: 50%;"></div>
+      </div>
+
+      <!-- STEP 1: PRODUCT & CUSTOMER DETAILS -->
+      <div id="checkoutStep1" class="p-5 space-y-4 overflow-y-auto">
+        <!-- Product Preview & Quantity Selector -->
+        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3">
+          <div class="flex items-center gap-3">
+            <img id="checkoutProductThumb" src="" alt="Product" class="w-14 h-14 rounded-xl object-cover border border-slate-200 bg-white shrink-0" />
+            <div class="flex-1 min-w-0">
+              <label class="block text-[10px] font-extrabold uppercase text-slate-400">Selected Solar Item</label>
+              <select id="checkoutProductSelect" onchange="onCheckoutProductChange()" class="w-full mt-0.5 px-2.5 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-900 text-xs sm:text-sm font-bold focus:outline-none focus:border-sky-500">
+              </select>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 border-t border-slate-200/70">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold text-slate-500">Qty:</span>
+              <button type="button" onclick="changeCheckoutQty(-1)" class="w-8 h-8 rounded-lg bg-white border border-slate-200 font-bold text-slate-800">−</button>
+              <span id="checkoutQtyDisplay" class="w-6 text-center font-extrabold text-sm text-slate-900">1</span>
+              <button type="button" onclick="changeCheckoutQty(1)" class="w-8 h-8 rounded-lg bg-slate-900 text-white font-bold">+</button>
+            </div>
+            <div class="text-right">
+              <span class="text-[11px] text-slate-400 block">Total Amount</span>
+              <span id="checkoutTotalStep1" class="font-display font-extrabold text-base sm:text-lg text-sky-600">Rs. 0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Customer Details Form -->
+        <form id="step1Form" onsubmit="goToPaymentStep(event)" class="space-y-3">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+              <input id="custName" type="text" required placeholder="e.g. Muhammad Ali" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Mobile / WhatsApp *</label>
+              <input id="custPhone" type="tel" required placeholder="03XX-XXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">City *</label>
+              <input id="custCity" type="text" required placeholder="e.g. Lahore, Karachi, Islamabad" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Order Note (Optional)</label>
+              <input id="custNotes" type="text" placeholder="Any delivery note" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Complete Delivery Address *</label>
+            <textarea id="custAddress" rows="2" required placeholder="House #, Street, Area / Sector..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-sky-500 text-sm focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full min-h-[48px] py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-white font-extrabold text-sm shadow-lg flex items-center justify-center gap-2 transition-all">
+            <span>Continue to Payment Page</span>
+            <span>→</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- STEP 2: PAYMENT PAGE -->
+      <div id="checkoutStep2" class="hidden p-5 space-y-4 overflow-y-auto">
+        <div class="p-3.5 rounded-2xl bg-slate-900 text-white flex items-center justify-between">
+          <div>
+            <p class="text-[11px] text-slate-400">Net Payable</p>
+            <p id="checkoutTotalStep2" class="font-display font-extrabold text-xl text-amber-400">Rs. 0</p>
+          </div>
+          <div class="text-right text-xs">
+            <p id="summaryCustomerName" class="font-bold text-white"></p>
+            <p id="summaryCustomerCity" class="text-slate-400"></p>
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <p class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Choose Payment Method</p>
+
+          <!-- COD -->
+          <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50 border-2 border-sky-500 cursor-pointer">
+            <input type="radio" name="paymentMethod" value="Cash on Delivery (COD)" checked onchange="togglePaymentDetails(this.value)" class="mt-1 accent-sky-600" />
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-slate-900 text-sm">Cash on Delivery (COD)</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-700">Popular</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-0.5">Pay cash upon receiving your sealed parcel at your doorstep.</p>
+            </div>
+          </label>
+
+          <!-- Bank Transfer -->
+          <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <input type="radio" name="paymentMethod" value="Bank Transfer (Meezan Bank IBFT)" onchange="togglePaymentDetails(this.value)" class="mt-1 accent-sky-600" />
+            <div class="flex-1">
+              <span class="font-bold text-slate-900 text-sm block">Direct Bank Transfer (IBFT)</span>
+              <p class="text-xs text-slate-500 mt-0.5">Meezan Bank / Raast instant online transfer.</p>
+              <div id="bankDetailsBox" class="hidden mt-2.5 p-3 rounded-xl bg-white border border-slate-200 text-xs space-y-1">
+                <p>Bank: <strong>Meezan Bank</strong> | Title: <strong>TAF ELECTRONICS</strong></p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-mono font-bold text-sky-700">PK36MEZN0002140104589210</span>
+                  <button type="button" onclick="copyText('PK36MEZN0002140104589210', this)" class="px-2.5 py-1 rounded bg-sky-100 text-sky-700 font-bold text-[11px]">Copy</button>
+                </div>
+              </div>
+            </div>
+          </label>
+
+          <!-- JazzCash / EasyPaisa -->
+          <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <input type="radio" name="paymentMethod" value="JazzCash / EasyPaisa" onchange="togglePaymentDetails(this.value)" class="mt-1 accent-sky-600" />
+            <div class="flex-1">
+              <span class="font-bold text-slate-900 text-sm block">JazzCash / EasyPaisa Wallet</span>
+              <p class="text-xs text-slate-500 mt-0.5">Instant mobile wallet transfer.</p>
+              <div id="walletDetailsBox" class="hidden mt-2.5 p-3 rounded-xl bg-white border border-slate-200 text-xs space-y-1">
+                <p>Account Title: <strong>TAF Electronics</strong></p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-mono font-bold text-amber-700">0324-6627054</span>
+                  <button type="button" onclick="copyText('03246627054', this)" class="px-2.5 py-1 rounded bg-amber-100 text-amber-800 font-bold text-[11px]">Copy</button>
+                </div>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-1">
+          <button type="button" onclick="backToStep1()" class="min-h-[46px] px-4 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm">
+            ← Back
+          </button>
+          <button type="button" onclick="confirmFinalOrder()" class="flex-1 min-h-[46px] py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-extrabold text-sm shadow-lg shadow-emerald-500/20">
+            Confirm Order ✓
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: DIGITAL ORDER RECEIPT -->
+      <div id="checkoutStep3" class="hidden p-5 sm:p-6 text-center space-y-4 overflow-y-auto">
+        <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto font-extrabold text-2xl">
+          ✓
+        </div>
+        <div>
+          <h3 class="font-display font-extrabold text-xl text-slate-900">Order Placed Successfully!</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Save or send your receipt on WhatsApp for priority dispatch.</p>
+        </div>
+
+        <div id="receiptBox" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left text-xs space-y-2">
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <a id="sendReceiptWhatsappBtn" href="#" target="_blank" rel="noopener"
+            class="flex-1 min-h-[46px] py-3 px-4 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2">
+            <span>Send Receipt on WhatsApp</span>
+          </a>
+          <button type="button" onclick="closeCheckoutModal()" class="min-h-[46px] py-3 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+  <script>
+    const STORE_WHATSAPP = "923246627054";
+
+    // 12 Solar & Electronics Products with Real Verified Photography URLs
+    const products = [
+      {
+        id: 1,
+        name: "6kW Dual MPPT Hybrid Solar Inverter",
+        category: "inverters",
+        categoryLabel: "Hybrid Inverter",
+        badge: "HOT SELLER",
+        badgeTone: "amber",
+        price: 175000,
+        oldPrice: 192000,
+        specs: "IP65 Waterproof • Pure Sine • WiFi App",
+        image: "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/38bdf8?text=6kW+Hybrid+Solar+Inverter"
+      },
+      {
+        id: 2,
+        name: "10kW Three-Phase Hybrid Inverter",
+        category: "inverters",
+        categoryLabel: "Hybrid Inverter",
+        badge: "HEAVY DUTY",
+        badgeTone: "sky",
+        price: 295000,
+        oldPrice: 325000,
+        specs: "Net Metering Ready • Parallel up to 6 Units",
+        image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/f59e0b?text=10kW+3-Phase+Hybrid+Inverter"
+      },
+      {
+        id: 3,
+        name: "51.2V 100Ah Wall-Mount LiFePO4 Battery",
+        category: "batteries",
+        categoryLabel: "Lithium Battery",
+        badge: "6000 CYCLES",
+        badgeTone: "emerald",
+        price: 215000,
+        oldPrice: 238000,
+        specs: "5.12kWh • Smart BMS • CAN/RS485 Port",
+        image: "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/22c55e?text=51.2V+100Ah+Lithium+Battery"
+      },
+      {
+        id: 4,
+        name: "48V 200Ah Server Rack Lithium Battery",
+        category: "batteries",
+        categoryLabel: "Lithium Battery",
+        badge: "10kWh BANK",
+        badgeTone: "amber",
+        price: 395000,
+        oldPrice: 430000,
+        specs: "Grade-A Prismatic Cells • Touch LCD",
+        image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/38bdf8?text=48V+200Ah+Rack+Lithium+Bank"
+      },
+      {
+        id: 5,
+        name: "Complete AC/DC Solar Protection DB Box",
+        category: "protection",
+        categoryLabel: "DB Box & Breakers",
+        badge: "PRE-WIRED",
+        badgeTone: "sky",
+        price: 18500,
+        oldPrice: 22000,
+        specs: "1000V SPD + DC Breaker + Digital VA Relay",
+        image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/38bdf8?text=Solar+AC+DC+Protection+DB+Box"
+      },
+      {
+        id: 6,
+        name: "63A 2-Pole DC MCCB Solar Breaker",
+        category: "protection",
+        categoryLabel: "DB Box & Breakers",
+        badge: "1000V DC",
+        badgeTone: "amber",
+        price: 6800,
+        oldPrice: 8200,
+        specs: "Main Battery & PV Array Isolation Switch",
+        image: "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/f59e0b?text=63A+DC+MCCB+Breaker"
+      },
+      {
+        id: 7,
+        name: "100A Automatic Transfer Switch (ATS)",
+        category: "protection",
+        categoryLabel: "DB Box & Breakers",
+        badge: "ZERO DELAY",
+        badgeTone: "emerald",
+        price: 9500,
+        oldPrice: 11500,
+        specs: "Dual Power Auto Grid / Solar Changeover",
+        image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/22c55e?text=100A+Automatic+Transfer+Switch"
+      },
+      {
+        id: 8,
+        name: "1000V DC Surge Protection Device (SPD)",
+        category: "protection",
+        categoryLabel: "DB Box & Breakers",
+        badge: "40kA GUARD",
+        badgeTone: "sky",
+        price: 3400,
+        oldPrice: 4200,
+        specs: "2-Pole Lightning & Surge Arrestor Cartridge",
+        image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/38bdf8?text=1000V+DC+Surge+Protector"
+      },
+      {
+        id: 9,
+        name: "60A MPPT Smart Solar Charge Controller",
+        category: "accessories",
+        categoryLabel: "Solar Accessories",
+        badge: "99% TRACKING",
+        badgeTone: "amber",
+        price: 24500,
+        oldPrice: 28000,
+        specs: "12V/24V/48V Auto • Lithium & Tubular Mode",
+        image: "https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/f59e0b?text=60A+MPPT+Charge+Controller"
+      },
+      {
+        id: 10,
+        name: "6mm² TUV DC Solar Cable Roll (50m)",
+        category: "accessories",
+        categoryLabel: "Solar Accessories",
+        badge: "TINNED COPPER",
+        badgeTone: "emerald",
+        price: 16500,
+        oldPrice: 19000,
+        specs: "1500V DC Rated • Double UV XLPE Jacket",
+        image: "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/22c55e?text=6mm+TUV+DC+Solar+Cable"
+      },
+      {
+        id: 11,
+        name: "Digital Over/Under Voltage & Amp Relay",
+        category: "protection",
+        categoryLabel: "DB Box & Breakers",
+        badge: "63A SMART",
+        badgeTone: "sky",
+        price: 2600,
+        oldPrice: 3300,
+        specs: "Dual LED Display • Auto Surge Cutoff",
+        image: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/38bdf8?text=Digital+VA+Voltage+Protector"
+      },
+      {
+        id: 12,
+        name: "IP68 Waterproof MC4 & Y-Branch Kit",
+        category: "accessories",
+        categoryLabel: "Solar Accessories",
+        badge: "COMPLETE KIT",
+        badgeTone: "amber",
+        price: 2200,
+        oldPrice: 2800,
+        specs: "5 Pairs MC4 + 1 Pair Y-Splitter + Spanners",
+        image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=700&q=80",
+        fallback: "https://placehold.co/600x420/0f172a/f59e0b?text=MC4+Waterproof+Connector+Kit"
+      }
+    ];
+
+    let activeCategory = "all";
+    let searchQuery = "";
+
+    function formatPKR(amount) {
+      return "Rs. " + amount.toLocaleString("en-PK");
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productsGrid");
+      const filtered = products.filter(p => {
+        const matchesCat = activeCategory === "all" || p.category === activeCategory;
+        const q = searchQuery.toLowerCase().trim();
+        const matchesSearch = !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.specs.toLowerCase().includes(q) ||
+          p.categoryLabel.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      document.getElementById("productCountLabel").textContent = `Showing ${filtered.length} of ${products.length} verified items`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-3xl p-8 text-center border border-slate-200">
+            <p class="font-display font-bold text-lg text-slate-900">No matching solar items found</p>
+            <p class="text-xs text-slate-500 mt-1">Try resetting your search or tapping "All Solar Gear (12)".</p>
+            <button type="button" onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold">Show All 12 Items</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(product => {
+        const mainIndex = products.findIndex(item => item.id === product.id);
+        const badgeColors = {
+          amber: "bg-amber-400 text-slate-950",
+          sky: "bg-sky-600 text-white",
+          emerald: "bg-emerald-500 text-white"
+        };
+
+        const waMsg = encodeURIComponent(
+          `Assalam-o-Alaikum TAF Electronics Store!\nI want to order:\n*Item:* ${product.name}\n*Price:* ${formatPKR(product.price)}\nPlease confirm stock & delivery.`
+        );
+        const waUrl = `https://wa.me/${STORE_WHATSAPP}?text=${waMsg}`;
+
+        return `
+          <article class="card-3d-wrapper">
+            <div class="card-3d rounded-[24px] border border-slate-200/90 shadow-sm overflow-hidden flex flex-col justify-between h-full group">
+              <div class="card-3d-glare"></div>
+
+              <div>
+                <!-- Real High-Res Product Photography Frame -->
+                <div class="card-3d-img-box relative aspect-[16/11] bg-slate-100 overflow-hidden">
+                  <img
+                    src="${product.image}"
+                    onerror="this.onerror=null;this.src='${product.fallback}';"
+                    alt="${product.name}"
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-500" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent"></div>
+
+                  <!-- Top Left Badge -->
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-extrabold tracking-wide shadow-sm ${badgeColors[product.badgeTone]}">
+                    ${product.badge}
+                  </span>
+
+                  <!-- Bottom Right Category Pill -->
+                  <span class="absolute bottom-2.5 right-3 px-2.5 py-0.5 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-[10px] font-semibold">
+                    ${product.categoryLabel}
+                  </span>
+                </div>
+
+                <!-- Product Title & Specs -->
+                <div class="p-4 pb-2">
+                  <h3 class="font-display font-bold text-base text-slate-900 group-hover:text-sky-600 transition-colors leading-snug">
+                    ${product.name}
+                  </h3>
+                  <p class="text-xs text-slate-500 mt-1 line-clamp-1">${product.specs}</p>
+                </div>
+              </div>
+
+              <!-- Price + Dual App Action Buttons -->
+              <div class="p-4 pt-2 space-y-3 relative z-30">
+                <div class="flex items-baseline justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <span class="text-[11px] text-slate-400 line-through block">${formatPKR(product.oldPrice)}</span>
+                    <span class="font-display font-extrabold text-lg sm:text-xl text-slate-900">${formatPKR(product.price)}</span>
+                  </div>
+                  <span class="text-[11px] font-bold text-emerald-600 flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> In Stock
+                  </span>
+                </div>
+
+                <!-- 2 BUTTONS ON EVERY ITEM: 1) Order Now (Checkout -> Payment)  2) Order via WhatsApp -->
+                <div class="grid grid-cols-1 gap-2">
+                  <button type="button" onclick="openCheckoutModal(${mainIndex})"
+                    class="w-full min-h-[44px] py-2.5 px-3.5 rounded-2xl bg-slate-900 hover:bg-sky-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm flex items-center justify-center gap-2 transition-all">
+                    <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                    <span>Order Now</span>
+                  </button>
+
+                  <a href="${waUrl}" target="_blank" rel="noopener"
+                    class="w-full min-h-[44px] py-2.5 px-3.5 rounded-2xl bg-emerald-50 hover:bg-emerald-500 active:scale-95 text-emerald-700 hover:text-white border border-emerald-200 hover:border-emerald-500 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                    <span>Order via WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      attach3DTiltPhysics();
+    }
+
+    // 3D Tilt Physics (Pointer/Mouse friendly without blocking mobile scroll)
+    function attach3DTiltPhysics() {
+      const cards = document.querySelectorAll(".card-3d");
+      cards.forEach(card => {
+        card.addEventListener("pointermove", e => {
+          if (e.pointerType !== "mouse") return;
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateX = ((y - centerY) / centerY) * -6;
+          const rotateY = ((x - centerX) / centerX) * 6;
+
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+          card.style.setProperty("--mouse-x", `${(x / rect.width) * 100}%`);
+          card.style.setProperty("--mouse-y", `${(y / rect.height) * 100}%`);
+        });
+
+        card.addEventListener("pointerleave", () => {
+          card.style.transform = "rotateX(0deg) rotateY(0deg)";
+        });
+      });
+    }
+
+    function filterProducts(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        if (btn.dataset.filter === cat) {
+          btn.classList.add("bg-slate-900", "text-white", "shadow-sm");
+          btn.classList.remove("bg-white", "text-slate-700", "border", "border-slate-200");
+        } else {
+          btn.classList.remove("bg-slate-900", "text-white", "shadow-sm");
+          btn.classList.add("bg-white", "text-slate-700", "border", "border-slate-200");
+        }
+      });
+      renderProducts();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      renderProducts();
+    }
+
+    function resetFilters() {
+      searchQuery = "";
+      const dInput = document.getElementById("desktopSearchInput");
+      const mInput = document.getElementById("mobileSearchInput");
+      if (dInput) dInput.value = "";
+      if (mInput) mInput.value = "";
+      filterProducts("all");
+    }
+
+    function toggleMobileSearch() {
+      const bar = document.getElementById("mobileSearchBar");
+      bar.classList.toggle("hidden");
+      if (!bar.classList.contains("hidden")) {
+        document.getElementById("mobileSearchInput").focus();
+      }
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => filterProducts(btn.dataset.filter));
+    });
+
+    // ==================== MULTI-STEP CHECKOUT & PAYMENT SHEET ====================
+    let selectedProductIndex = 0;
+    let checkoutQty = 1;
+    let placedOrdersCount = 0;
+
+    function populateCheckoutDropdown() {
+      const select = document.getElementById("checkoutProductSelect");
+      select.innerHTML = products.map((p, idx) =>
+        `<option value="${idx}">${p.name} — ${formatPKR(p.price)}</option>`
+      ).join("");
+    }
+
+    function openCheckoutModal(productIdx = 0) {
+      selectedProductIndex = productIdx;
+      checkoutQty = 1;
+      document.getElementById("checkoutProductSelect").value = productIdx;
+      updateCheckoutTotals();
+
+      document.getElementById("checkoutStep1").classList.remove("hidden");
+      document.getElementById("checkoutStep2").classList.add("hidden");
+      document.getElementById("checkoutStep3").classList.add("hidden");
+      document.getElementById("modalStepSubtitle").textContent = "Step 1 of 2: Shipping Details";
+      document.getElementById("checkoutProgressBar").style.width = "50%";
+
+      const modal = document.getElementById("checkoutModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById("checkoutModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    function onCheckoutProductChange() {
+      selectedProductIndex = parseInt(document.getElementById("checkoutProductSelect").value, 10);
+      updateCheckoutTotals();
+    }
+
+    function changeCheckoutQty(delta) {
+      checkoutQty = Math.max(1, Math.min(20, checkoutQty + delta));
+      updateCheckoutTotals();
+    }
+
+    function updateCheckoutTotals() {
+      const product = products[selectedProductIndex];
+      const total = product.price * checkoutQty;
+      document.getElementById("checkoutProductThumb").src = product.image;
+      document.getElementById("checkoutQtyDisplay").textContent = checkoutQty;
+      document.getElementById("checkoutTotalStep1").textContent = formatPKR(total);
+      document.getElementById("checkoutTotalStep2").textContent = formatPKR(total);
+    }
+
+    function goToPaymentStep(e) {
+      e.preventDefault();
+      document.getElementById("summaryCustomerName").textContent = document.getElementById("custName").value.trim();
+      document.getElementById("summaryCustomerCity").textContent = document.getElementById("custCity").value.trim();
+
+      document.getElementById("checkoutStep1").classList.add("hidden");
+      document.getElementById("checkoutStep2").classList.remove("hidden");
+      document.getElementById("modalStepSubtitle").textContent = "Step 2 of 2: Payment Method";
+      document.getElementById("checkoutProgressBar").style.width = "100%";
+    }
+
+    function backToStep1() {
+      document.getElementById("checkoutStep2").classList.add("hidden");
+      document.getElementById("checkoutStep1").classList.remove("hidden");
+      document.getElementById("modalStepSubtitle").textContent = "Step 1 of 2: Shipping Details";
+      document.getElementById("checkoutProgressBar").style.width = "50%";
+    }
+
+    function togglePaymentDetails(method) {
+      document.getElementById("bankDetailsBox").classList.toggle("hidden", !method.includes("Bank"));
+      document.getElementById("walletDetailsBox").classList.toggle("hidden", !method.includes("JazzCash"));
+    }
+
+    function copyText(text, btn) {
+      const temp = document.createElement("input");
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      document.body.removeChild(temp);
+
+      const old = btn.textContent;
+      btn.textContent = "Copied!";
+      setTimeout(() => (btn.textContent = old), 1600);
+    }
+
+    function confirmFinalOrder() {
+      const product = products[selectedProductIndex];
+      const total = product.price * checkoutQty;
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const city = document.getElementById("custCity").value.trim();
+      const address = document.getElementById("custAddress").value.trim();
+      const notes = document.getElementById("custNotes").value.trim() || "None";
+      const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+      const orderId = "TAF-" + Math.floor(100000 + Math.random() * 900000);
+
+      placedOrdersCount++;
+      document.getElementById("headerOrderCount").textContent = placedOrdersCount;
+
+      document.getElementById("receiptBox").innerHTML = `
+        <div class="flex justify-between border-b border-slate-200 pb-1.5">
+          <span class="text-slate-500">Order ID:</span>
+          <span class="font-mono font-bold text-sky-700">${orderId}</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Item:</span>
+          <span class="font-bold text-slate-900 text-right">${product.name} (x${checkoutQty})</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Customer:</span>
+          <span class="text-slate-800">${name} (${phone})</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">City:</span>
+          <span class="text-slate-800">${city}</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Payment:</span>
+          <span class="font-bold text-emerald-700">${paymentMethod}</span>
+        </div>
+        <div class="flex justify-between pt-1.5 border-t border-slate-200">
+          <span class="font-bold text-slate-800">Total Payable:</span>
+          <span class="font-display font-extrabold text-base text-sky-700">${formatPKR(total)}</span>
+        </div>
+      `;
+
+      const receiptWa = encodeURIComponent(
+        `*NEW ORDER - TAF ELECTRONICS STORE*\n` +
+        `Order ID: ${orderId}\n` +
+        `Product: ${product.name} (Qty: ${checkoutQty})\n` +
+        `Total: ${formatPKR(total)}\n` +
+        `Payment: ${paymentMethod}\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Address: ${address}, ${city}\n` +
+        `Notes: ${notes}`
+      );
+      document.getElementById("sendReceiptWhatsappBtn").href = `https://wa.me/${STORE_WHATSAPP}?text=${receiptWa}`;
+
+      document.getElementById("checkoutStep2").classList.add("hidden");
+      document.getElementById("checkoutStep3").classList.remove("hidden");
+      document.getElementById("modalStepSubtitle").textContent = "Digital Order Receipt";
+    }
+
+    // ==================== SOLAR LOAD CALCULATOR ====================
+    const loadState = { fans: 4, lights: 8, ac: 1, fridge: 1 };
+    const wattMap = { fans: 80, lights: 15, ac: 1500, fridge: 250 };
+
+    function updateLoad(type, delta) {
+      loadState[type] = Math.max(0, Math.min(15, loadState[type] + delta));
+      document.getElementById(`count-${type}`).textContent = loadState[type];
+
+      const totalWatts =
+        loadState.fans * wattMap.fans +
+        loadState.lights * wattMap.lights +
+        loadState.ac * wattMap.ac +
+        loadState.fridge * wattMap.fridge;
+
+      document.getElementById("totalWattsDisplay").textContent = `${totalWatts.toLocaleString()} W`;
+
+      let recInv = "6kW Dual MPPT Hybrid Solar Inverter";
+      let recBat = "51.2V 100Ah Wall-Mount LiFePO4 Battery";
+
+      if (totalWatts > 4800) {
+        recInv = "10kW Three-Phase Hybrid Inverter";
+        recBat = "48V 200Ah Server Rack Lithium Battery";
+      } else if (totalWatts > 2800) {
+        recInv = "6kW Dual MPPT Hybrid Solar Inverter";
+        recBat = "48V 200Ah Server Rack Lithium Battery";
+      }
+
+      document.getElementById("recInverterDisplay").textContent = recInv;
+      document.getElementById("recBatteryDisplay").textContent = recBat;
+
+      const calcWa = encodeURIComponent(
+        `Assalam-o-Alaikum TAF Electronics! My solar load is ${totalWatts}W (${loadState.fans} Fans, ${loadState.lights} Lights, ${loadState.ac} AC, ${loadState.fridge} Fridge). Recommended: ${recInv} + ${recBat}. Please quote price.`
+      );
+      document.getElementById("calcWhatsappBtn").href = `https://wa.me/${STORE_WHATSAPP}?text=${calcWa}`;
+    }
+
+    // FAQ Accordion & Contact Form
+    document.querySelectorAll(".faq-toggle").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector(".faq-icon");
+        const isHidden = content.classList.contains("hidden");
+
+        document.querySelectorAll(".faq-content").forEach(el => el.classList.add("hidden"));
+        document.querySelectorAll(".faq-icon").forEach(ic => (ic.textContent = "+"));
+
+        if (isHidden) {
+          content.classList.remove("hidden");
+          icon.textContent = "−";
+        }
+      });
+    });
+
+    document.getElementById("contactForm").addEventListener("submit", e => {
+      e.preventDefault();
+      document.getElementById("contactSuccessMsg").classList.remove("hidden");
+      e.target.reset();
+    });
+
+    // Boot App
+    window.addEventListener("DOMContentLoaded", () => {
+      renderProducts();
+      populateCheckoutDropdown();
+    });
+  </script>
+</body>
+</html>

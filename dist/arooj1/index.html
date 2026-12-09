@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AL AROOJ Study Abroad | Your Future, Our Mission</title>
+  <meta name="description" content="AL AROOJ Study Abroad — Expert guidance for admissions, student visas, scholarships, and IELTS & PTE preparation for UK, USA, Canada, Australia, Europe, Malaysia & Turkey. Abdullah Chowk, Toba Tek Singh." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (Crisp Webfont Icons - Zero Inline SVGs) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#071326',
+              900: '#0D2142',
+              800: '#143160',
+              700: '#1D4380',
+            },
+            sapphire: {
+              600: '#1E40AF',
+              500: '#2563EB',
+            },
+            coral: {
+              500: '#F97316',
+              600: '#EA580C',
+            },
+            sunset: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS for 3D Animations, Perspective Tilt, Glassmorphism & Luxury Palette -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #0F172A;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* 3D Perspective Stage */
+    .perspective-stage {
+      perspective: 1400px;
+    }
+
+    .preserve-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .layer-z-15 { transform: translateZ(24px); }
+    .layer-z-25 { transform: translateZ(42px); }
+    .layer-z-35 { transform: translateZ(65px); }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) translateZ(48px); }
+      50% { transform: translateY(-10px) translateZ(60px); }
+    }
+
+    @keyframes floatSlowAlt {
+      0%, 100% { transform: translateY(0px) translateZ(38px); }
+      50% { transform: translateY(9px) translateZ(50px); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 35px rgba(249, 115, 22, 0.25); }
+      50% { box-shadow: 0 0 55px rgba(251, 191, 36, 0.42); }
+    }
+
+    .float-card-1 {
+      animation: floatSlow 4.8s ease-in-out infinite;
+    }
+
+    .float-card-2 {
+      animation: floatSlowAlt 5.5s ease-in-out infinite;
+    }
+
+    .glow-frame {
+      animation: pulseGlow 4s ease-in-out infinite;
+    }
+
+    /* 3D Product & Destination Card Tilt */
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+    }
+
+    .tilt-card:hover {
+      box-shadow: 0 28px 55px -12px rgba(7, 19, 38, 0.22);
+    }
+
+    /* Luxury Hero Gradient Mesh */
+    .hero-royal-bg {
+      background-color: #071326;
+      background-image:
+        radial-gradient(at 12% 18%, rgba(30, 64, 175, 0.55) 0px, transparent 52%),
+        radial-gradient(at 88% 12%, rgba(249, 115, 22, 0.30) 0px, transparent 48%),
+        radial-gradient(at 78% 88%, rgba(16, 185, 129, 0.18) 0px, transparent 52%),
+        linear-gradient(135deg, #071326 0%, #0D2142 55%, #112A54 100%);
+    }
+
+    /* Gradient Gold-Blue Border Accent */
+    .gradient-border-card {
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #F59E0B, #F97316, #1E40AF) border-box;
+      border: 2px solid transparent;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float-card-1, .float-card-2, .glow-frame {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- =====================================================================
+       SECTION 1: TOP UTILITY & TRUST BAR
+  ====================================================================== -->
+  <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+        <span class="inline-flex items-center gap-2 text-slate-300">
+          <i class="fa-solid fa-location-dot text-orange-400"></i>
+          <span>Abdullah Chowk, Toba Tek Singh</span>
+        </span>
+        <a href="tel:03306667559" class="inline-flex items-center gap-2 font-semibold text-white hover:text-amber-300 transition">
+          <i class="fa-solid fa-phone-volume text-orange-400"></i>
+          <span>0330 6667559</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="#travel-division" class="hidden md:inline-flex items-center gap-1.5 text-amber-300 hover:text-amber-200 font-semibold transition">
+          <i class="fa-solid fa-kaaba text-xs"></i>
+          <span>Umrah • Travels • Tours</span>
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+        <span class="inline-flex items-center gap-2 bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 px-3 py-0.5 rounded-full text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Free Consultation Open
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 2: STICKY NAVIGATION HEADER
+  ====================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-navy-900 via-sapphire-600 to-orange-500 p-[2px] shadow-md group-hover:scale-105 transition">
+          <div class="w-full h-full rounded-[14px] bg-navy-950 flex items-center justify-center">
+            <span class="font-display font-extrabold text-base tracking-tighter bg-gradient-to-r from-amber-300 via-orange-400 to-sky-300 bg-clip-text text-transparent">
+              AA
+            </span>
+          </div>
+        </div>
+        <div>
+          <span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight text-navy-900 leading-none">
+            AL AROOJ
+          </span>
+          <span class="block text-[11px] sm:text-xs font-bold tracking-wider uppercase text-orange-600 mt-0.5">
+            Study Abroad
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="#about" class="hover:text-orange-600 transition">About Us</a>
+        <a href="#why-us" class="hover:text-orange-600 transition">Why Choose Us</a>
+        <a href="#programs" class="hover:text-orange-600 transition">Programs &amp; IELTS</a>
+        <a href="#destinations" class="hover:text-orange-600 transition">Destinations</a>
+        <a href="#process" class="hover:text-orange-600 transition">Process</a>
+        <a href="#contact" class="hover:text-orange-600 transition">Contact</a>
+      </nav>
+
+      <!-- Header CTAs -->
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/923306667559?text=Assalam-o-Alaikum%20AL%20AROOJ%20Study%20Abroad!%20I%20want%20free%20study%20abroad%20consultation." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl border border-emerald-600/30 bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white text-sm font-semibold transition">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <a href="#booking-widget" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-sm font-bold shadow-md shadow-orange-500/25 transition">
+          <span>Book Free Counseling</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2">
+      <a href="#about" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">About Us</a>
+      <a href="#why-us" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Why Choose Us</a>
+      <a href="#programs" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Programs &amp; IELTS/PTE</a>
+      <a href="#destinations" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Study Destinations</a>
+      <a href="#process" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Visa Process</a>
+      <a href="#travel-division" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-amber-700 hover:bg-amber-50">Umrah • Travels • Tours</a>
+      <a href="#contact" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Contact Office</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SECTION 3: 3D ANIMATED HERO SECTION WITH REAL PHOTOGRAPHY
+  ====================================================================== -->
+  <section id="top" class="hero-royal-bg relative text-white pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden">
+    <!-- Subtle Atmospheric Backdrop Photo -->
+    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1800&q=80" alt="International University Campus Architecture" class="absolute inset-0 w-full h-full object-cover opacity-15 mix-blend-luminosity pointer-events-none" onerror="this.style.display='none'" />
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-amber-300/30 backdrop-blur-md text-xs sm:text-sm font-semibold text-amber-300">
+          <i class="fa-solid fa-earth-americas text-orange-400"></i>
+          <span>Your Future, Our Mission — Trusted Education Partner</span>
+        </div>
+
+        <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+          Get Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-400 to-orange-500">Study Visa</span> &amp; Secure Your Global Future
+        </h1>
+
+        <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Helping students achieve their dreams of studying abroad with expert guidance for <strong>admissions, student visas, scholarships, IELTS &amp; PTE preparation</strong>, and complete application support for <strong>Australia, UK, Canada, USA, Europe, Malaysia &amp; Turkey</strong>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#booking-widget" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-base shadow-xl shadow-orange-500/30 transition transform hover:-translate-y-0.5">
+            <span>Consult With Us Today</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#programs" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-base backdrop-blur-md transition">
+            <i class="fa-solid fa-graduation-cap text-amber-300"></i>
+            <span>Explore IELTS &amp; Courses</span>
+          </a>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
+          <div>
+            <p class="font-display text-2xl sm:text-3xl font-extrabold text-amber-400">7+</p>
+            <p class="text-xs sm:text-sm text-slate-300">Top Study Countries</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl sm:text-3xl font-extrabold text-white">50% OFF</p>
+            <p class="text-xs sm:text-sm text-slate-300">IELTS / PTE First Batch</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-400">100%</p>
+            <p class="text-xs sm:text-sm text-slate-300">End-to-End File Support</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive 3D Real Photo Stage -->
+      <div class="lg:col-span-5 perspective-stage flex justify-center">
+        <div id="hero3DStage" class="preserve-3d glow-frame relative w-full max-w-md rounded-3xl bg-gradient-to-br from-white/15 via-white/10 to-sapphire-600/20 border border-white/25 p-4 sm:p-5 shadow-2xl backdrop-blur-md cursor-pointer select-none">
+
+          <!-- Main High-Res Student Portrait Photo -->
+          <div class="layer-z-15 relative rounded-2xl overflow-hidden aspect-[4/4.2] bg-navy-800 shadow-xl">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85"
+              alt="Smiling International University Students Holding Books"
+              class="w-full h-full object-cover"
+              onerror="this.src='https://images.pexels.com/photos/1438081/pexels-photo-1438081.jpeg?auto=compress&cs=tinysrgb&w=900'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent"></div>
+
+            <!-- Bottom Overlay Card inside Photo -->
+            <div class="layer-z-35 absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-md text-navy-900 rounded-2xl p-3.5 shadow-xl flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-extrabold uppercase tracking-wider text-orange-600">Limited Batch Offer</p>
+                <p class="font-display font-extrabold text-sm sm:text-base">IELTS &amp; PTE Prep — PKR 20,000</p>
+                <p class="text-[11px] text-slate-600">First 10 Students • 50% Off First Session</p>
+              </div>
+              <a href="#programs" class="shrink-0 w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center hover:bg-orange-500 transition" aria-label="View IELTS Offer">
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Floating 3D Real Photo Badge 1 (Top Left - Passport & Boarding) -->
+          <div class="float-card-1 hidden sm:flex items-center gap-2.5 absolute -top-4 -left-4 bg-white text-navy-900 p-2 pr-3.5 rounded-2xl shadow-2xl border border-slate-100">
+            <img
+              src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=200&q=80"
+              alt="International Flight Window"
+              class="w-11 h-11 rounded-xl object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div>
+              <p class="text-[10px] font-bold uppercase text-orange-600">Visa &amp; Flights</p>
+              <p class="text-xs font-extrabold">UK • USA • CAN • AUS</p>
+            </div>
+          </div>
+
+          <!-- Floating 3D Real Photo Badge 2 (Top Right - Campus) -->
+          <div class="float-card-2 hidden sm:flex items-center gap-2.5 absolute top-8 -right-4 bg-navy-900/95 text-white p-2 pr-3.5 rounded-2xl shadow-2xl border border-amber-400/40 backdrop-blur-md">
+            <img
+              src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=200&q=80"
+              alt="Istanbul Turkey Campus Landmark"
+              class="w-11 h-11 rounded-xl object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div>
+              <p class="text-[10px] font-bold uppercase text-amber-300">Fast Admissions</p>
+              <p class="text-xs font-bold">Turkey • Malaysia • EU</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 4: INSTANT CONSULTATION & BOOKING WIDGET
+  ====================================================================== -->
+  <section id="booking-widget" class="relative z-20 -mt-12 sm:-mt-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="gradient-border-card rounded-3xl shadow-2xl p-6 sm:p-8 lg:p-10">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+        <div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full mb-2">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Free Assessment &amp; Slot Booking</span>
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900">Book Your Free Study Abroad Consultation</h2>
+        </div>
+        <div class="text-sm text-slate-600">
+          <p class="font-semibold text-navy-900">Direct Helpline: <a href="tel:03306667559" class="text-orange-600 hover:underline font-bold">0330 6667559</a></p>
+          <p class="text-xs text-slate-500">In-Office (Abdullah Chowk, Toba Tek Singh) or Online</p>
+        </div>
+      </div>
+
+      <form id="consultationForm" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <div>
+          <label for="bookName" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Full Name *</label>
+          <input id="bookName" type="text" required placeholder="e.g. Muhammad Ahmed" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm" />
+        </div>
+
+        <div>
+          <label for="bookPhone" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+          <input id="bookPhone" type="tel" required placeholder="e.g. 0300 1234567" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm" />
+        </div>
+
+        <div>
+          <label for="bookCountry" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Target Destination</label>
+          <select id="bookCountry" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm font-medium">
+            <option value="United Kingdom (UK)">United Kingdom (UK)</option>
+            <option value="Australia">Australia</option>
+            <option value="Canada">Canada</option>
+            <option value="USA">United States (USA)</option>
+            <option value="Europe (Schengen)">Europe (Schengen)</option>
+            <option value="Turkey">Turkey</option>
+            <option value="Malaysia">Malaysia</option>
+            <option value="Need Country Recommendation">Not Sure — Recommend Best Option</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="bookService" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Service / Course</label>
+          <select id="bookService" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm font-medium">
+            <option value="Complete Study Visa & Admission">Complete Study Visa &amp; Admission</option>
+            <option value="IELTS & PTE Training (PKR 20,000 Offer)">IELTS &amp; PTE Training (PKR 20,000 Offer)</option>
+            <option value="Scholarship & University Selection">Scholarship &amp; University Selection</option>
+            <option value="Turkey & Malaysia Fast-Track Study">Turkey &amp; Malaysia Fast-Track Study</option>
+            <option value="Umrah / Travels / Tours Inquiry">Umrah / Travels / Tours Inquiry</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="bookMode" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Counseling Mode</label>
+          <select id="bookMode" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm font-medium">
+            <option value="In-Office (Abdullah Chowk, Toba Tek Singh)">In-Office (Abdullah Chowk, Toba Tek Singh)</option>
+            <option value="WhatsApp Chat / Video Call">WhatsApp Chat / Video Call</option>
+            <option value="Phone Call Consultation">Phone Call Consultation</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="bookDate" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Preferred Date</label>
+          <input id="bookDate" type="date" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sapphire-600 focus:ring-2 focus:ring-sapphire-600/20 outline-none text-sm" />
+        </div>
+
+        <div class="sm:col-span-2 lg:col-span-3 pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+          <p class="text-xs text-slate-500">
+            Zero consultation charges. Your details go directly to our senior counselor at AL AROOJ Study Abroad.
+          </p>
+          <button type="submit" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-navy-900 to-sapphire-600 hover:from-orange-500 hover:to-orange-600 text-white font-bold text-sm sm:text-base shadow-lg transition cursor-pointer">
+            <span>Confirm Free Booking &amp; Open WhatsApp</span>
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+          </button>
+        </div>
+      </form>
+
+      <!-- Booking Confirmation Receipt -->
+      <div id="bookingConfirmation" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 text-emerald-800 font-bold text-sm">
+            <i class="fa-solid fa-circle-check text-emerald-600 text-base"></i>
+            <span>Consultation Request Prepared!</span>
+          </div>
+          <p id="bookingSummaryText" class="text-xs sm:text-sm text-emerald-900 mt-1"></p>
+        </div>
+        <a id="bookingWhatsAppLink" href="https://wa.me/923306667559" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow transition">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Send on WhatsApp Now</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 5: ABOUT AL AROOJ STUDY ABROAD (REAL PHOTO COLLAGE)
+  ====================================================================== -->
+  <section id="about" class="py-20 lg:py-28 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Real Photography Grid -->
+      <div class="lg:col-span-6">
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-7 rounded-3xl overflow-hidden shadow-lg border border-slate-200 h-72 sm:h-80">
+            <img
+              src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80"
+              alt="Education Counselor Guiding Student"
+              loading="lazy"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              onerror="this.src='https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800'"
+            />
+          </div>
+          <div class="col-span-5 flex flex-col gap-4">
+            <div class="rounded-3xl overflow-hidden shadow-lg border border-slate-200 h-36 sm:h-40">
+              <img
+                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80"
+                alt="University Graduation Celebration"
+                loading="lazy"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                onerror="this.src='https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=700'"
+              />
+            </div>
+            <div class="rounded-3xl bg-gradient-to-br from-navy-900 to-sapphire-600 text-white p-5 flex-1 flex flex-col justify-between shadow-lg">
+              <i class="fa-solid fa-award text-amber-300 text-2xl"></i>
+              <div>
+                <p class="font-display font-extrabold text-lg leading-snug">Trusted Local Guidance</p>
+                <p class="text-xs text-blue-100 mt-1">Abdullah Chowk, Toba Tek Singh</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Narrative -->
+      <div class="lg:col-span-6 space-y-5">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-600 bg-blue-50 px-3.5 py-1.5 rounded-full">About AL AROOJ Study Abroad</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+          Your Trusted Education Partner From Application to Arrival
+        </h2>
+        <p class="text-slate-600 text-base leading-relaxed">
+          At <strong>AL AROOJ Study Abroad</strong>, we believe international education should be accessible, transparent, and stress-free. Located at <strong>Abdullah Chowk, Toba Tek Singh</strong>, we guide students step by step—from choosing the right degree and securing scholarships to preparing for IELTS/PTE and lodging strong student visa applications.
+        </p>
+        <p class="text-slate-600 text-base leading-relaxed">
+          Whether you aim to study in <strong>Australia, the UK, Canada, the USA, Europe, Malaysia, or Turkey</strong>, our dedicated counselors combine local accessibility with global admission expertise—supported by our sister division, <strong>Al Arooj Travel (Umrah | Travels | Tours)</strong>.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-3 pt-2">
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+            <span class="text-sm font-semibold text-navy-900">Offer Letter &amp; Visa Specialists</span>
+          </div>
+          <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span class="text-sm font-semibold text-navy-900">Merit Scholarship Matching</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 6: WHY CHOOSE US (5 CORE PILLARS)
+  ====================================================================== -->
+  <section id="why-us" class="py-20 bg-slate-50 border-y border-slate-200/70 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-100/80 px-3.5 py-1.5 rounded-full mb-3">Why Choose AL AROOJ</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">5 Pillars That Make Your Study Abroad Journey Smooth</h2>
+        <p class="text-slate-600 mt-3 text-base">Every student receives structured, personalized support across all five stages of international admission.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-sapphire-600/10 text-sapphire-600 flex items-center justify-center mb-5 text-xl">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Expert Guidance</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">One-on-one counseling to align your academic background with high-approval study pathways.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-orange-500/10 text-orange-600 flex items-center justify-center mb-5 text-xl">
+            <i class="fa-solid fa-passport"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Visa Assistance</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Complete embassy checklist verification, SOP review, financial file preparation, and interview prep.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-navy-900/10 text-navy-900 flex items-center justify-center mb-5 text-xl">
+            <i class="fa-solid fa-building-columns"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">University Selection</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Shortlisting accredited universities and colleges with strong post-study career opportunities.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-600 flex items-center justify-center mb-5 text-xl">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Scholarship Support</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Guidance on merit scholarships, early-bird tuition waivers, and affordable study destinations.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-700 flex items-center justify-center mb-5 text-xl">
+            <i class="fa-solid fa-plane-departure"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Pre-Departure Support</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Flight booking assistance, accommodation tips, packing briefings, and arrival readiness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 7: FEATURED PRODUCT & PROGRAM CARDS WITH REAL PHOTOS
+  ====================================================================== -->
+  <section id="programs" class="py-20 lg:py-28 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-600 bg-blue-50 px-3.5 py-1.5 rounded-full mb-3">Programs, Packages &amp; Test Prep</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Featured Study &amp; Training Packages</h2>
+        </div>
+        <p class="text-slate-600 text-sm sm:text-base max-w-md">
+          Select any program below to auto-fill your consultation booking or inquire directly on WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 perspective-stage">
+        <!-- Card 1: IELTS & PTE Training Classes (Featured Flyer Offer) -->
+        <div class="tilt-card relative rounded-3xl bg-gradient-to-b from-navy-900 to-navy-950 text-white border-2 border-orange-500 shadow-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <!-- Real Photo Top -->
+            <div class="relative h-44 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+                alt="IELTS and PTE Training Students Studying"
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=800'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-orange-500 text-white text-[11px] font-extrabold uppercase tracking-wide shadow">
+                First 10 Students • 50% Off
+              </span>
+            </div>
+
+            <div class="p-6 pt-3">
+              <h3 class="font-display text-xl font-extrabold leading-snug">
+                IELTS &amp; PTE Training Classes
+              </h3>
+              <p class="text-xs text-slate-300 mt-1">Expert Training • Proven Results • Hurry Up!</p>
+
+              <!-- Pricing -->
+              <div class="mt-4 p-3.5 rounded-2xl bg-white/10 border border-white/15">
+                <div class="flex items-baseline gap-2.5">
+                  <span class="font-display text-2xl font-extrabold text-amber-400">PKR 20,000</span>
+                  <span class="text-xs text-slate-400 line-through">PKR 35,000</span>
+                </div>
+                <p class="text-[11px] text-emerald-300 font-semibold mt-0.5">Discounted Full Course Fee</p>
+              </div>
+
+              <ul class="mt-4 space-y-2 text-xs text-slate-200">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-orange-400 mt-0.5"></i><span><strong>Expert Instructors:</strong> Certified trainers</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-orange-400 mt-0.5"></i><span><strong>Proven Strategies:</strong> Time-saving methods</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-orange-400 mt-0.5"></i><span><strong>Real Test Practice:</strong> Mock tests &amp; feedback</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-orange-400 mt-0.5"></i><span><strong>Higher Scores:</strong> Achieve desired bands</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button type="button" onclick="selectProgramAndScroll('IELTS & PTE Training (PKR 20,000 Offer)', 'United Kingdom (UK)')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-sm transition cursor-pointer shadow-lg">
+              Claim PKR 20,000 Offer
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Study in Turkey & Malaysia -->
+        <div class="tilt-card rounded-3xl bg-white border border-slate-200 shadow-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+                alt="Study in Malaysia and Turkey Skyline"
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/22804/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=800'"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-rose-700 text-[11px] font-extrabold uppercase tracking-wide shadow">
+                Fast-Track Admissions
+              </span>
+            </div>
+
+            <div class="p-6 pt-4">
+              <h3 class="font-display text-xl font-extrabold text-navy-900 leading-snug">
+                Study in Turkey &amp; Malaysia
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">Affordable world-class universities &amp; smooth visas</p>
+
+              <div class="mt-4 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold text-navy-900">With &amp; Without IELTS Options</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">Low tuition fees, high visa ratio &amp; quick offer letters.</p>
+              </div>
+
+              <ul class="mt-4 space-y-2 text-xs text-slate-700">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Top private &amp; public universities</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Partial tuition fee scholarships</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Complete embassy &amp; EMGS support</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Airport pickup &amp; hostel guidance</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button type="button" onclick="selectProgramAndScroll('Turkey & Malaysia Fast-Track Study', 'Turkey')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-sapphire-600 text-white font-bold text-sm transition cursor-pointer">
+              Apply for Turkey / Malaysia
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: Global Study Visa & Admission Suite -->
+        <div class="tilt-card rounded-3xl bg-white border border-slate-200 shadow-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80"
+                alt="Study in UK USA Canada Australia Europe"
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=800'"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-sapphire-600 text-[11px] font-extrabold uppercase tracking-wide shadow">
+                Top Global Destinations
+              </span>
+            </div>
+
+            <div class="p-6 pt-4">
+              <h3 class="font-display text-xl font-extrabold text-navy-900 leading-snug">
+                Global Study Visa &amp; Admission
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">UK • USA • Canada • Australia • Europe</p>
+
+              <div class="mt-4 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold text-navy-900">End-to-End Case Management</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">Bachelors, Masters, Foundation &amp; Diploma pathways.</p>
+              </div>
+
+              <ul class="mt-4 space-y-2 text-xs text-slate-700">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Course &amp; university shortlisting</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>SOP / Personal Statement drafting</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Financial &amp; CAS / COE / I-20 guidance</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Credibility &amp; visa interview prep</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'United Kingdom (UK)')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-sapphire-600 text-white font-bold text-sm transition cursor-pointer">
+              Start Visa Assessment
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4: Scholarship & Profile Building -->
+        <div class="tilt-card rounded-3xl bg-white border border-slate-200 shadow-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=800&q=80"
+                alt="University Scholarship and Graduation"
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://images.pexels.com/photos/1205651/pexels-photo-1205651.jpeg?auto=compress&cs=tinysrgb&w=800'"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-amber-700 text-[11px] font-extrabold uppercase tracking-wide shadow">
+                Tuition Reduction
+              </span>
+            </div>
+
+            <div class="p-6 pt-4">
+              <h3 class="font-display text-xl font-extrabold text-navy-900 leading-snug">
+                Scholarship &amp; Profile Building
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">Maximize merit scholarships &amp; tuition waivers</p>
+
+              <div class="mt-4 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold text-navy-900">Smart Financial Planning</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">Match your CGPA/marks with university grants.</p>
+              </div>
+
+              <ul class="mt-4 space-y-2 text-xs text-slate-700">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Merit &amp; regional bursary search</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Academic CV &amp; LOR formatting</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Early-bird fee deposit guidance</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sapphire-600 mt-0.5"></i><span>Budget-friendly country comparison</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button type="button" onclick="selectProgramAndScroll('Scholarship & University Selection', 'Australia')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-sapphire-600 text-white font-bold text-sm transition cursor-pointer">
+              Check Scholarship Options
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 8: POPULAR STUDY DESTINATIONS WITH REAL LANDMARK PHOTOGRAPHY
+  ====================================================================== -->
+  <section id="destinations" class="py-20 bg-slate-50 border-y border-slate-200/80 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-100/80 px-3.5 py-1.5 rounded-full mb-3">Popular Destinations</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Explore World-Class Education Opportunities</h2>
+        </div>
+
+        <!-- Region Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="destFilterBar">
+          <button type="button" data-region="all" class="dest-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition cursor-pointer">All (7)</button>
+          <button type="button" data-region="english" class="dest-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition cursor-pointer">UK, USA, CAN, AUS</button>
+          <button type="button" data-region="euroasia" class="dest-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition cursor-pointer">Europe, Malaysia &amp; Turkey</button>
+        </div>
+      </div>
+
+      <div id="destinationsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- UK -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="english">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=700&q=80" alt="London United Kingdom" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-sapphire-600 shadow">1-Year Masters</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">United Kingdom</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Globally ranked universities, Graduate Route post-study work options, and Jan/May/Sep intakes.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'United Kingdom (UK)')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for UK &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Australia -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="english">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=700&q=80" alt="Sydney Australia" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-amber-700 shadow">High Quality of Life</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">Australia</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Top-ranked Group of Eight &amp; regional universities with generous scholarships and work rights.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'Australia')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for Australia &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Canada -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="english">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=700&q=80" alt="Toronto Canada Skyline" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-rose-700 shadow">PGWP Pathways</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">Canada</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Career-focused public colleges and research universities with co-op and post-graduation pathways.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'Canada')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for Canada &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- USA -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="english">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=700&q=80" alt="United States New York" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-indigo-700 shadow">STEM &amp; Grants</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">United States</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">World-leading STEM programs, OPT work opportunities, and merit-based financial aid.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'USA')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for USA &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Europe -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="euroasia">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=700&q=80" alt="Europe Architecture Paris" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-sky-700 shadow">Schengen Access</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">Europe</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Low or zero tuition public universities across Germany, Italy, France, Hungary &amp; more.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Complete Study Visa & Admission', 'Europe (Schengen)')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for Europe &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Turkey -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="euroasia">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=700&q=80" alt="Istanbul Turkey" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-rose-700 shadow">Cultural Bridge</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">Turkey</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">English-taught degrees in Istanbul &amp; Ankara with affordable tuition and fast offer letters.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Turkey & Malaysia Fast-Track Study', 'Turkey')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for Turkey &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Malaysia -->
+        <div class="dest-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between" data-region="euroasia">
+          <div>
+            <div class="relative h-40 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=700&q=80" alt="Kuala Lumpur Malaysia" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-white/95 text-emerald-700 shadow">UK/AUS Dual Degrees</span>
+            </div>
+            <div class="p-5 pb-2">
+              <h3 class="font-display text-xl font-extrabold text-navy-900">Malaysia</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">International branch campuses offering UK &amp; Australian degrees at a fraction of living costs.</p>
+            </div>
+          </div>
+          <div class="p-5 pt-3">
+            <button type="button" onclick="selectProgramAndScroll('Turkey & Malaysia Fast-Track Study', 'Malaysia')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition cursor-pointer">
+              Apply for Malaysia &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Custom Country Card -->
+        <div class="dest-card bg-gradient-to-br from-navy-900 via-navy-800 to-sapphire-600 text-white rounded-2xl p-6 shadow-md flex flex-col justify-between" data-region="all">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">Need Guidance?</span>
+            <h3 class="font-display text-xl font-extrabold">Not Sure Which Country Fits You?</h3>
+            <p class="text-xs text-slate-200 mt-2 leading-relaxed">Let our counselors compare tuition, visa success, and scholarship options for your exact profile.</p>
+          </div>
+          <a href="#eligibility-matcher" class="mt-5 block text-center w-full py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold transition shadow">
+            Try Quick Eligibility Check &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 9: SCHOLARSHIPS & FINANCIAL GUIDANCE
+  ====================================================================== -->
+  <section id="scholarships" class="py-20 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3.5 py-1.5 rounded-full">Scholarships &amp; Fee Planning</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+            Smart Funding &amp; Scholarship Guidance
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Studying abroad does not have to break your family budget. We identify tuition discounts, merit grants, and transparent bank statement requirements before you apply.
+          </p>
+          <a href="#booking-widget" onclick="selectProgramAndScroll('Scholarship & University Selection', 'United Kingdom (UK)')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-900 hover:bg-orange-600 text-white text-sm font-bold transition">
+            <span>Request Scholarship Evaluation</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-12 h-12 rounded-xl bg-amber-500 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">25–50%</div>
+            <h3 class="font-display font-bold text-navy-900 text-base">Merit Scholarships</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Automatic fee waivers based on Matric, Inter, or Bachelor CGPA across partner universities.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-12 h-12 rounded-xl bg-sapphire-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">100%</div>
+            <h3 class="font-display font-bold text-navy-900 text-base">Bank Statement Clarity</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Exact embassy-compliant maintenance funds &amp; sponsor documentation guidance without guesswork.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4"><i class="fa-solid fa-coins"></i></div>
+            <h3 class="font-display font-bold text-navy-900 text-base">Affordable Pathways</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Budget-friendly study options in Turkey, Malaysia &amp; European public institutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 10: IELTS & PTE PREP DEEP-DIVE WITH REAL CLASSROOM PHOTO
+  ====================================================================== -->
+  <section id="test-prep" class="py-20 bg-navy-900 text-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-300 bg-white/10 px-3.5 py-1.5 rounded-full mb-3">Language Mastery Academy</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold">IELTS &amp; PTE Training Classes — Proven Results</h2>
+        </div>
+
+        <div class="inline-flex p-1.5 rounded-2xl bg-white/10 border border-white/15 self-start">
+          <button type="button" id="btnTabIelts" onclick="switchTestTab('ielts')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-orange-500 text-white transition cursor-pointer">
+            IELTS Academic / UKVI
+          </button>
+          <button type="button" id="btnTabPte" onclick="switchTestTab('pte')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer">
+            PTE Academic
+          </button>
+        </div>
+      </div>
+
+      <!-- IELTS Panel -->
+      <div id="panelIelts" class="grid lg:grid-cols-12 gap-8 items-center bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-10">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-300">
+            <span>Target Band 6.5 – 8.0+</span>
+            <span>•</span>
+            <span>Listening, Reading, Writing, Speaking</span>
+          </div>
+          <h3 class="font-display text-2xl sm:text-3xl font-extrabold">Structured IELTS Preparation With Weekly Mock Tests</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Our certified instructors break down Task 1 &amp; Task 2 essay structures, reading time-management hacks, and one-on-one speaking interviews so you enter exam day fully confident.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-3 pt-2 text-sm">
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Daily Speaking Cue-Card Practice</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Personalized Writing Evaluation</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Full-Length Saturday Mock Exams</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Morning &amp; Evening Timings</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white text-navy-900 rounded-2xl overflow-hidden shadow-xl">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="Student Writing IELTS Practice Test" loading="lazy" class="w-full h-40 object-cover" />
+          <div class="p-6">
+            <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-extrabold uppercase">First 10 Students Offer</span>
+            <h4 class="font-display text-2xl font-extrabold mt-2">IELTS Complete Batch</h4>
+            <div class="flex items-baseline gap-3 mt-1.5">
+              <span class="font-display text-3xl font-extrabold text-orange-600">PKR 20,000</span>
+              <span class="text-sm text-slate-400 line-through">PKR 35,000</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-2">Includes study material, mock test series, and exam booking assistance.</p>
+            <button type="button" onclick="selectProgramAndScroll('IELTS & PTE Training (PKR 20,000 Offer)', 'United Kingdom (UK)')" class="mt-5 w-full py-3.5 rounded-xl bg-navy-900 hover:bg-orange-500 text-white font-bold text-sm transition cursor-pointer">
+              Enroll in IELTS Batch Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PTE Panel -->
+      <div id="panelPte" class="hidden grid lg:grid-cols-12 gap-8 items-center bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-10">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-300">
+            <span>Target Score 58 – 79+</span>
+            <span>•</span>
+            <span>AI-Scored Computer-Based Exam</span>
+          </div>
+          <h3 class="font-display text-2xl sm:text-3xl font-extrabold">Fast-Track PTE Academic Training &amp; Lab Practice</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Ideal for Australia, UK, Canada &amp; New Zealand applicants seeking fast results within 48 hours. Master Read Aloud, Repeat Sentence, Describe Image, and Write From Dictation templates.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-3 pt-2 text-sm">
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>High-Scoring Proven Templates</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Real Exam Software Simulation</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Pronunciation &amp; Fluency Calibration</div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10"><i class="fa-solid fa-check text-amber-400 mr-2"></i>Quick 4-Week Intensive Track</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white text-navy-900 rounded-2xl overflow-hidden shadow-xl">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Computer Based PTE Academic Preparation" loading="lazy" class="w-full h-40 object-cover" />
+          <div class="p-6">
+            <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-extrabold uppercase">50% Off First Session</span>
+            <h4 class="font-display text-2xl font-extrabold mt-2">PTE Complete Batch</h4>
+            <div class="flex items-baseline gap-3 mt-1.5">
+              <span class="font-display text-3xl font-extrabold text-orange-600">PKR 20,000</span>
+              <span class="text-sm text-slate-400 line-through">PKR 35,000</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-2">Includes scored practice tests, templates handbook, and test voucher guidance.</p>
+            <button type="button" onclick="selectProgramAndScroll('IELTS & PTE Training (PKR 20,000 Offer)', 'Australia')" class="mt-5 w-full py-3.5 rounded-xl bg-navy-900 hover:bg-orange-500 text-white font-bold text-sm transition cursor-pointer">
+              Enroll in PTE Batch Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 11: STEP-BY-STEP ADMISSION & VISA PROCESS
+  ====================================================================== -->
+  <section id="process" class="py-20 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-600 bg-blue-50 px-3.5 py-1.5 rounded-full mb-3">How It Works</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Your 5-Step Journey to Studying Abroad</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-orange-400 transition">
+          <span class="inline-flex w-10 h-10 rounded-full bg-orange-500 text-white font-display font-extrabold items-center justify-center mb-4">1</span>
+          <h3 class="font-display font-bold text-navy-900">Free Counseling</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Meet us at Abdullah Chowk, Toba Tek Singh or online for profile &amp; budget review.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sapphire-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold items-center justify-center mb-4">2</span>
+          <h3 class="font-display font-bold text-navy-900">Course &amp; Uni Match</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">We shortlist universities, scholarship opportunities, and IELTS/PTE requirements.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sapphire-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold items-center justify-center mb-4">3</span>
+          <h3 class="font-display font-bold text-navy-900">Offer Letter Filing</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Complete application submission, SOP polishing, and conditional/unconditional offer.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sapphire-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold items-center justify-center mb-4">4</span>
+          <h3 class="font-display font-bold text-navy-900">Visa &amp; Financial File</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">CAS/COE/I-20 issuance, embassy file audit, biometrics, and credibility interview prep.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-full bg-emerald-600 text-white font-display font-extrabold items-center justify-center mb-4">5</span>
+          <h3 class="font-display font-bold text-navy-900">Fly &amp; Arrive</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Visa approval, discounted student flight ticketing via Al Arooj Travel, and departure briefing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 12: INTERACTIVE ELIGIBILITY & DESTINATION QUICK-MATCHER
+  ====================================================================== -->
+  <section id="eligibility-matcher" class="py-20 bg-slate-50 border-y border-slate-200/80 reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3.5 py-1.5 rounded-full mb-2">Interactive Tool</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900">Instant Study Pathway &amp; Eligibility Matcher</h2>
+          <p class="text-sm text-slate-600 mt-1">Select your preferences below to see your recommended study &amp; visa action plan.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div>
+            <label for="matchEdu" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Current Qualification</label>
+            <select id="matchEdu" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 text-sm font-medium bg-white">
+              <option value="Inter / FSc / FA / A-Levels">Inter / FSc / FA / A-Levels</option>
+              <option value="Bachelors (14/16 Years)">Bachelors (14 / 16 Years)</option>
+              <option value="Masters / MPhil">Masters / MPhil</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="matchEnglish" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">English Test Status</label>
+            <select id="matchEnglish" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 text-sm font-medium bg-white">
+              <option value="Not Taken Yet">Not Taken Yet (Need Prep/MOI)</option>
+              <option value="IELTS 6.0 - 6.5+">IELTS 6.0 – 6.5+</option>
+              <option value="PTE 55 - 65+">PTE 55 – 65+</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="matchGoal" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Top Priority</label>
+            <select id="matchGoal" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 text-sm font-medium bg-white">
+              <option value="Post-Study Work & PR">Post-Study Work &amp; Career</option>
+              <option value="Low Tuition & Fast Visa">Low Tuition &amp; Fast Visa</option>
+              <option value="High Merit Scholarship">High Merit Scholarship</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mt-6 text-center">
+          <button type="button" onclick="runEligibilityMatcher()" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-sm shadow-md transition cursor-pointer">
+            Generate My Recommended Pathway
+          </button>
+        </div>
+
+        <div id="matcherResultBox" class="hidden mt-6 p-5 rounded-2xl bg-navy-900 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Recommended Match</span>
+            <h3 id="matcherTitle" class="font-display font-extrabold text-lg mt-0.5"></h3>
+            <p id="matcherDesc" class="text-xs sm:text-sm text-slate-200 mt-1"></p>
+          </div>
+          <button type="button" id="matcherApplyBtn" class="shrink-0 px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-navy-950 font-extrabold text-xs sm:text-sm transition cursor-pointer">
+            Book This Pathway
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 13: VISA & DOCUMENT READINESS CHECKLIST
+  ====================================================================== -->
+  <section id="checklist" class="py-20 bg-white reveal">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-600 bg-blue-50 px-3.5 py-1.5 rounded-full mb-3">Document Preparation</span>
+        <h2 class="font-display text-3xl font-extrabold text-navy-900">Student Visa &amp; Admission Readiness Checklist</h2>
+        <p class="text-sm text-slate-600 mt-2">Tick off the documents you already have ready before your free consultation.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-display font-bold text-navy-900 text-lg mb-4">1. Academic File</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Valid Passport (6+ months)</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Matric &amp; Inter Certificates</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Bachelor Transcripts / Degree</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> English Proficiency / MOI</label>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-display font-bold text-navy-900 text-lg mb-4">2. Application &amp; SOP</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Updated Academic CV</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Statement of Purpose (SOP)</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> 2 Recommendation Letters</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> CNIC / B-Form Copy</label>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-display font-bold text-navy-900 text-lg mb-4">3. Financial &amp; Visa</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Bank Statement &amp; Maintenance</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Sponsor Affidavit / FRC</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> TB / Medical Certificate</label>
+            <label class="flex items-center gap-2.5 cursor-pointer"><input type="checkbox" class="rounded text-orange-500 w-4 h-4"> Travel Health Insurance</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 14: STUDENT SUCCESS STORIES WITH REAL PORTRAIT PHOTOS
+  ====================================================================== -->
+  <section id="testimonials" class="py-20 bg-slate-50 border-y border-slate-200/80 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-100 px-3.5 py-1.5 rounded-full mb-3">Student Experiences</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Trusted by Students &amp; Families</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-400 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">UK Student Visa</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              "AL AROOJ Study Abroad handled my UK university admission, CAS interview practice, and visa file smoothly. Every step was explained clearly at their Toba Tek Singh office."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="Hamza Tariq" loading="lazy" class="w-11 h-11 rounded-full object-cover border border-slate-200" />
+            <div>
+              <p class="font-display font-bold text-navy-900 text-sm">Hamza Tariq</p>
+              <p class="text-xs text-slate-500">MSc Management — United Kingdom</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-400 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-blue-50 text-sapphire-600">IELTS Band 7.5</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              "The IELTS &amp; PTE training classes and Saturday mock tests improved my writing and speaking scores dramatically. Worth every rupee!"
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" alt="Ayesha Siddiqui" loading="lazy" class="w-11 h-11 rounded-full object-cover border border-slate-200" />
+            <div>
+              <p class="font-display font-bold text-navy-900 text-sm">Ayesha Siddiqui</p>
+              <p class="text-xs text-slate-500">IELTS Academic Student</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-400 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-orange-50 text-orange-700">Malaysia &amp; Turkey</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              "I wanted an affordable English-taught degree with a fast visa. Their counselors guided me from offer letter to flight ticket booking."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="Bilal Raza" loading="lazy" class="w-11 h-11 rounded-full object-cover border border-slate-200" />
+            <div>
+              <p class="font-display font-bold text-navy-900 text-sm">Bilal Raza</p>
+              <p class="text-xs text-slate-500">BS Computer Science — Malaysia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 15: GLOBAL UNIVERSITY & PATHWAY NETWORKS
+  ====================================================================== -->
+  <section class="py-14 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6">Global Admission Pathways &amp; University Networks</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">UK Partner Universities</div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">Australian Institutions</div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">Canadian Colleges</div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">US STEM Campuses</div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">Turkish Universities</div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 font-display font-bold text-xs sm:text-sm text-navy-900">Malaysian Campuses</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 16: AL AROOJ TRAVEL (UMRAH | TRAVELS | TOURS) WITH REAL PHOTO
+  ====================================================================== -->
+  <section id="travel-division" class="py-16 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative rounded-3xl overflow-hidden bg-navy-900 text-white shadow-2xl">
+        <img
+          src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1600&q=80"
+          alt="Makkah Haram Umrah and International Travel"
+          loading="lazy"
+          class="absolute inset-0 w-full h-full object-cover opacity-35"
+          onerror="this.src='https://images.pexels.com/photos/4346403/pexels-photo-4346403.jpeg?auto=compress&cs=tinysrgb&w=1600'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/85 to-orange-600/65"></div>
+
+        <div class="relative p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="space-y-2.5 max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-extrabold uppercase tracking-wider">
+              <i class="fa-solid fa-kaaba"></i>
+              <span>Sister Division — Al Arooj Travel</span>
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold">
+              Umrah Packages • International Air Ticketing • Tours
+            </h2>
+            <p class="text-sm sm:text-base text-slate-200">
+              Alongside student visas, <strong>Al Arooj Travel</strong> assists students and families with discounted international student flights, Umrah packages, visit visas, and holiday tours.
+            </p>
+          </div>
+          <a href="https://wa.me/923306667559?text=Assalam-o-Alaikum%20Al%20Arooj%20Travel!%20I%20want%20details%20about%20Umrah%20/%20Tickets%20/%20Tours." target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-2 px-6 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-navy-950 font-extrabold text-sm shadow-lg transition">
+            <span>Inquire Travel &amp; Umrah</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 17: FREQUENTLY ASKED QUESTIONS (FAQS)
+  ====================================================================== -->
+  <section id="faq" class="py-20 bg-slate-50 border-t border-slate-200/80 reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-600 bg-blue-50 px-3.5 py-1.5 rounded-full mb-3">FAQs</span>
+        <h2 class="font-display text-3xl font-extrabold text-navy-900">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-4" id="faqAccordion">
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between font-display font-bold text-navy-900 text-sm sm:text-base cursor-pointer">
+            <span>Is the initial study abroad counseling session free?</span>
+            <span class="faq-icon text-orange-500 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+            Yes! Your initial profile assessment, country comparison, and scholarship consultation at AL AROOJ Study Abroad (in-office or via WhatsApp/call) is 100% free.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between font-display font-bold text-navy-900 text-sm sm:text-base cursor-pointer">
+            <span>What is included in the PKR 20,000 IELTS &amp; PTE Training offer?</span>
+            <span class="faq-icon text-orange-500 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+            Normally PKR 35,000, our promotional fee of PKR 20,000 includes live classes with certified instructors, exam strategies, practice materials, weekly full-length mock tests, and personalized feedback. First 10 students also get 50% off the first session!
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between font-display font-bold text-navy-900 text-sm sm:text-base cursor-pointer">
+            <span>Can I apply to Turkey, Malaysia, or the UK without IELTS?</span>
+            <span class="faq-icon text-orange-500 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+            Yes, several universities in Turkey, Malaysia, and selected UK/European institutions accept a Medium of Instruction (MOI) letter or internal English test depending on your previous academic grades.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between font-display font-bold text-navy-900 text-sm sm:text-base cursor-pointer">
+            <span>Where is AL AROOJ Study Abroad located?</span>
+            <span class="faq-icon text-orange-500 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+            Our office is located at <strong>Abdullah Chowk, Toba Tek Singh</strong>. You can also call or WhatsApp us anytime at <strong>0330 6667559</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 18: PRE-FOOTER CONVERSION BANNER
+  ====================================================================== -->
+  <section class="py-16 hero-royal-bg text-white relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+      <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-300">Take the First Step Towards Your Dreams</span>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+        Start Your International Education Journey With Confidence
+      </h2>
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto">
+        Contact us today for a free consultation on admissions, scholarships, student visas, or IELTS &amp; PTE preparation.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <a href="tel:03306667559" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-base shadow-lg transition">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call 0330 6667559</span>
+        </a>
+        <a href="https://wa.me/923306667559?text=Assalam-o-Alaikum%20AL%20AROOJ%20Study%20Abroad!%20I%20would%20like%20a%20free%20consultation." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg transition">
+          <i class="fa-brands fa-whatsapp text-xl"></i>
+          <span>Chat on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 19: CONTACT & OFFICE LOCATION SECTION
+  ====================================================================== -->
+  <section id="contact" class="py-20 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3.5 py-1.5 rounded-full mb-3">Visit or Reach Out</span>
+          <h2 class="font-display text-3xl font-extrabold text-navy-900">Contact AL AROOJ Study Abroad</h2>
+          <p class="text-sm text-slate-600 mt-2">Drop by our office in Toba Tek Singh or send a quick message below.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-orange-500 text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-navy-900 text-sm">Office Address</h3>
+              <p class="text-sm text-slate-600 mt-0.5">Abdullah Chowk, Toba Tek Singh, Punjab, Pakistan</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-navy-900 text-sm">Phone &amp; WhatsApp</h3>
+              <p class="text-sm text-slate-600 mt-0.5"><a href="tel:03306667559" class="font-bold text-sapphire-600 hover:underline">0330 6667559</a> (+92 330 6667559)</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-sapphire-600 text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-navy-900 text-sm">Consultation Hours</h3>
+              <p class="text-sm text-slate-600 mt-0.5">Monday – Saturday: 9:30 AM – 7:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://maps.google.com/?q=Abdullah+Chowk+Toba+Tek+Singh" target="_blank" rel="noopener" class="block p-5 rounded-2xl bg-navy-900 hover:bg-navy-800 text-white transition">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold uppercase text-amber-300">Google Maps Navigation</p>
+              <p class="font-display font-bold text-base mt-0.5">Open Abdullah Chowk, Toba Tek Singh</p>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-amber-300"></i>
+          </div>
+        </a>
+      </div>
+
+      <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200">
+        <h3 class="font-display text-2xl font-extrabold text-navy-900 mb-2">Send a Direct Message</h3>
+        <p class="text-xs sm:text-sm text-slate-600 mb-6">Have a specific question about fees, documents, or visa rules? Message our team directly.</p>
+
+        <form id="quickContactForm" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="qcName" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Name *</label>
+              <input id="qcName" type="text" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-sapphire-600" />
+            </div>
+            <div>
+              <label for="qcPhone" class="block text-xs font-bold uppercase text-slate-700 mb-1">Mobile / WhatsApp *</label>
+              <input id="qcPhone" type="tel" required placeholder="03XX XXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-sapphire-600" />
+            </div>
+          </div>
+
+          <div>
+            <label for="qcMessage" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Question / Profile Details *</label>
+            <textarea id="qcMessage" rows="4" required placeholder="Tell us your qualification, target country, or IELTS/PTE query..." class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-sapphire-600"></textarea>
+          </div>
+
+          <button type="submit" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-sm shadow transition cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Send Inquiry via WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 20: MULTI-COLUMN FOOTER & FLOATING WHATSAPP BUTTON
+  ====================================================================== -->
+  <footer class="bg-navy-950 text-slate-300 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sapphire-600 to-orange-500 flex items-center justify-center font-display font-extrabold text-white">
+            AA
+          </div>
+          <div>
+            <span class="block font-display font-extrabold text-lg text-white leading-none">AL AROOJ</span>
+            <span class="block text-[11px] font-semibold uppercase tracking-wider text-orange-400 mt-0.5">Study Abroad</span>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+          Your trusted education partner for international admissions, student visas, scholarships, IELTS &amp; PTE preparation, and travel services.
+        </p>
+        <p class="text-xs text-slate-300 font-semibold"><i class="fa-solid fa-location-dot text-orange-400 mr-1.5"></i>Abdullah Chowk, Toba Tek Singh</p>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#about" class="hover:text-orange-400 transition">About Us</a></li>
+          <li><a href="#why-us" class="hover:text-orange-400 transition">Why Choose Us</a></li>
+          <li><a href="#programs" class="hover:text-orange-400 transition">IELTS &amp; PTE Classes</a></li>
+          <li><a href="#eligibility-matcher" class="hover:text-orange-400 transition">Eligibility Matcher</a></li>
+          <li><a href="#travel-division" class="hover:text-orange-400 transition">Al Arooj Travel &amp; Umrah</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Study Destinations</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#destinations" class="hover:text-orange-400 transition">Study in United Kingdom</a></li>
+          <li><a href="#destinations" class="hover:text-orange-400 transition">Study in Australia</a></li>
+          <li><a href="#destinations" class="hover:text-orange-400 transition">Study in Canada &amp; USA</a></li>
+          <li><a href="#destinations" class="hover:text-orange-400 transition">Study in Europe</a></li>
+          <li><a href="#destinations" class="hover:text-orange-400 transition">Study in Turkey &amp; Malaysia</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Free Consultation</h4>
+        <p class="text-xs sm:text-sm text-slate-400 mb-4">Speak directly with an education counselor today.</p>
+        <a href="tel:03306667559" class="block text-lg font-display font-extrabold text-amber-400 hover:text-amber-300 mb-3">
+          0330 6667559
+        </a>
+        <a href="#booking-widget" class="inline-block px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold transition">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; <span id="currentYear"></span> AL AROOJ Study Abroad &amp; Al Arooj Travel. All rights reserved.</p>
+      <p>Your Future, Our Mission • Abdullah Chowk, Toba Tek Singh</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/923306667559?text=Assalam-o-Alaikum%20AL%20AROOJ%20Study%20Abroad!%20I%20need%20guidance." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl flex items-center justify-center transition transform hover:scale-110 text-2xl">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- =====================================================================
+       JAVASCRIPT: 3D INTERACTIONS, BOOKING WIDGET, FILTERS & MATCHER
+  ====================================================================== -->
+  <script>
+    const WHATSAPP_NUMBER = '923306667559';
+
+    // Set Footer Year & Default Booking Date
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    const dateInput = document.getElementById('bookDate');
+    if (dateInput) {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      dateInput.value = tomorrow.toISOString().split('T')[0];
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+    });
+
+    // 3D Hero Stage Pointer Tilt
+    const heroStage = document.getElementById('hero3DStage');
+    if (heroStage && window.matchMedia('(pointer: fine)').matches) {
+      heroStage.addEventListener('mousemove', (e) => {
+        const rect = heroStage.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        heroStage.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 16}deg)`;
+      });
+      heroStage.addEventListener('mouseleave', () => {
+        heroStage.style.transform = 'rotateY(0deg) rotateX(0deg)';
+      });
+    }
+
+    // 3D Tilt Cards (Programs Section)
+    if (window.matchMedia('(pointer: fine)').matches) {
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `perspective(1000px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    // Pre-fill Booking Widget & Smooth Scroll
+    function selectProgramAndScroll(serviceName, countryName) {
+      const serviceSelect = document.getElementById('bookService');
+      const countrySelect = document.getElementById('bookCountry');
+      if (serviceSelect) serviceSelect.value = serviceName;
+      if (countrySelect && countryName) countrySelect.value = countryName;
+
+      const widget = document.getElementById('booking-widget');
+      if (widget) {
+        widget.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => document.getElementById('bookName')?.focus(), 550);
+      }
+    }
+
+    // Booking Widget Form Submission -> Confirmation + WhatsApp Pre-filled URL
+    document.getElementById('consultationForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('bookName').value.trim();
+      const phone = document.getElementById('bookPhone').value.trim();
+      const country = document.getElementById('bookCountry').value;
+      const service = document.getElementById('bookService').value;
+      const mode = document.getElementById('bookMode').value;
+      const date = document.getElementById('bookDate').value || 'Flexible';
+
+      const msg = `Assalam-o-Alaikum AL AROOJ Study Abroad!\n` +
+        `I want to book a Free Consultation:\n` +
+        `• Name: ${name}\n` +
+        `• Phone: ${phone}\n` +
+        `• Destination: ${country}\n` +
+        `• Program/Service: ${service}\n` +
+        `• Mode: ${mode}\n` +
+        `• Preferred Date: ${date}`;
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+      const confirmBox = document.getElementById('bookingConfirmation');
+      const summaryText = document.getElementById('bookingSummaryText');
+      const waLink = document.getElementById('bookingWhatsAppLink');
+
+      summaryText.textContent = `${name} (${phone}) — ${service} for ${country} via ${mode} on ${date}.`;
+      waLink.href = waUrl;
+      confirmBox.classList.remove('hidden');
+
+      window.open(waUrl, '_blank', 'noopener');
+    });
+
+    // Destination Filter
+    document.querySelectorAll('.dest-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const region = btn.getAttribute('data-region');
+        document.querySelectorAll('.dest-filter-btn').forEach(b => {
+          b.classList.remove('bg-navy-900', 'text-white');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.add('bg-navy-900', 'text-white');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+        document.querySelectorAll('.dest-card').forEach(card => {
+          const cardRegion = card.getAttribute('data-region');
+          if (region === 'all' || cardRegion === region || cardRegion === 'all') {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // IELTS vs PTE Tab Switcher
+    function switchTestTab(tab) {
+      const ieltsPanel = document.getElementById('panelIelts');
+      const ptePanel = document.getElementById('panelPte');
+      const btnIelts = document.getElementById('btnTabIelts');
+      const btnPte = document.getElementById('btnTabPte');
+
+      if (tab === 'ielts') {
+        ieltsPanel.classList.remove('hidden');
+        ptePanel.classList.add('hidden');
+        btnIelts.classList.add('bg-orange-500', 'text-white');
+        btnIelts.classList.remove('text-slate-200');
+        btnPte.classList.remove('bg-orange-500', 'text-white');
+        btnPte.classList.add('text-slate-200');
+      } else {
+        ptePanel.classList.remove('hidden');
+        ieltsPanel.classList.add('hidden');
+        btnPte.classList.add('bg-orange-500', 'text-white');
+        btnPte.classList.remove('text-slate-200');
+        btnIelts.classList.remove('bg-orange-500', 'text-white');
+        btnIelts.classList.add('text-slate-200');
+      }
+    }
+
+    // Eligibility Matcher Logic
+    function runEligibilityMatcher() {
+      const edu = document.getElementById('matchEdu').value;
+      const eng = document.getElementById('matchEnglish').value;
+      const goal = document.getElementById('matchGoal').value;
+
+      let title = 'UK, Australia & Canada Study Pathways';
+      let desc = `With ${edu} and ${eng}, we recommend shortlisting accredited universities offering strong post-study work rights.`;
+      let suggestedCountry = 'United Kingdom (UK)';
+      let suggestedService = 'Complete Study Visa & Admission';
+
+      if (goal === 'Low Tuition & Fast Visa') {
+        title = 'Turkey & Malaysia Fast-Track Admission';
+        desc = `Ideal for ${edu} students seeking affordable tuition, quick offer letters, and flexible English requirements.`;
+        suggestedCountry = 'Turkey';
+        suggestedService = 'Turkey & Malaysia Fast-Track Study';
+      } else if (eng === 'Not Taken Yet') {
+        title = 'IELTS / PTE Prep + Conditional University Offer';
+        desc = `Start our PKR 20,000 IELTS/PTE batch while we secure your conditional admission offer in parallel.`;
+        suggestedCountry = 'United Kingdom (UK)';
+        suggestedService = 'IELTS & PTE Training (PKR 20,000 Offer)';
+      } else if (goal === 'High Merit Scholarship') {
+        title = 'Australia, UK & Europe Merit Scholarship Track';
+        desc = `We will match your ${edu} grades with 25%–50% tuition fee waivers and early-bird grants.`;
+        suggestedCountry = 'Australia';
+        suggestedService = 'Scholarship & University Selection';
+      }
+
+      document.getElementById('matcherTitle').textContent = title;
+      document.getElementById('matcherDesc').textContent = desc;
+      document.getElementById('matcherResultBox').classList.remove('hidden');
+
+      document.getElementById('matcherApplyBtn').onclick = () => {
+        selectProgramAndScroll(suggestedService, suggestedCountry);
+      };
+    }
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isHidden = content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+        if (isHidden) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // Quick Contact Form -> WhatsApp
+    document.getElementById('quickContactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('qcName').value.trim();
+      const phone = document.getElementById('qcPhone').value.trim();
+      const message = document.getElementById('qcMessage').value.trim();
+
+      const text = `Assalam-o-Alaikum AL AROOJ Study Abroad!\nName: ${name}\nPhone: ${phone}\nInquiry: ${message}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// Masar Almutamar content lives in a single Firestore document:
+//   /masar_almutamar/vehicles  ->  { data: "<JSON string of vehicles.json>", updatedAt: <ms> }
+// The admin is a static page, so writes are public. Keep this path scoped and
+// never store secrets in the data document.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /masar_almutamar/{docId} {
+      allow read: if true;
+      allow write: if docId == 'vehicles'
+                   && request.resource.data.keys().hasOnly(['data', 'updatedAt'])
+                   && request.resource.data.data is string
+                   && request.resource.data.data.size() < 900000;
+    }
+
+    // Customer reviews: public read + public create (no update/delete from
+    // the client). Each review is its own document so concurrent submissions
+    // never overwrite one another.
+    match /masar_reviews/{reviewId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(
+                        ['id', 'vehicle', 'name', 'route', 'text', 'rating', 'createdAt'])
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() > 0
+                    && request.resource.data.name.size() <= 80
+                    && request.resource.data.text is string
+                    && request.resource.data.text.size() > 0
+                    && request.resource.data.text.size() <= 1200
+                    && request.resource.data.rating is int
+                    && request.resource.data.rating >= 1
+                    && request.resource.data.rating <= 5;
+      allow update, delete: if false;
+    }
+  }
+}

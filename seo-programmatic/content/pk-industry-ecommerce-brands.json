@@ -1,0 +1,217 @@
+{
+ "h1": "E-commerce Automation Software in Pakistan",
+ "aeo_answer": "E-commerce Brands in Pakistan choose Wafa Smart Tech for e-commerce automation: fixed PKR rates from PKR 14,000, 3 free demo screens before any build, and 100% source-code handover at the end. We build on your actual workflow, train your staff in Urdu/English, and hand over the full system. WhatsApp +92 324 6627054.",
+ "intro": "E-commerce brands bleed margin on manual order entry, stock desync and COD returns — and every hour an order sits unprocessed is a delivery that is late. That is the gap a proper system fills. Wafa Smart Tech builds e-commerce automation for e-commerce brands across Pakistan — fixed written rates, a free demo on data shaped like yours, and the full source code handed over at the end.",
+ "pains": [
+  {
+   "problem": "Manual order processing",
+   "solution": "Orders flow from checkout to packing automatically — no re-keying at 9pm."
+  },
+  {
+   "problem": "Stock desync and overselling",
+   "solution": "Real-time stock across store and warehouse ends the oversold order."
+  },
+  {
+   "problem": "COD returns eating margin",
+   "solution": "A return and replacement flow that tracks every COD order to resolution."
+  }
+ ],
+ "features": [
+  {
+   "title": "Store that converts",
+   "desc": "A fast mobile-first store with product pages built for search and for the phone."
+  },
+  {
+   "title": "Order automation",
+   "desc": "Orders flow from checkout to packing sheet without manual re-entry."
+  },
+  {
+   "title": "Stock in sync",
+   "desc": "Stock deducts on sale across the store and your warehouse in real time."
+  },
+  {
+   "title": "COD and payment handling",
+   "desc": "COD, JazzCash, EasyPaisa, Raast and card in one checkout with a clear reconciliation."
+  },
+  {
+   "title": "Return and replacement flow",
+   "desc": "Returns and replacements tracked per order with restocking on approval."
+  },
+  {
+   "title": "Marketing hooks",
+   "desc": "Discounts, bundles and customer segments wired for campaigns you actually run."
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Freelancer",
+   "Big agency"
+  ],
+  "rows": [
+   {
+    "label": "Starting price",
+    "wafa": "Published fixed rate, written before we start",
+    "freelancer": "Quoted per project — often rises mid-build",
+    "agency": "Retainer-heavy; quotes take weeks"
+   },
+   {
+    "label": "Demo before you pay",
+    "wafa": "3 free demo designs on your own brand",
+    "freelancer": "Rarely offered; portfolio only",
+    "agency": "Sometimes — on a long sales cycle"
+   },
+   {
+    "label": "Source code",
+    "wafa": "100% handover, yours in your name",
+    "freelancer": "Usually held by the freelancer",
+    "agency": "Often licensed, not owned"
+   },
+   {
+    "label": "Delivery commitment",
+    "wafa": "Dated milestones in the written quote",
+    "freelancer": "Depends on one person's schedule",
+    "agency": "Phases, but with change-order risk"
+   },
+   {
+    "label": "Support after launch",
+    "wafa": "30 days free + WhatsApp-first",
+    "freelancer": "Often none after handover",
+    "agency": "Paid support contracts only"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Workflow walkthrough",
+   "desc": "One WhatsApp call and a short survey of how your e-commerce brands bills, stocks or books today — we map the workflow before touching code."
+  },
+  {
+   "step": "Free demo on your data shape",
+   "desc": "You see working screens with data shaped like yours before committing — the rule, not the exception."
+  },
+  {
+   "step": "Build in weekly sprints",
+   "desc": "One module per sprint with a live preview link; your staff test with real data each week."
+  },
+  {
+   "step": "Data migration + training",
+   "desc": "Existing records are imported and reconciled with you; staff are trained in Urdu/English with a written manual."
+  },
+  {
+   "step": "Go-live + handover",
+   "desc": "Launch, 30 days of free support and the full source code handed over to you."
+  }
+ ],
+ "pricing": [
+  {
+   "tier": "Business Pro Website",
+   "price": "PKR 14,000",
+   "includes": [
+    "Full website with on-page SEO and schema",
+    "Free domain and shared hosting for 1 year",
+    "WhatsApp ordering, gallery and contact forms",
+    "Mobile-first, tested on 4G"
+   ]
+  },
+  {
+   "tier": "E-Commerce / Booking Portal",
+   "price": "PKR 20,000",
+   "includes": [
+    "Product catalog, cart and order management",
+    "COD + JazzCash, EasyPaisa and Raast ordering",
+    "Courier handoff sheet (TCS/Leopards/Call)",
+    "Daily order report on WhatsApp"
+   ]
+  },
+  {
+   "tier": "Website + Management Panel",
+   "price": "PKR 20,000",
+   "includes": [
+    "Role-based admin: orders, records, reports",
+    "Content you can edit without developers",
+    "Backup and security hardening included",
+    "30 days of free post-launch support"
+   ]
+  }
+ ],
+ "pricing_note": "Builds for e-commerce brands start at PKR 14,000 on the published rate card; two-module bundles run PKR 20,000, and larger multi-module scopes are quoted per dated milestone with a fixed total before the first invoice. The written quote is the final number.",
+ "faqs": [
+  {
+   "q": "Is e-commerce automation the right fit for a e-commerce brands?",
+   "a": "It is built for e-commerce brands operations: E-commerce brands bleed margin on manual order entry, stock desync and cod returns — and every hour an order sits unprocessed is a delivery that is late If your operation is simpler, we will say so and scope a smaller module set — the written scope decides before any build."
+  },
+  {
+   "q": "What exactly is included in the build?",
+   "a": "The core scope: store that converts plus the modules your workflow needs, dated milestones, staff training in Urdu/English, a written manual and the full source code at handover. Anything extra is added as a written module, never discovered mid-project."
+  },
+  {
+   "q": "Can it work in e-commerce brands conditions — slow internet, small screens?",
+   "a": "Yes — the system is mobile-first, works on low-end Android devices and keeps core functions usable on slow connections; offline-tolerant flows are built where the field reality demands them."
+  },
+  {
+   "q": "How is my data protected?",
+   "a": "Role-based access with audit trails, prepared statements for every query, hashed passwords, automatic daily backups and a security checklist before launch. Your data stays in your accounts, in your name."
+  },
+  {
+   "q": "How much does it cost and how fast?",
+   "a": "Published fixed rates: this build type starts at PKR 14,000 in PKR per core module, with bundles at PKR 20,000 and multi-module scopes quoted per dated milestone with a fixed total before the first invoice. Standard modules run 2–4 weeks; you see the free demo before any commitment."
+  }
+ ],
+ "cta": [
+  "Ready to automate your store's order flow?",
+  "Tell us how your e-commerce brands operates today — the workflow, the pain and the must-haves. We reply with a written scope, the fixed rate and a free demo built on data shaped like yours."
+ ],
+ "internal_links": [
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "pricing",
+   "href": "/pricing.html"
+  },
+  {
+   "label": "ai-agents",
+   "href": "/ai-agents.html"
+  },
+  {
+   "label": "pos-billing-inventory-software-pakistan",
+   "href": "/pos-billing-inventory-software-pakistan.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "e-commerce automation",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "What E-commerce Brands get in Pakistan",
+  "text": "E-commerce Brands: solves manual order processing and stock sync. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+  "note": "Pakistan builds include FBR POS/e-invoicing where applicable, PRA/SRB/KPRA sales-tax views, JazzCash/EasyPaisa/Raast payments and Urdu/English UI with staff training."
+ },
+ "scope": {
+  "title": "What the build includes",
+  "items": [
+   {
+    "title": "Modules in the order your work needs them",
+    "desc": "The core modules ship in the order your workflow needs them first, each with its own dated milestone in the written quote — nothing is discovered mid-project."
+   },
+   {
+    "title": "The reports the owner actually reads",
+    "desc": "The numbers that drive decisions — cash, stock, receivables or performance — on one screen, viewable from a phone each morning, not a monthly PDF."
+   },
+   {
+    "title": "Your data, migrated and reconciled",
+    "desc": "Existing records are imported line by line and reconciled with your team before go-live, so day one starts from real numbers, not an empty system."
+   },
+   {
+    "title": "Training in Urdu/English and a written manual",
+    "desc": "Your staff are trained in the language they work in, and get a written manual — the system keeps running after we leave."
+   }
+  ]
+ }
+}

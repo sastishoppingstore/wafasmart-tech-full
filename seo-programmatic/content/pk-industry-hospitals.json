@@ -1,0 +1,217 @@
+{
+ "h1": "AI Patient Booking Agent for Hospitals in Pakistan",
+ "aeo_answer": "Hospitals in Pakistan choose Wafa Smart Tech for AI patient booking agent for hospitals: fixed PKR rates from PKR 25,000, 3 free demo screens before any build, and 100% source-code handover at the end. We build on your actual workflow, train your staff in Urdu/English, and hand over the full system. WhatsApp +92 324 6627054.",
+ "intro": "Hospitals run on appointment throughput, and the front desk is the bottleneck: too many calls, too many no-shows, too much manual chasing. That is the gap a proper system fills. Wafa Smart Tech builds AI patient booking agent for hospitals for hospitals across Pakistan — fixed written rates, a free demo on data shaped like yours, and the full source code handed over at the end.",
+ "pains": [
+  {
+   "problem": "Call-centre overload",
+   "solution": "An AI agent absorbs the routine booking and FAQ volume so human agents handle complex cases."
+  },
+  {
+   "problem": "Patient no-shows",
+   "solution": "Automated reminders and confirmations reduce the empty-chair cost on every OPD roster."
+  },
+  {
+   "problem": "Walk-ins vs bookings chaos",
+   "solution": "A single booking system that blends online, WhatsApp and walk-in flows into one schedule."
+  }
+ ],
+ "features": [
+  {
+   "title": "High-volume booking agent",
+   "desc": "Handles the call and message load of a full OPD roster without a queue, in Urdu, English and Roman Urdu."
+  },
+  {
+   "title": "Slot management",
+   "desc": "Respects doctor schedules, buffers and capacity so a full room is never over-booked."
+  },
+  {
+   "title": "Reminder and no-show reduction",
+   "desc": "Automated confirmations and reminders for the slots that usually empty out."
+  },
+  {
+   "title": "Department and speciality routing",
+   "desc": "Patients are guided to the right department and speciality in the first exchange."
+  },
+  {
+   "title": "Reports for administration",
+   "desc": "Daily: bookings, no-shows, walk-ins and revenue by department, on one screen."
+  },
+  {
+   "title": "Secure, role-based",
+   "desc": "Access by department and role, with audit trails; source code delivered to the hospital."
+  }
+ ],
+ "comparison": {
+  "columns": [
+   "Wafa Smart Tech",
+   "Freelancer",
+   "Big agency"
+  ],
+  "rows": [
+   {
+    "label": "Starting price",
+    "wafa": "Published fixed rate, written before we start",
+    "freelancer": "Quoted per project — often rises mid-build",
+    "agency": "Retainer-heavy; quotes take weeks"
+   },
+   {
+    "label": "Demo before you pay",
+    "wafa": "3 free demo designs on your own brand",
+    "freelancer": "Rarely offered; portfolio only",
+    "agency": "Sometimes — on a long sales cycle"
+   },
+   {
+    "label": "Source code",
+    "wafa": "100% handover, yours in your name",
+    "freelancer": "Usually held by the freelancer",
+    "agency": "Often licensed, not owned"
+   },
+   {
+    "label": "Delivery commitment",
+    "wafa": "Dated milestones in the written quote",
+    "freelancer": "Depends on one person's schedule",
+    "agency": "Phases, but with change-order risk"
+   },
+   {
+    "label": "Support after launch",
+    "wafa": "30 days free + WhatsApp-first",
+    "freelancer": "Often none after handover",
+    "agency": "Paid support contracts only"
+   }
+  ]
+ },
+ "process": [
+  {
+   "step": "Workflow walkthrough",
+   "desc": "One WhatsApp call and a short survey of how your hospitals bills, stocks or books today — we map the workflow before touching code."
+  },
+  {
+   "step": "Free demo on your data shape",
+   "desc": "You see working screens with data shaped like yours before committing — the rule, not the exception."
+  },
+  {
+   "step": "Build in weekly sprints",
+   "desc": "One module per sprint with a live preview link; your staff test with real data each week."
+  },
+  {
+   "step": "Data migration + training",
+   "desc": "Existing records are imported and reconciled with you; staff are trained in Urdu/English with a written manual."
+  },
+  {
+   "step": "Go-live + handover",
+   "desc": "Launch, 30 days of free support and the full source code handed over to you."
+  }
+ ],
+ "pricing": [
+  {
+   "tier": "AI WhatsApp Agent",
+   "price": "PKR 25,000",
+   "includes": [
+    "Answers enquiries 24/7 in Urdu/English/Roman Urdu",
+    "Qualifies the lead and books the appointment",
+    "Handoff to your human when it is a big deal",
+    "Daily lead summary report"
+   ]
+  },
+  {
+   "tier": "AI Voice Receptionist",
+   "price": "PKR 25,000",
+   "includes": [
+    "Answers phone calls day and night",
+    "Answers your top questions from your data",
+    "Call summaries on WhatsApp",
+    "Transfers urgent calls to you"
+   ]
+  },
+  {
+   "tier": "Full Automation Bundle",
+   "price": "Custom",
+   "includes": [
+    "WhatsApp agent + voice receptionist + internal alerts",
+    "Automated follow-ups for every lead",
+    "Reports: missed leads, response times, bookings",
+    "Monthly tuning included"
+   ]
+  }
+ ],
+ "pricing_note": "Builds for hospitals start at PKR 25,000 on the published rate card; two-module bundles run PKR 25,000, and larger multi-module scopes are quoted per dated milestone with a fixed total before the first invoice. The written quote is the final number.",
+ "faqs": [
+  {
+   "q": "Is AI patient booking agent for hospitals the right fit for a hospitals?",
+   "a": "It is built for hospitals operations: Hospitals run on appointment throughput, and the front desk is the bottleneck: too many calls, too many no-shows, too much manual chasing If your operation is simpler, we will say so and scope a smaller module set — the written scope decides before any build."
+  },
+  {
+   "q": "What exactly is included in the build?",
+   "a": "The core scope: high-volume booking agent plus the modules your workflow needs, dated milestones, staff training in Urdu/English, a written manual and the full source code at handover. Anything extra is added as a written module, never discovered mid-project."
+  },
+  {
+   "q": "Can it work in hospitals conditions — slow internet, small screens?",
+   "a": "Yes — the system is mobile-first, works on low-end Android devices and keeps core functions usable on slow connections; offline-tolerant flows are built where the field reality demands them."
+  },
+  {
+   "q": "How is my data protected?",
+   "a": "Role-based access with audit trails, prepared statements for every query, hashed passwords, automatic daily backups and a security checklist before launch. Your data stays in your accounts, in your name."
+  },
+  {
+   "q": "How much does it cost and how fast?",
+   "a": "Published fixed rates: this build type starts at PKR 25,000 in PKR per core module, with bundles at PKR 25,000 and multi-module scopes quoted per dated milestone with a fixed total before the first invoice. Standard modules run 2–4 weeks; you see the free demo before any commitment."
+  }
+ ],
+ "cta": [
+  "Ready to cut hospital no-shows?",
+  "Tell us how your hospitals operates today — the workflow, the pain and the must-haves. We reply with a written scope, the fixed rate and a free demo built on data shaped like yours."
+ ],
+ "internal_links": [
+  {
+   "label": "services-directory",
+   "href": "/services-directory.html"
+  },
+  {
+   "label": "pricing",
+   "href": "/pricing.html"
+  },
+  {
+   "label": "ai-agents",
+   "href": "/ai-agents.html"
+  },
+  {
+   "label": "pos-billing-inventory-software-pakistan",
+   "href": "/pos-billing-inventory-software-pakistan.html"
+  },
+  {
+   "label": "contact",
+   "href": "/contact.html"
+  }
+ ],
+ "schema": {
+  "service_type": "AI patient booking agent for hospitals",
+  "area": "Pakistan"
+ },
+ "local_block": {
+  "title": "What Hospitals get in Pakistan",
+  "text": "Hospitals: solves call-centre overload and patient no-shows. Pakistan context — FBR POS/e-invoicing where relevant, PRA/SRB/KPRA sales tax, JazzCash/EasyPaisa/Raast, Urdu/English UI and staff training.",
+  "note": "Pakistan builds include FBR POS/e-invoicing where applicable, PRA/SRB/KPRA sales-tax views, JazzCash/EasyPaisa/Raast payments and Urdu/English UI with staff training."
+ },
+ "scope": {
+  "title": "What the build includes",
+  "items": [
+   {
+    "title": "Modules in the order your work needs them",
+    "desc": "The core modules ship in the order your workflow needs them first, each with its own dated milestone in the written quote — nothing is discovered mid-project."
+   },
+   {
+    "title": "The reports the owner actually reads",
+    "desc": "The numbers that drive decisions — cash, stock, receivables or performance — on one screen, viewable from a phone each morning, not a monthly PDF."
+   },
+   {
+    "title": "Your data, migrated and reconciled",
+    "desc": "Existing records are imported line by line and reconciled with your team before go-live, so day one starts from real numbers, not an empty system."
+   },
+   {
+    "title": "Training in Urdu/English and a written manual",
+    "desc": "Your staff are trained in the language they work in, and get a written manual — the system keeps running after we leave."
+   }
+  ]
+ }
+}

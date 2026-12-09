@@ -137,7 +137,7 @@ Har **Order Now / Get Quote / WhatsApp** button `wa.me/923246627054` par service
 
 ## 9. Notes / upgrade path
 
-- `info@wafasmart.tech` email placeholder hai — apna email site par chahiye to `site.js` me edit karein
+- `devcommunitypk@gmail.com` email placeholder hai — apna email site par chahiye to `site.js` me edit karein
 - Images: AI-generated 3D renders (raw PNG) → **responsive WebP only** (480/880 cards, 800/1280/1600 hero). No heavy PNG fallbacks; OG cover is optimised JPEG (~155 KB).
 - Bara upgrade chahiye (real DB, email API, user accounts): same structure par Node/PHP backend add ho sakta hai — `data/content.json` already ready-made feed hai
 

@@ -38,6 +38,17 @@ function asset(rel) {
   try { h = crypto.createHash("md5").update(fs.readFileSync(path.join(OUT, "assets", rel))).digest("hex").slice(0, 8); } catch (e) { }
   return "/tools/assets/" + rel + "?v=" + h;
 }
+/* the index-only stylesheet + script live beside the home sources, not in dist/tools/assets.
+   `file` is the hashed basename so the copy below and the link in the HTML always agree —
+   writing the unhashed name while linking the hashed one 404s the index stylesheet. */
+function toolSrcAsset(rel) {
+  let h = "1";
+  try { h = crypto.createHash("md5").update(fs.readFileSync(path.join(__dirname, "src", rel))).digest("hex").slice(0, 8); } catch (e) { }
+  const flat = rel.replace(/\//g, "-");
+  const ext = flat.split(".").pop();
+  const base = flat.replace(/\.(css|js)$/, "") + "." + h + "." + ext;
+  return { url: "/assets/" + (/\.css$/.test(flat) ? "css/" : "js/") + base, file: base };
+}
 
 /* ---------- per-tool PWA ----------
    Each tool page links its own manifest, so "install app" on the speed test puts the
@@ -89,13 +100,32 @@ function toolManifest(t) {
   };
 }
 
-/* ---------- layout capture from existing pages (read-only) ---------- */
+/* ---------- layout capture from existing pages (read-only) ----------
+   The single-tool and category pages keep the pre-2026 site chrome, which this build
+   has always lifted out of dist/services.html. redesign-home.js now rewrites that file
+   with the new shell, so when the legacy markup is gone the identical chrome is read
+   back out of an already-built tool page instead — those pages stay byte-for-byte
+   unchanged either way, and nothing here writes outside dist/tools/. */
+const LEGACY_HDR = /<header class="hdr">[\s\S]*?<\/header>/;
+const LEGACY_FOOT = /<footer>[\s\S]*?<\/footer>/;
+const SAMPLE_TOOL = "age-calculator";
 function layout() {
   const h = fs.readFileSync(path.join(DIST, "services.html"), "utf8");
-  const env = (h.match(/<body[^>]*>(.*?)<header/i) || [ , ""])[1];
-  const bodyAttrs = (h.match(/<body([^>]*)>/i) || [ , ' dir="ltr"'])[1];
-  const hdr = (h.match(/<header class="hdr">[\s\S]*?<\/header>/) || [""])[0];
-  const foot = (h.match(/<footer>[\s\S]*?<\/footer>/) || [""])[0];
+  let env = (h.match(/<body[^>]*>(.*?)<header/i) || [ , ""])[1];
+  let bodyAttrs = (h.match(/<body([^>]*)>/i) || [ , ' dir="ltr"'])[1];
+  let hdr = (h.match(LEGACY_HDR) || [""])[0];
+  let foot = (h.match(LEGACY_FOOT) || [""])[0];
+  if (!hdr || !foot) {
+    /* services.html was redesigned: fall back to a tools page built from it earlier */
+    const sample = path.join(OUT, SAMPLE_TOOL + ".html");
+    if (fs.existsSync(sample)) {
+      const p = fs.readFileSync(sample, "utf8");
+      hdr = (p.match(LEGACY_HDR) || [""])[0];
+      foot = (p.match(LEGACY_FOOT) || [""])[0];
+      bodyAttrs = (p.match(/<body([^>]*)>/i) || [ , ' dir="ltr"'])[1];
+      env = (p.match(/<body[^>]*>([\s\S]*?)<header/i) || [ , ""])[1];
+    }
+  }
   if (!hdr || !foot) throw new Error("Could not find header/footer in dist/services.html — is dist built?");
   return { env, bodyAttrs, hdr, foot };
 }
@@ -127,13 +157,15 @@ function toolsFooter(footBase) {
   return f;
 }
 
-/* ---------- shared head ---------- */
-function metaHead({ title, desc, keywords, canonical, page, ogType = "website", manifest, appTitle }) {
+/* ---------- shared head ----------
+   opts.shell is used by the tools INDEX page only: it links the hashed home CSS +
+   JS named in src/home2026/asset-manifest.json plus build/src/tools2026/tools-index.css,
+   and skips the stylesheets that exist for the single-tool UI (tools.css, tools-3d.css). */
+function metaHead({ title, desc, keywords, canonical, page, ogType = "website", manifest, appTitle, shell }) {
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>${esc(title)}</title>
+${shell ? `<script>document.documentElement.classList.add("js")</script>\n` : ""}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <link rel="canonical" href="${canonical}">
 <link rel="alternate" hreflang="en" href="${canonical}"><link rel="alternate" hreflang="ur" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${canonical}">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -141,15 +173,19 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}"><meta property="og:image" content="${BRAND.og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BRAND.og}">
-<meta name="theme-color" content="#050d20"><meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="${shell ? "#070B16" : "#050d20"}"><meta name="format-detection" content="telephone=no">
 <meta name="author" content="${esc(BRAND.name)}, Lahore">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32"><link rel="icon" href="/assets/img/favicon-16.png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"><link rel="manifest" href="${manifest || "/manifest.webmanifest"}">
 ${appTitle ? `<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="${esc(appTitle)}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">` : ""}
-<link rel="preload" href="/assets/css/styles.css" as="style"><link rel="stylesheet" href="/assets/css/styles.css">
+${shell
+    ? `<link rel="preload" href="${esc(HOME_MANIFEST.css)}" as="style"><link rel="stylesheet" href="${esc(HOME_MANIFEST.css)}">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="dns-prefetch" href="https://cdn.jsdelivr.net"><link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+<link rel="stylesheet" href="${toolSrcAsset("tools2026/tools-index.css").url}">`
+    : `<link rel="preload" href="/assets/css/styles.css" as="style"><link rel="stylesheet" href="/assets/css/styles.css">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="dns-prefetch" href="https://cdn.jsdelivr.net"><link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
 <link rel="stylesheet" href="${asset("tools.css")}">
-<link rel="stylesheet" href="${asset("tools-3d.css")}">`;
+<link rel="stylesheet" href="${asset("tools-3d.css")}">`}`;
 }
 
 const ldWebApp = t => ({ "@context": "https://schema.org", "@type": "WebApplication", name: t.name + " — " + BRAND.name,
@@ -240,7 +276,150 @@ ${t.built ? `<script src="${asset("t/" + t.slug + ".js")}" defer></script>` : ""
 `;
 }
 
-/* ---------- hub page ---------- */
+/* ---------- tools INDEX page: 2026 home design (index only) ----------
+   The hub is restyled to match build/redesign-home.js. It reuses the home shell
+   (tokens, sticky header, drawer, footer, language toggle, reveal-on-scroll) by
+   linking the hashed home assets named in src/home2026/asset-manifest.json, then
+   adds one index-only stylesheet. Single-tool pages, category landing pages and
+   every other page keep the markup and shared assets they already had. */
+const HOME_MANIFEST = (() => {
+  try { return require(path.join(__dirname, "src", "home2026", "asset-manifest.json")); }
+  catch (e) { return { css: "/assets/css/home2026.css", js: "/assets/js/home2026.js" }; }
+})();
+const SITE = require(path.join(__dirname, "src", "data", "site.js"));
+const WA_HOME = "https://wa.me/" + SITE.contact.whatsapp;
+const waHome = msg => WA_HOME + "?text=" + encodeURIComponent(msg);
+
+const ICON2 = {
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/>',
+  plane: '<path d="M10.5 13.5 3 11l1.5-2 5.5 1 4-4.5a2 2 0 0 1 3 3l-4.5 4 1 5.5-2 1.5-2.5-7.5Z"/>',
+  rocket: '<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M14 4c3-2 6-2 6-2s0 3-2 6l-7 7-4-4Z"/><circle cx="15" cy="9" r="1.6"/>',
+  play: '<circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  shield: '<path d="M12 2 4 5.5V11c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5.5Z"/><path d="m9 12 2 2 4-4"/>',
+  mail: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+  phonecall: '<path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5 5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4.5 5a2 2 0 0 1 2-2Z"/>',
+  pin: '<path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  layers: '<path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"/>',
+  cart: '<circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M2 3h3l2.4 12.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 2-1.6L21 7H6"/>',
+  building: '<rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/>',
+  calculator: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18.5h8"/>',
+  news: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 16h6"/>',
+  whatsapp: '<path d="M12 2a10 10 0 0 0-8.6 15L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path d="M8.5 8.5c.3-.8 2 1 2.3 1.6.2.5-.6 1-.8 1.3-.1.3 1 2 2.3 2.7.5.3 1-.6 1.4-.6.4 0 1.8 1 1.6 1.5-.3.7-1.4 1-2.2.9-2.2-.4-4.4-2.6-4.9-4.6-.2-.8.1-1.9.8-2.8Z"/>'
+};
+function ic(name) {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON2[name] || ICON2.layers}</svg>`;
+}
+/* bilingual leaf span — matches redesign-home.js so the home language toggle can
+   swap textContent on LEAF nodes only and never wipe markup */
+const bl = (en, ur) => `<span data-en="${esc(en)}" data-ur="${esc(ur || en)}">${esc(en)}</span>`;
+
+const NAV_HOME = [
+  ["/", "Home", "ہوم"],
+  ["/about.html", "About", "تعارف"],
+  ["/services.html", "Services", "سروسز"],
+  ["/#industries", "Industries", "صنعتیں"],
+  ["/portfolio.html", "Our Work", "ہمارا کام"],
+  ["/demos.html", "Demos", "ڈیمو"],
+  ["/contact.html", "Contact", "رابطہ"]
+];
+function homeAnnounce() {
+  return `<div class="w-announce">
+  <div class="w-wrap"><div class="in"><span class="dot" aria-hidden="true"></span>${bl("Your Digital Ideas. Our Technology. Real Business Solutions.", "آپ کے ڈیجیٹل آئیڈیاز۔ ہماری ٹیکنالوجی۔ حقیقی کاروباری حل۔")}</div></div>
+</div>`;
+}
+function homeHeader(active) {
+  const link = ([href, en, ur]) => `<a href="${esc(href)}"${href === active ? ' aria-current="page"' : ""}>${bl(en, ur)}</a>`;
+  return `<header class="w-header">
+  <div class="w-wrap">
+    <a class="w-logo" href="/">
+      <img src="/assets/img/logo-mark.webp" alt="" width="36" height="36">
+      <span class="lw"><b>WAFA<i>.</i>SMART</b><small>TECH</small></span>
+    </a>
+    <nav class="w-nav" aria-label="Primary">${NAV_HOME.map(link).join("")}</nav>
+    <div class="w-actions">
+      <button class="w-lang" type="button" data-lang-toggle title="Switch language / زبان بدلیں">اردو</button>
+      <a class="w-btn w-btn-gold w-btn-sm" href="/demos.html">${ic("play")}${bl("Free Demo", "فری ڈیمو")}</a>
+      <a class="w-btn w-btn-cyan w-btn-sm" href="/contact.html">${ic("rocket")}${bl("Start Your Project", "اپنا پروجیکٹ شروع کریں")}</a>
+      <button class="w-burger" type="button" aria-label="Open menu" aria-controls="w-drawer" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="w-drawer" id="w-drawer" aria-hidden="true">
+  <div class="veil"></div>
+  <div class="panel">
+    <button class="x" type="button" aria-label="Close menu">${ic("close")}</button>
+    ${NAV_HOME.map(link).join("")}
+    <button class="w-lang w-lang-drawer" type="button" data-lang-toggle>اردو</button>
+    <a class="w-btn w-btn-cyan" style="margin-top:10px" href="/contact.html">${ic("rocket")}${bl("Start Your Project", "پروجیکٹ شروع کریں")}</a>
+    <a class="w-btn w-btn-wa" style="margin-top:4px" href="${esc(waHome("Assalam o Alaikum Wafa Smart Tech! I want a project quote."))}" target="_blank" rel="noopener">${ic("whatsapp")}${bl("WhatsApp us", "واٹس ایپ کریں")}</a>
+  </div>
+</div>`;
+}
+function homeFooter() {
+  const year = new Date().getFullYear();
+  const E = SITE.contact.email, P = SITE.contact.phoneRaw.replace(/\s/g, ""), D = SITE.contact.whatsappDisplay, M = SITE.contact.mapQuery;
+  return `<footer class="w-footer">
+  <div class="w-wrap">
+    <div class="w-foot-grid">
+      <div class="w-foot-about">
+        <a class="w-logo" href="/"><img src="/assets/img/logo-mark.webp" alt="" width="36" height="36"><span class="lw"><b>WAFA<i>.</i>SMART</b><small>TECH</small></span></a>
+        <p>${bl("Building intelligent digital experiences, business software and AI-powered solutions.", "ذہین ڈیجیٹل تجربات، بزنس سوفٹ ویئر اور اے آئی سے چلنے والے حل تیار کرنا۔")}</p>
+        <div class="w-social">
+          <a href="${esc(waHome("Assalam o Alaikum Wafa Smart Tech!"))}" target="_blank" rel="noopener" aria-label="WhatsApp">${ic("whatsapp")}</a>
+          <a href="mailto:${esc(E)}" aria-label="Email">${ic("mail")}</a>
+          <a href="tel:${esc(P)}" aria-label="Call">${ic("phonecall")}</a>
+        </div>
+      </div>
+      <div>
+        <h2 class="w-foot-h">${bl("Company", "کمپنی")}</h2>
+        <a href="/about.html">${bl("About", "تعارف")}</a>
+        <a href="/portfolio.html">${bl("Our Work", "ہمارا کام")}</a>
+        <a href="/#industries">${bl("Industries", "صنعتیں")}</a>
+        <a href="/blog.html">${bl("Guides", "گائیڈز")}</a>
+        <a href="/contact.html">${bl("Contact", "رابطہ")}</a>
+      </div>
+      <div>
+        <h2 class="w-foot-h">${bl("Services", "سروسز")}</h2>
+        <a href="/website-design.html">${bl("Web Development", "ویب ڈیولپمنٹ")}</a>
+        <a href="/management-system.html">${bl("ERP & CRM", "ERP اور CRM")}</a>
+        <a href="/pos-billing.html">${bl("POS Systems", "POS سسٹمز")}</a>
+        <a href="/travel-agency.html">${bl("Travel Portals", "ٹریول پورٹلز")}</a>
+        <a href="/ai-agents.html">${bl("AI Solutions", "اے آئی حل")}</a>
+      </div>
+      <div>
+        <h2 class="w-foot-h">${bl("Resources", "ریسورسز")}</h2>
+        <a href="/demos.html">${bl("Live Demos", "لائیو ڈیمو")}</a>
+        <a href="/tools/index.html">${bl("Free Tools", "فری ٹولز")}</a>
+        <a href="/pricing.html">${bl("Pricing", "قیمتیں")}</a>
+        <a href="/sitemap.xml">${bl("Sitemap", "سائٹ میپ")}</a>
+      </div>
+      <div class="w-foot-contact">
+        <h2 class="w-foot-h">${bl("Contact", "رابطہ")}</h2>
+        <a href="${esc(WA_HOME)}" target="_blank" rel="noopener">${ic("whatsapp")} ${esc(D)}</a>
+        <a href="mailto:${esc(E)}">${ic("mail")} ${esc(E)}</a>
+        <a href="https://maps.google.com/?q=${encodeURIComponent(M)}" target="_blank" rel="noopener">${ic("pin")} ${bl("Lahore, Pakistan", "لاہور، پاکستان")}</a>
+        <a href="/contact.html">${ic("clock")} ${bl("Mon – Sat · 10:00 – 20:00", "پیر – ہفتہ · ۱۰ تا ۲۰ بجے")}</a>
+      </div>
+    </div>
+    <div class="w-foot-bottom">
+      <span>© ${year} ${esc(SITE.brand.name)}. ${bl("All rights reserved.", "جملہ حقوق محفوظ ہیں۔")}</span>
+      <div class="links">
+        <a href="/privacy.html">${bl("Privacy Policy", "پرائیویسی پالیسی")}</a>
+        <a href="/terms.html">${bl("Terms & Conditions", "شرائط و ضوابط")}</a>
+        <a href="#top" data-backtop>${bl("Back to top", "اوپر جائیں")} ↑</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button class="w-top" type="button" aria-label="Back to top">${ic("arrow")}</button>
+<a class="w-fab" href="${esc(waHome("Assalam o Alaikum Wafa Smart Tech! I need help with a website or software."))}" target="_blank" rel="noopener" aria-label="Chat now on WhatsApp">${ic("whatsapp")}<span>${bl("Chat now", "چیٹ کریں")}</span></a>`;
+}
+
+/* ---------- icons ---------- */
 const ICONS = {
   image: '<path d="M4 5h16v14H4z"/><path d="m5 17 5-6 3 3.5L16 11l3 6"/><circle cx="9" cy="9" r="1.3"/>',
   pdf: '<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><path d="M10 13h4M10 17h4"/>',
@@ -264,50 +443,129 @@ const CARD_BLURB = {
   "compress-image": "Hit an exact 20/50/100/200 KB target",
   "building-material-calculator": "Bricks, cement, steel, sand & city cost",
 };
-/* hub cards: prefer a hand-tuned line, else the first clause of the page's `short` */
 function blurbOf(t) {
   const s = (t.short || "").split(/ — |;|\u2014 /)[0];
   if (s.length <= 62) return s;
   const cut = s.slice(0, 60);
   return cut.slice(0, Math.max(cut.lastIndexOf(" "), cut.lastIndexOf(","))) + "…";
 }
-function hubPage(L) {
+/* the Roman-Urdu line published in the tools config is shown as-is in the Urdu view;
+   no English gloss is invented for it, since HUB.intro already covers that copy */
+const CAT_UR = { image: "امیج ٹولز", pdf: "پی ڈی ایف ٹولز", calc: "کیلکولیٹرز", text: "ٹیکسٹ اینڈ یوٹیلیٹیز" };
+/* index-only copy — the English halves restate HUB.h1 / HUB.intro / the privacy
+   line from the tools config, the Urdu halves translate them */
+const COPY = {
+  eyebrow: ["Free · private · in your browser", "مفت · نجی · آپ کے براؤزر میں"],
+  leadEn: "Every tool on this page runs entirely inside your browser — no upload, no account, no watermark and nothing to install. Search below, or browse Image tools, PDF tools, Calculators and Text & utilities.",
+  leadUr: "اس صفحے کا ہر ٹول مکمل طور پر آپ کے براؤزر میں چلتا ہے — کوئی اپلوڈ نہیں، کوئی اکاؤنٹ نہیں، کوئی واٹر مارک نہیں اور کچھ انسٹال کرنے کی ضرورت نہیں۔ نیچے تلاش کریں، یا امیج ٹولز، پی ڈی ایف ٹولز، کیلکولیٹرز اور ٹیکسٹ اینڈ یوٹیلیٹیز دیکھیں۔",
+  privacyUr: "آپ کی فائلیں آپ کے ڈیوائس سے باہر نہیں جاتیں — ہر کام آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔",
+  searchPh: "Search: compress, pdf, qr, bmi, zakat…",
+  searchPhUr: "تلاش: کمپریس، پی ڈی ایف، کیو آر، بی ایم آئی، زکوٰۃ…",
+  searchLabel: ["Search tools", "ٹولز تلاش کریں"],
+  countAll: n => `${n} tools`, countAllUr: n => `${n} ٹولز`,
+  countOne: "1 tool matches", countOneUr: "۱ ٹول ملا",
+  countMany: "{n} tools match", countManyUr: "{n} ٹولز ملے",
+  countZeroUr: "کوئی ٹول نہیں ملا",
+  hintEn: "Type to narrow the list — every card opens its own tool page.",
+  hintUr: "لسٹ چھوٹی کرنے کے لیے ٹائپ کریں — ہر کارڈ اپنے ٹول صفحے پر کھلتا ہے۔",
+  noResEn: "No tools match that search yet — try “pdf”, “image” or “calc”.",
+  noResUr: "اس تلاش سے کوئی ٹول نہیں ملا — “پی ڈی ایف”، “امیج” یا “کیلک” آزما کر دیکھیں۔",
+  clear: ["Clear search", "تلاش صاف کریں"],
+  allTools: ["All Free Tools", "تمام فری ٹولز"],
+  allCat: (n, c) => `All ${n} ${c.toLowerCase()}`,
+  allCatUr: (n, c) => `${n} ${CAT_UR[c]} — سب دیکھیں`,
+  skip: ["Skip to content", "مواد پر جائیں"]
+};
+const TOOL_IC = {
+  "image-to-pdf": "layers", "pdf-to-images": "layers", "merge-pdf": "layers", "split-pdf": "layers",
+  "delete-pdf-pages": "layers", "extract-pdf-pages": "layers",
+  "image-resizer": "search", "compress-image": "search", "jpg-to-png": "search", "png-to-jpg": "search",
+  "webp-to-jpg": "search", "heic-to-jpg": "search", "crop-image": "search", "rotate-flip-image": "search",
+  "add-watermark": "shield", "image-to-base64": "news", "passport-size-photo-maker": "shield",
+  "image-size-adjuster": "search", "resize-compress-image": "search",
+  "bmi-calculator": "calculator", "calorie-calculator": "calculator", "water-intake-calculator": "calculator",
+  "ideal-weight-calculator": "calculator", "age-calculator": "clock", "percentage-calculator": "calculator",
+  "discount-calculator": "cart", "emi-loan-calculator": "calculator", "gpa-cgpa-calculator": "calculator",
+  "zakat-calculator": "calculator", "khums-calculator": "calculator", "uae-vat-calculator": "calculator",
+  "pakistan-salary-tax-calculator": "calculator", "gym-calculator": "calculator",
+  "building-material-calculator": "building",
+  "word-counter": "news", "case-converter": "news", "remove-duplicate-lines": "news",
+  "lorem-ipsum-generator": "news", "qr-code-generator": "search", "password-generator": "shield",
+  "json-formatter": "layers", "unit-converter": "calculator", "internet-speed-test": "play"
+};
+const CAT_ACC = { image: "gold", pdf: "blue", calc: "violet", text: "cyan" };
+
+/* ---------- tools index body ---------- */
+const CAT_KICKER = { image: "Picture work", pdf: "Document work", calc: "Everyday maths", text: "Text & utilities" };
+const CAT_KICKER_UR = { image: "تصویری کام", pdf: "دستاویزی کام", calc: "روزمرہ حساب", text: "ٹیکسٹ اینڈ یوٹیلیٹیز" };
+const HUB_H1_UR = "فری آن لائن ٹولز — کوئی اپلوڈ نہیں، کوئی سائن اپ نہیں";
+
+function hubPage() {
+  const built = TOOLS.filter(t => t.built);
+  const total = built.length;
   const byCat = {};
-  TOOLS.forEach(t => (byCat[t.cat] = byCat[t.cat] || []).push(t));
-  const ACC = {image:'var(--t3d-gold)',pdf:'var(--t3d-blue)',calc:'var(--t3d-purple)',text:'var(--t3d-cyan)'};
-  const cards = cat => byCat[cat].map(t => {
-    const ic = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[t.cat] || ICONS.def}</svg>`;
-    return t.built
-      ? `<a class="t3d-card" style="--t3d-acc:${ACC[cat]||'var(--t3d-gold)'}" href="/tools/${t.slug}" data-search="${esc((t.name + " " + (t.kw || []).join(" ")).toLowerCase())}"><span class="t3d-ic">${ic}</span><span class="t3d-txt"><b>${esc(t.name)}</b><small>${esc(CARD_BLURB[t.slug] || blurbOf(t))}</small></span></a>`
-      : `<span class="t3d-card" style="--t3d-acc:${ACC[cat]||'var(--t3d-gold)'};opacity:.6" aria-disabled="true"><span class="t3d-ic">${ic}</span><span class="t3d-txt"><b>${esc(t.name)}</b><small>Coming soon</small></span></span>`;
+  built.forEach(t => (byCat[t.cat] = byCat[t.cat] || []).push(t));
+  const card = t => {
+    const icn = ic(TOOL_IC[t.slug] || "layers");
+    const term = esc((t.name + " " + (t.kw || []).join(" ")).toLowerCase());
+    return `<a class="wt-card ${t.cat} w-reveal" href="/tools/${esc(t.slug)}" data-search="${term}" data-cat="${t.cat}"><span class="wt-ic">${icn}</span><span class="wt-txt"><b lang="en">${esc(t.name)}</b><small>${esc(CARD_BLURB[t.slug] || blurbOf(t))}</small></span>${ic("arrow").replace("<svg ", '<svg class="wt-go" ')}</a>`;
+  };
+  const secs = Object.keys(CATS).filter(c => byCat[c]).map((c, i) => {
+    const list = byCat[c], n = list.length, cp = CATPAGES[c];
+    return `<section class="w-sec wt-cat${i === 0 ? " first" : ""}" id="${esc(c)}-tools" data-cat="${c}" data-count="${n}">
+  <div class="w-wrap">
+    <div class="wt-cat-head">
+      <div class="wt-titles">
+        <span class="w-kicker">${bl(CAT_KICKER[c], CAT_KICKER_UR[c])}</span>
+        <h2 lang="en">${esc(CATS[c])}</h2>
+      </div>
+      ${cp ? `<a class="wt-cat-all" href="/tools/${esc(cp.file)}.html">${bl(COPY.allCat(n, CATS[c]), COPY.allCatUr(n, c))}${ic("arrow")}</a>` : ""}
+    </div>
+    <div class="wt-grid">
+${list.map(card).join("\n")}
+    </div>
+  </div>
+</section>`;
   }).join("\n");
-  const secs = Object.keys(CATS).map(c => `<section data-cat="${c}"><h2 class="cat-h2">${esc(CATS[c])}${CATPAGES[c] ? ` <a class="cat-all" href="/tools/${CATPAGES[c].file}.html">All ${TOOLS.filter(t => t.cat === c && t.built).length} ${esc(CATS[c].toLowerCase())} ›</a>` : ""}</h2><div class="t3d-persp"><div class="t3d-hub-grid">${cards(c)}</div></div></section>`).join("\n");
-  const body = `${L.env}${L.hdr}<main id="main" class="tools-main">
-<div class="wrap"><nav class="bcrumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a><span aria-hidden="true">›</span><span>Free Tools</span></nav></div>
-<div class="wrap tool-hero">
-  <span class="eyebrow">Free · private · works offline after first load</span>
-  <h1>${esc(HUB.h1)}</h1>
-  <p class="sub">${esc(HUB.intro)}</p>
-  ${PRIVACY_SVG}
-  <span class="ru" data-ru lang="ros">${esc(HUB.ur)}</span>
-  <div class="hub-search"><label class="sr-only" for="q">Search tools</label><input type="search" id="q" placeholder="Search: compress, pdf, qr, bmi, zakat…" autocomplete="off"><span class="hint" aria-hidden="true">${TOOLS.length} tools</span></div>
-</div>
-<div class="wrap">${secs}
-<p id="no-res" class="hint" hidden>No tools match that search yet — try “pdf”, “image” or “calc”.</p>
-</div>
+  const body = `<a class="w-skip" href="#main">${bl(...COPY.skip)}</a>
+<div class="w-bg" aria-hidden="true"><span class="w-orb o1"></span><span class="w-orb o2"></span><span class="w-orb o3"></span></div>
+${homeAnnounce()}
+${homeHeader("/tools/index.html")}
+<main id="main" class="tools-main">
+<section class="wt-hero">
+  <div class="w-wrap">
+    <span class="w-eyebrow">${ic("shield")}${bl(...COPY.eyebrow)}</span>
+    <h1>${bl(HUB.h1, HUB_H1_UR)}</h1>
+    <p class="wt-lead">${bl(COPY.leadEn, COPY.leadUr)}</p>
+    <p class="wt-note">${ic("shield")}${bl(BRAND.privacy, COPY.privacyUr)}</p>
+    <p class="wt-ur" lang="ur-PK" hidden>${esc(HUB.ur)}</p>
+    <div class="hub-search wt-search">
+      <label class="w-sr" for="q">${bl(...COPY.searchLabel)}</label>
+      ${ic("search").replace("<svg ", '<svg class="wt-mag" ')}
+      <input type="search" id="q" name="q" class="wt-q" placeholder="${esc(COPY.searchPh)}" data-ph-en="${esc(COPY.searchPh)}" data-ph-ur="${esc(COPY.searchPhUr)}" data-total="${total}" autocomplete="off" aria-describedby="q-hint">
+      <button class="wt-clear" type="button" id="q-clear" aria-label="${esc(COPY.clear[0])}" data-al-en="${esc(COPY.clear[0])}" data-al-ur="${esc(COPY.clear[1])}" hidden>${ic("close")}</button>
+      <span class="wt-count" id="q-count" role="status" aria-live="polite"><span data-en="${esc(COPY.countAll(total))}" data-one-en="${esc(COPY.countOne)}" data-many-en="${esc(COPY.countMany)}" data-ur="${esc(COPY.countAllUr(total))}" data-one-ur="${esc(COPY.countOneUr)}" data-many-ur="${esc(COPY.countManyUr)}" data-zero-ur="${esc(COPY.countZeroUr)}">${esc(COPY.countAll(total))}</span></span>
+    </div>
+    <p class="wt-hint" id="q-hint">${bl(COPY.hintEn, COPY.hintUr)}</p>
+  </div>
+</section>
+${secs}
+<div class="w-wrap"><p class="wt-empty" id="no-res" hidden><span data-en="${esc(COPY.noResEn)}" data-ur="${esc(COPY.noResUr)}">${esc(COPY.noResEn)}</span></p></div>
 </main>`;
-  const toolListLd = { "@context": "https://schema.org", "@type": "ItemList", name: "Free Online Tools — " + BRAND.name, itemListElement: TOOLS.filter(t => t.built).map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: url(t.slug) })) };
+  const toolListLd = { "@context": "https://schema.org", "@type": "ItemList", name: "Free Online Tools — " + BRAND.name, itemListElement: built.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: url(t.slug) })) };
   return `<!doctype html>
 <html lang="en" dir="ltr" data-page="tools/index.html">
 <head>
-${metaHead({ title: HUB.title, desc: HUB.desc, keywords: HUB.kw, canonical: url("index") })}
+${metaHead({ title: HUB.title, desc: HUB.desc, keywords: HUB.kw, canonical: url("index"), shell: true })}
 ${ldScripts([ldCrumb(null, "index"), toolListLd])}
 </head>
-<body${L.bodyAttrs}>${body}
-${L.foot}
-<script src="/assets/js/main.js" defer></script>
+<body class="w-body" id="top">
+${body}
+${homeFooter()}
+<script src="${esc(HOME_MANIFEST.js)}" defer></script>
+${HOME_MANIFEST.fx ? `<script src="${esc(HOME_MANIFEST.fx)}" defer></script>` : ""}
 <script src="${asset("tools.js")}" defer></script>
-<script src="${asset("tools-3d.js")}" defer></script>
+<script src="${toolSrcAsset("tools2026/tools-index.js").url}" defer></script>
 </body></html>
 `;
 }
@@ -395,13 +653,28 @@ function build(slugs) {
     fs.readdirSync(CFGD).filter(f => f.endsWith(".json")).forEach(f => fs.copyFileSync(path.join(CFGD, f), path.join(OUT, "assets", "config", f)));
   }
   const L = layout();
-  const H = { ...L, hdr: toolsHeader(L.hdr, true), foot: toolsFooter(L.foot) };
+  /* publish the index-only stylesheet next to the home assets (hashed name, same cache
+     rules); no other page links it, so the shared tools.css stays untouched */
+  ensure(path.join(DIST, "assets", "css"));
+  ensure(path.join(DIST, "assets", "js"));
+  fs.copyFileSync(path.join(__dirname, "src", "tools2026", "tools-index.css"),
+    path.join(DIST, "assets", "css", toolSrcAsset("tools2026/tools-index.css").file));
+  fs.copyFileSync(path.join(__dirname, "src", "tools2026", "tools-index.js"),
+    path.join(DIST, "assets", "js", toolSrcAsset("tools2026/tools-index.js").file));
+  /* the index page renders its own home-style shell — this is the only output of a
+     plain run that changes; everything below keeps the chrome it already had */
+  fs.writeFileSync(path.join(OUT, "index.html"), hubPage());
+  /* B is the legacy chrome for single-tool + category pages; those paths are only
+     rewritten when their slugs/files are named on the command line, so a plain run
+     leaves every one of them exactly as it was. */
   const B = { ...L, hdr: toolsHeader(L.hdr, false), foot: toolsFooter(L.foot) };
-  fs.writeFileSync(path.join(OUT, "index.html"), hubPage(H));
+  const rebuild = new Set(slugs);
   Object.keys(CATPAGES).forEach(cat => {
-    const html = catPage(cat, B);
-    fs.writeFileSync(path.join(OUT, CATPAGES[cat].file + ".html"), html);
-    fs.writeFileSync(path.join(OUT, CATPAGES[cat].file), html);
+    if (!slugs.length || rebuild.has(CATPAGES[cat].file)) {
+      const html = catPage(cat, B);
+      fs.writeFileSync(path.join(OUT, CATPAGES[cat].file + ".html"), html);
+      fs.writeFileSync(path.join(OUT, CATPAGES[cat].file), html);
+    }
   });
 
   const list = TOOLS.filter(t => t.built && (!slugs.length || slugs.includes(t.slug)));

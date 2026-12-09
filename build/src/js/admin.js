@@ -193,7 +193,7 @@
         ${F("Hero subtitle", "hero.sub", ov.hero && ov.hero.sub, "short pitch")}
         ${F("WhatsApp (digits, e.g. 923246627054)", "contact.whatsapp", ov.contact && ov.contact.whatsapp, "923246627054")}
         ${F("WhatsApp display", "contact.whatsappDisplay", ov.contact && ov.contact.whatsappDisplay, "0324 6627054")}
-        ${F("Email", "contact.email", ov.contact && ov.contact.email, "info@wafasmart.tech")}
+        ${F("Email", "contact.email", ov.contact && ov.contact.email, "devcommunitypk@gmail.com")}
         ${F("Hours", "contact.hours", ov.contact && ov.contact.hours, "Mon-Sat 10-8 PKT")}
       </div>
       ${F("Address", "contact.address", ov.contact && ov.contact.address, "Lahore-Sharqpur Road, near 20 km…", true)}

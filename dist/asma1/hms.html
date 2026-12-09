@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asma Wajahat Hospital | Management System</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--ink:#06302f;--teal:#0a7f7a;--sky:#1ea5e8;--mint:#e8f8f3;--sun:#ffb84d;--red:#f0445b;--bg:#f3faf8}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 Inter,sans-serif;background:var(--bg);color:#2d4543}
+h1,h2,h3{font-family:Sora,sans-serif;color:var(--ink)}
+.btn{border:0;border-radius:12px;padding:10px 18px;font:600 14px Inter;cursor:pointer;background:linear-gradient(135deg,var(--teal),var(--sky));color:#fff}
+.btn.d{background:var(--red);padding:6px 11px}.btn.g{background:#fff;color:var(--ink);border:1px solid #cfe6e0}
+#login{min-height:100vh;display:grid;place-items:center;background:linear-gradient(130deg,#052f33,#0a7f7a 60%,#1ea5e8);padding:20px}
+.lb{background:#fff;border-radius:26px;padding:40px;width:100%;max-width:400px;box-shadow:0 30px 80px #0006;text-align:center}
+.lb input,.lb select{width:100%;padding:13px;margin:8px 0;border:1.5px solid #d3e9e3;border-radius:12px;font:inherit}
+.lb small{display:block;margin-top:14px;color:#667;background:var(--mint);padding:10px;border-radius:10px}
+#app{display:none;min-height:100vh}
+aside{position:fixed;left:0;top:0;bottom:0;width:240px;background:var(--ink);color:#bfe0da;padding:20px 12px;overflow:auto;z-index:20;transition:.3s}
+aside h2{color:#fff;font-size:16px;padding:0 10px 16px}aside h2 i{color:var(--red)}
+aside a{display:flex;gap:12px;align-items:center;padding:11px 14px;border-radius:12px;cursor:pointer;margin-bottom:3px;font-weight:500}
+aside a:hover,aside a.a{background:linear-gradient(135deg,var(--teal),#0a6d9c);color:#fff}
+main{margin-left:240px;padding:24px}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:10px;flex-wrap:wrap}
+.mb{display:none}
+@media(max-width:860px){aside{transform:translateX(-100%)}aside.o{transform:none}main{margin-left:0;padding:16px}.mb{display:inline-block}}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:22px}
+.kc{background:#fff;border-radius:20px;padding:20px;box-shadow:0 8px 24px #0a7f7a14;border-left:5px solid var(--teal)}
+.kc b{font:800 28px Sora;color:var(--ink);display:block}.kc span{font-size:13px}
+.box{background:#fff;border-radius:20px;padding:20px;box-shadow:0 8px 24px #0a7f7a14;margin-bottom:20px}
+.fm{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.fm input{flex:1;min-width:130px;padding:10px 12px;border:1.5px solid #d3e9e3;border-radius:10px;font:inherit}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--mint);color:var(--ink);padding:10px;white-space:nowrap}td{padding:10px;border-bottom:1px solid #e6f2ee}
+.pill{padding:3px 10px;border-radius:20px;background:var(--mint);color:var(--teal);font-size:12px;font-weight:600}.pill.w{background:#ffe9ec;color:var(--red)}
+.bars{display:flex;align-items:flex-end;gap:12px;height:150px}.bars div{flex:1;background:linear-gradient(var(--sky),var(--teal));border-radius:10px 10px 0 0;position:relative;min-height:6px}
+.bars span{position:absolute;bottom:-22px;left:0;right:0;text-align:center;font-size:11px}
+.beds{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
+.bed{border-radius:14px;padding:12px;text-align:center;font-size:13px;color:#fff;cursor:pointer}
+@media print{aside,.bar,.fm,.btn{display:none!important}main{margin:0}}
+</style></head><body>
+<div id="login"><div class="lb"><h1 style="font-size:22px"><i class="fa fa-heart-pulse" style="color:var(--red)"></i> Asma Wajahat Hospital</h1><p style="margin:6px 0 16px">Management System Login</p>
+<select id="role"><option>Admin</option><option>Doctor</option><option>Receptionist</option><option>Pharmacist</option><option>Lab Technician</option><option>Accountant</option></select>
+<input id="u" placeholder="Username" value="admin"><input id="p" type="password" placeholder="Password" onkeydown="if(event.key=='Enter')go()">
+<button class="btn" style="width:100%;margin-top:8px" onclick="go()">Sign in</button>
+<small>Demo login: <b>admin</b> / <b>admin123</b></small><a href="index.html" style="display:block;margin-top:14px;color:var(--teal);font-size:14px">Back to website</a></div></div>
+
+<div id="app"><aside id="sb"><h2><i class="fa fa-hospital"></i> AW Hospital ERP</h2><div id="nav"></div><a onclick="logout()" style="margin-top:20px;color:var(--sun)"><i class="fa fa-right-from-bracket"></i> Logout</a></aside>
+<main><div class="bar"><div><button class="btn g mb" onclick="sb.classList.toggle('o')"><i class="fa fa-bars"></i></button> <h1 id="ttl" style="display:inline"></h1></div><span id="who" class="pill"></span></div><div id="v"></div></main></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const MODS={
+patients:{t:"Patients (EMR)",i:"user-injured",f:["MRN","Name","Age","Phone","Diagnosis"],seed:[["MRN-1001","Ahmed Khan","45","0300-1111111","Hypertension"],["MRN-1002","Ayesha Noor","28","0301-2222222","Pregnancy 32 wks"],["MRN-1003","Bilal Ahmad","8","0302-3333333","Typhoid"]]},
+appointments:{t:"Appointments / OPD",i:"calendar-check",f:["Token","Patient","Doctor","Date","Time","Status"],seed:[["T-001","Ahmed Khan","Dr. Imran Butt","2026-12-05","16:00","Waiting"]]},
+doctors:{t:"Doctors and Staff",i:"user-doctor",f:["Name","Specialty","Fee","Days","Phone"],seed:[["Dr. Sana Malik","Gynecology","2000","Mon-Sat","0300-5550001"],["Dr. Imran Butt","Cardiology","2500","Mon,Wed,Fri","0300-5550002"],["Dr. Hamza Cheema","Pediatrics","1500","Daily","0300-5550003"]]},
+ipd:{t:"IPD / Beds / Ward",i:"bed-pulse",f:["Ward","Bed","Patient","Status","Admitted"],seed:[["General","G-01","Bilal Ahmad","Occupied","2026-12-03"],["General","G-02","","Free",""],["Private","P-01","Ayesha Noor","Occupied","2026-12-04"],["ICU","I-01","","Free",""],["ICU","I-02","","Cleaning",""],["Private","P-02","","Free",""]]},
+pharmacy:{t:"Pharmacy and Medicine",i:"pills",f:["Medicine","Category","Stock","Price","Expiry"],seed:[["Paracetamol 500mg","Tablet","420","3","2027-06-01"],["Amoxicillin 250 syrup","Syrup","12","180","2027-01-15"],["Ceftriaxone 1g","Injection","8","220","2026-12-30"],["Normal Saline 500ml","IV Fluid","150","120","2028-02-01"]]},
+lab:{t:"Laboratory and Radiology",i:"flask",f:["Patient","Test","Price","Result","Status"],seed:[["Bilal Ahmad","Typhidot","900","Positive","Reported"],["Ahmed Khan","Lipid Profile","1800","","Sample taken"]]},
+billing:{t:"Billing and Accounts",i:"file-invoice-dollar",f:["Invoice","Patient","Item","Amount","Status"],seed:[["INV-501","Ahmed Khan","OPD consult","2500","Paid"],["INV-502","Bilal Ahmad","Ward + meds","18500","Pending"],["INV-503","Ayesha Noor","Lab tests","4200","Paid"]]},
+store:{t:"Inventory / Store",i:"boxes-stacked",f:["Item","Dept","Qty","Reorder level","Supplier"],seed:[["Surgical gloves","OT","40","50","MedSupply Co"],["Syringes 5ml","Ward","900","200","MedSupply Co"],["Cotton rolls","Ward","60","30","Al-Shifa Traders"]]},
+hr:{t:"HR and Payroll",i:"id-card",f:["Employee","Role","Shift","Salary","Status"],seed:[["Nurse Sadia","Nurse","Morning","55000","Present"],["Imtiaz","Ambulance driver","Night","45000","Present"],["Kashif","Lab tech","Morning","60000","Leave"]]},
+ambulance:{t:"Ambulance Log",i:"truck-medical",f:["Vehicle","Driver","Pickup","Destination","Status"],seed:[["LEA-1234","Imtiaz","Kharian Road","AW Hospital","Completed"]]}
+};
+const DB=()=>JSON.parse(localStorage.awh_hms||'null');
+function init(){let d=DB();if(!d){d={};for(const k in MODS)d[k]=MODS[k].seed.map(r=>Object.fromEntries(MODS[k].f.map((f,i)=>[f,r[i]])));localStorage.awh_hms=JSON.stringify(d)}
+// import website bookings
+const w=JSON.parse(localStorage.awh_appts||'[]'),have=d.appointments.map(a=>a.Token);
+w.forEach(a=>{if(!have.includes(a.token)){d.appointments.push({Token:a.token,Patient:a.patient,Doctor:a.doctor,Date:a.date,Time:a.time,Status:a.status});if(!d.patients.find(p=>p.Name==a.patient))d.patients.push({MRN:'MRN-'+(1001+d.patients.length),Name:a.patient,Age:a.age,Phone:a.phone,Diagnosis:a.reason})}});
+localStorage.awh_hms=JSON.stringify(d)}
+function save(d){localStorage.awh_hms=JSON.stringify(d)}
+function go(){if($('#u').value=='admin'&&$('#p').value=='admin123'){sessionStorage.awh_in=$('#role').value;start()}else{alert('Wrong username or password. Use admin / admin123')}}
+function start(){$('#login').style.display='none';$('#app').style.display='block';$('#who').innerHTML='<i class="fa fa-user-shield"></i> '+sessionStorage.awh_in;init();
+$('#nav').innerHTML='<a data-m="dash" onclick="show(\'dash\')"><i class="fa fa-gauge"></i> Dashboard</a>'+Object.entries(MODS).map(([k,m])=>`<a data-m="${k}" onclick="show('${k}')"><i class="fa fa-${m.i}"></i> ${m.t.split(' (')[0]}</a>`).join('')+'<a data-m="rep" onclick="show(\'rep\')"><i class="fa fa-chart-line"></i> Reports</a>';show('dash')}
+function logout(){sessionStorage.removeItem('awh_in');location.reload()}
+function show(k){document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('a',a.dataset.m==k));sb.classList.remove('o');
+if(k=='dash')return dash();if(k=='rep')return rep();crud(k)}
+const num=x=>+String(x).replace(/[^0-9.]/g,'')||0;
+function dash(){init();const d=DB();$('#ttl').textContent='Dashboard';
+const rev=d.billing.filter(b=>b.Status=='Paid').reduce((s,b)=>s+num(b.Amount),0),due=d.billing.filter(b=>b.Status!='Paid').reduce((s,b)=>s+num(b.Amount),0);
+const occ=d.ipd.filter(b=>b.Status=='Occupied').length,low=d.pharmacy.filter(m=>num(m.Stock)<20),exp=d.pharmacy.filter(m=>m.Expiry&&new Date(m.Expiry)<new Date(Date.now()+60*864e5));
+const dep={};d.appointments.forEach(a=>dep[a.Doctor]=(dep[a.Doctor]||0)+1);const mx=Math.max(1,...Object.values(dep));
+$('#v').innerHTML=`<div class="k"><div class="kc"><b>${d.patients.length}</b><span>Total patients</span></div><div class="kc"><b>${d.appointments.length}</b><span>Appointments</span></div><div class="kc"><b>${occ}/${d.ipd.length}</b><span>Beds occupied</span></div><div class="kc"><b>Rs ${rev.toLocaleString()}</b><span>Revenue collected</span></div><div class="kc" style="border-color:var(--red)"><b>Rs ${due.toLocaleString()}</b><span>Pending dues</span></div></div>
+<div class="box"><h3>Appointments by doctor</h3><br><div class="bars" style="margin-bottom:30px">${Object.entries(dep).map(([n,c])=>`<div style="height:${c/mx*100}%"><span>${n.replace('Dr. ','')} (${c})</span></div>`).join('')}</div></div>
+<div class="box"><h3>Alerts</h3><p style="margin-top:8px">${low.map(m=>`<span class="pill w">Low stock: ${m.Medicine} (${m.Stock})</span> `).join('')}${exp.map(m=>`<span class="pill w">Expiring soon: ${m.Medicine} (${m.Expiry})</span> `).join('')||''}${!low.length&&!exp.length?'No alerts':''}</p></div>`}
+function crud(k,q=''){const m=MODS[k],d=DB(),rows=d[k];$('#ttl').textContent=m.t;
+const sh=rows.map((r,i)=>[r,i]).filter(([r])=>JSON.stringify(r).toLowerCase().includes(q.toLowerCase()));
+$('#v').innerHTML=`<div class="box"><div class="fm">${m.f.map(f=>`<input id="f_${f}" placeholder="${f}">`).join('')}<button class="btn" onclick="add('${k}')"><i class="fa fa-plus"></i> Add</button></div>
+<div class="fm"><input id="sq" placeholder="Search..." value="${q}" oninput="crud('${k}',this.value);document.getElementById('sq').focus()"><button class="btn g" onclick="csv('${k}')"><i class="fa fa-download"></i> CSV</button></div>
+<div class="tw"><table><tr>${m.f.map(f=>`<th>${f}</th>`).join('')}<th></th></tr>${sh.map(([r,i])=>`<tr>${m.f.map(f=>`<td>${badge(f,r[f])}</td>`).join('')}<td style="white-space:nowrap">${k=='billing'?`<button class="btn g" onclick="inv(${i})"><i class="fa fa-print"></i></button> `:''}<button class="btn d" onclick="del('${k}',${i})"><i class="fa fa-trash"></i></button></td></tr>`).join('')||'<tr><td colspan=9>No records yet. Add the first one above.</td></tr>'}</table></div></div>
+${k=='ipd'?'<div class="box"><h3>Bed map</h3><br><div class="beds">'+rows.map(b=>`<div class="bed" style="background:${b.Status=='Free'?'#12a37f':b.Status=='Occupied'?'#f0445b':'#f0a020'}">${b.Bed}<br><small>${b.Patient||b.Status}</small></div>`).join('')+'</div></div>':''}`}
+function badge(f,v){return f=='Status'||f=='Result'?`<span class="pill ${/Pending|Leave|Occupied|Waiting/.test(v)?'w':''}">${v||'-'}</span>`:(v||'-')}
+function add(k){const m=MODS[k],d=DB(),o={};let any=0;m.f.forEach(f=>{o[f]=$('#f_'+f).value;if(o[f])any=1});if(!any)return alert('Fill at least one field');d[k].push(o);save(d);crud(k)}
+function del(k,i){if(!confirm('Delete this record?'))return;const d=DB();d[k].splice(i,1);save(d);crud(k)}
+function csv(k){const m=MODS[k],d=DB()[k];const t=[m.f.join(',')].concat(d.map(r=>m.f.map(f=>'"'+(r[f]||'')+'"').join(','))).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=k+'.csv';a.click()}
+function inv(i){const b=DB().billing[i];const w=open('','_blank');w.document.write(`<body style="font-family:Arial;padding:40px"><h2>Asma Wajahat Hospital</h2><p>GT Road, Lala Musa</p><hr><h3>Invoice ${b.Invoice}</h3><p>Patient: ${b.Patient}</p><p>Item: ${b.Item}</p><h2>Amount: Rs ${b.Amount}</h2><p>Status: ${b.Status}</p><p><i>Demo invoice</i></p><script>print()<\/script>`)}
+function rep(){const d=DB();$('#ttl').textContent='Reports';const byI={};d.billing.forEach(b=>byI[b.Item]=(byI[b.Item]||0)+num(b.Amount));
+const dis={};d.patients.forEach(p=>dis[p.Diagnosis]=(dis[p.Diagnosis]||0)+1);
+$('#v').innerHTML=`<div class="box"><h3>Revenue by item</h3><div class="tw"><table>${Object.entries(byI).map(([k,v])=>`<tr><td>${k}</td><td>Rs ${v.toLocaleString()}</td></tr>`).join('')}</table></div></div>
+<div class="box"><h3>Top diagnoses</h3><div class="tw"><table>${Object.entries(dis).map(([k,v])=>`<tr><td>${k||'-'}</td><td>${v}</td></tr>`).join('')}</table></div></div>
+<button class="btn" onclick="print()"><i class="fa fa-print"></i> Print report</button> <button class="btn g" onclick="if(confirm('Reset all demo data?')){localStorage.removeItem('awh_hms');location.reload()}">Reset demo data</button>`}
+if(sessionStorage.awh_in)start();
+</script></body></html>

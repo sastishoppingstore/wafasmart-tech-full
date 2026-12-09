@@ -1,0 +1,185 @@
+name: Build Mobile Apps (Android APK + iOS IPA)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # ======================================================================
+  # JOB 1 — Android APK (ubuntu-latest, Java 21 Temurin)
+  # ======================================================================
+  build-android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    # Secrets must be exposed as env vars first: GitHub does not allow
+    # referencing `secrets.*` directly inside a step's `if:` expression.
+    env:
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      # Capacitor 8 compiles with Java 21 source level.
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install Android SDK packages
+        run: |
+          SDKMGR="$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")"
+          yes | "$SDKMGR" --licenses > /dev/null 2>&1 || true
+          "$SDKMGR" "platforms;android-36" "build-tools;35.0.0" "build-tools;36.0.0" || true
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate native icons & splash screens
+        run: |
+          mkdir -p ios/App/App/Assets.xcassets/AppIcon.appiconset ios/App/App/Assets.xcassets/Splash.imageset
+          if [ -f assets/icon.png ] && [ -f assets/splash.png ]; then
+            npx capacitor-assets generate
+          else
+            echo "assets/icon.png / assets/splash.png missing - skipping asset generation"
+          fi
+
+      - name: Build offline web bundle & sync Android
+        run: |
+          npm run build:web
+          npx cap sync android
+
+      - name: Build debug APK
+        run: |
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: masar-almutamar-debug-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      # ------------------------------------------------------------------
+      # Optional signed release: add these repository secrets first —
+      #   ANDROID_KEYSTORE_BASE64   (base64 of your .jks / .keystore)
+      #   ANDROID_KEYSTORE_PASSWORD
+      #   ANDROID_KEY_ALIAS
+      #   ANDROID_KEY_PASSWORD
+      # The step is skipped automatically when they are not configured.
+      # ------------------------------------------------------------------
+      - name: Build signed release APK (when secrets are provided)
+        if: ${{ env.ANDROID_KEYSTORE_BASE64 != '' && env.ANDROID_KEYSTORE_PASSWORD != '' && env.ANDROID_KEY_ALIAS != '' && env.ANDROID_KEY_PASSWORD != '' }}
+        run: |
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > android/app/masar-release.jks
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleRelease --no-daemon \
+            -Pandroid.injected.signing.store.file="$PWD/app/masar-release.jks" \
+            -Pandroid.injected.signing.store.password="$ANDROID_KEYSTORE_PASSWORD" \
+            -Pandroid.injected.signing.key.alias="$ANDROID_KEY_ALIAS" \
+            -Pandroid.injected.signing.key.password="$ANDROID_KEY_PASSWORD"
+
+      - name: Upload signed release APK
+        if: ${{ env.ANDROID_KEYSTORE_BASE64 != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: masar-almutamar-release-apk
+          path: android/app/build/outputs/apk/release/*.apk
+          if-no-files-found: warn
+
+  # ======================================================================
+  # JOB 2 — iOS IPA (macos-latest, unsigned build for initial testing)
+  # ======================================================================
+  build-ios:
+    name: iOS IPA
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate native icons & splash screens
+        run: |
+          mkdir -p ios/App/App/Assets.xcassets/AppIcon.appiconset ios/App/App/Assets.xcassets/Splash.imageset
+          if [ -f assets/icon.png ] && [ -f assets/splash.png ]; then
+            npx capacitor-assets generate
+          else
+            echo "assets/icon.png / assets/splash.png missing - skipping asset generation"
+          fi
+
+      - name: Build offline web bundle
+        run: npm run build:web
+
+      - name: Sync iOS (Capacitor 8 uses Swift Package Manager)
+        run: npx cap sync ios
+
+      - name: Build unsigned xcarchive (no paid Apple Developer account)
+        run: |
+          COMMON="-project ios/App/App.xcodeproj -scheme App -configuration Release -archivePath $RUNNER_TEMP/Masar.xcarchive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= PROVISIONING_PROFILE_SPECIFIER="
+          if ! xcodebuild $COMMON -sdk iphoneos -destination 'generic/platform=iOS' archive; then
+            echo "::warning::Device archive failed — falling back to simulator SDK"
+            xcodebuild $COMMON -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' archive
+          fi
+
+      - name: Package downloadable .ipa
+        run: |
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/Masar.xcarchive/Products/Applications/App.app" \
+                "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry "$GITHUB_WORKSPACE/masar-almutamar-unsigned.ipa" Payload
+          ls -lh "$GITHUB_WORKSPACE/masar-almutamar-unsigned.ipa"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: masar-almutamar-unsigned-ipa
+          path: masar-almutamar-unsigned.ipa
+          if-no-files-found: error
+
+      # ------------------------------------------------------------------
+      # App Store / TestFlight signing — add these secrets later, then
+      # replace the two steps above with a signed archive + export:
+      #
+      #   IOS_CERTIFICATE_BASE64          (.p12, base64)
+      #   IOS_CERTIFICATE_PASSWORD
+      #   IOS_PROVISIONING_PROFILE_BASE64 (base64)
+      #   IOS_TEAM_ID
+      #   IOS_BUNDLE_ID                   (com.wafasmart.masaralmutamar)
+      #
+      # Example after installing the cert into a temporary keychain and
+      # placing the mobileprovision in ~/Library/MobileDevice/Provisioning Profiles:
+      #
+      #   xcodebuild -project ios/App/App.xcodeproj -scheme App \
+      #     -configuration Release -archivePath "$RUNNER_TEMP/Masar.xcarchive" \
+      #     CODE_SIGN_IDENTITY="iPhone Distribution" \
+      #     DEVELOPMENT_TEAM="$IOS_TEAM_ID" \
+      #     PROVISIONING_PROFILE_SPECIFIER="$IOS_PROFILE_NAME" archive
+      #
+      #   xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Masar.xcarchive" \
+      #     -exportPath "$RUNNER_TEMP/export" -exportOptionsPlist ExportOptions.plist
+      # ------------------------------------------------------------------

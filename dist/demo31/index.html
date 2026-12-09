@@ -132,4 +132,4 @@ document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefa
 document.getElementById('year').textContent=new Date().getFullYear();
 const countObs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){const el=e.target,target=+el.dataset.count;let n=0;const step=Math.max(1,Math.ceil(target/35));const timer=setInterval(()=>{n=Math.min(target,n+step);el.textContent=n+(target===100?'%':'+');if(n>=target)clearInterval(timer)},35);countObs.unobserve(el)}}),{threshold:.6});document.querySelectorAll('[data-count]').forEach(el=>countObs.observe(el));
 </script>
-</body></html>
+<script src="/assets/js/celebrate.079cf558.js" defer></script><script src="/assets/js/celebrate.079cf558.js" defer></script></body></html>

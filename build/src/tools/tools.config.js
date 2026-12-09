@@ -373,7 +373,7 @@ module.exports = {
     "name": "WAFA Smart Tech",
     "url": "https://wafasmart.tech",
     "wa": "923246627054",
-    "email": "info@wafasmart.tech",
+    "email": "devcommunitypk@gmail.com",
     "og": "https://wafasmart.tech/assets/img/og-cover.jpg",
     "privacy": "Your files never leave your device — everything runs locally in your browser."
   }

@@ -1,0 +1,320 @@
+{
+  "company": {
+    "name": "Masar Almutamar Land Transport Company",
+    "nameAr": "شركه مسار المعتمر للنقل البري",
+    "tagline": "Umrah transport across Saudi Arabia",
+    "taglineAr": "نقل العمرة في المملكة العربية السعودية",
+    "whatsapp": "966543221471",
+    "phoneDisplay": "+966 54 322 1471",
+    "email": "masaralmutamar@gmail.com",
+    "city": "Jeddah, Saudi Arabia",
+    "cityAr": "جدة، المملكة العربية السعودية",
+    "priceText": "WhatsApp for discounted price",
+    "priceTextAr": "واتساب لمعرفة السعر المخفض",
+    "hours": "24/7 dispatch",
+    "hoursAr": "خدمة 24/7"
+  },
+  "vehicles": [
+    {
+      "slug": "gmc",
+      "name": "GMC Yukon",
+      "nameAr": "جي إم سي يوكن",
+      "category": "VIP SUV",
+      "categoryAr": "دفع رباعي فاخر",
+      "badge": "Most requested",
+      "badgeAr": "الأكثر طلباً",
+      "seats": 7,
+      "bags": 6,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/gmc.jpg",
+      "imageCard": "assets/img/cars/gmc-card.jpg",
+      "desc": "A full-size American SUV with three rows of leather seating and generous luggage space. A comfortable choice for families, airport transfers and long intercity drives.",
+      "descAr": "سيارة دفع رباعي أمريكية واسعة بثلاثة صفوف من المقاعد الجلدية ومساحة كبيرة للأمتعة. خيار مريح للعائلات وتوصيل المطار والرحلات الطويلة بين المدن.",
+      "features": [
+        "Professional English / Arabic driver",
+        "Air conditioning & leather seats",
+        "Bottled water on board",
+        "Meet & greet at arrivals",
+        "Child seat on request",
+        "Prayer or Ihram stop on request"
+      ],
+      "featuresAr": [
+        "سائق محترف يتحدث العربية والإنجليزية",
+        "تكييف ومقاعد جلدية",
+        "مياه معدنية داخل السيارة",
+        "استقبال في صالة الوصول",
+        "مقعد أطفال عند الطلب",
+        "توقف للصلاة أو الإحرام عند الطلب"
+      ],
+      "ideal": [
+        "Airport transfers",
+        "Family trips",
+        "Intercity travel"
+      ],
+      "idealAr": [
+        "توصيل المطار",
+        "رحلات عائلية",
+        "السفر بين المدن"
+      ]
+    },
+    {
+      "slug": "mercedes-s500",
+      "name": "Mercedes-Benz S500",
+      "nameAr": "مرسيدس بنز S500",
+      "category": "Executive sedan",
+      "categoryAr": "سيدان تنفيذية",
+      "badge": "First class",
+      "badgeAr": "درجة أولى",
+      "seats": 4,
+      "bags": 3,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/s500.jpg",
+      "imageCard": "assets/img/cars/s500-card.jpg",
+      "desc": "The flagship Mercedes sedan: a quiet cabin, reclining rear seats and a smooth, composed ride. Made for executives, VIP guests and special occasions.",
+      "descAr": "سيدان مرسيدس الرائدة: مقصورة هادئة ومقاعد خلفية قابلة للإمالة ورحلة سلسة ومريحة. مثالية للمديرين وكبار الضيوف والمناسبات الخاصة.",
+      "features": [
+        "Chauffeur in formal attire",
+        "Rear climate & privacy shades",
+        "Bottled water & refreshments",
+        "Flight tracking & meet & greet",
+        "Wi-Fi on request",
+        "Flexible waiting time"
+      ],
+      "featuresAr": [
+        "سائق أنيق بزي رسمي",
+        "تكييف خلفي وستائر خصوصية",
+        "مياه ومرطبات",
+        "متابعة الرحلات والاستقبال",
+        "واي فاي عند الطلب",
+        "وقت انتظار مرن"
+      ],
+      "ideal": [
+        "VIP airport pickup",
+        "Business travel",
+        "Special occasions"
+      ],
+      "idealAr": [
+        "استقبال كبار الشخصيات",
+        "سفر العمل",
+        "المناسبات الخاصة"
+      ]
+    },
+    {
+      "slug": "camry",
+      "name": "Toyota Camry",
+      "nameAr": "تويوتا كامري",
+      "category": "Comfort sedan",
+      "categoryAr": "سيدان مريحة",
+      "badge": "Best value",
+      "badgeAr": "أفضل قيمة",
+      "seats": 4,
+      "bags": 3,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/camry.jpg",
+      "imageCard": "assets/img/cars/camry-card.jpg",
+      "desc": "A reliable, economical sedan with a spacious boot and a cool, quiet cabin. Ideal for solo travellers, couples and short city transfers.",
+      "descAr": "سيدان موثوقة واقتصادية بصندوق واسع ومقصورة هادئة ومكيفة. مثالية للمسافر الفردي والأزواج والرحلات القصيرة داخل المدينة.",
+      "features": [
+        "Professional driver",
+        "Air conditioning",
+        "Bottled water on board",
+        "Airport meet & greet",
+        "Luggage assistance",
+        "24/7 WhatsApp support"
+      ],
+      "featuresAr": [
+        "سائق محترف",
+        "تكييف",
+        "مياه معدنية داخل السيارة",
+        "استقبال في المطار",
+        "مساعدة في الأمتعة",
+        "دعم واتساب على مدار الساعة"
+      ],
+      "ideal": [
+        "Solo travellers",
+        "Couples",
+        "City transfers"
+      ],
+      "idealAr": [
+        "المسافر الفردي",
+        "الأزواج",
+        "التنقل داخل المدينة"
+      ]
+    },
+    {
+      "slug": "staria",
+      "name": "Hyundai Staria",
+      "nameAr": "هيونداي ستاريا",
+      "category": "Family van",
+      "categoryAr": "فان عائلي",
+      "badge": "Family favourite",
+      "badgeAr": "المفضل للعائلات",
+      "seats": 7,
+      "bags": 6,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/staria.jpg",
+      "imageCard": "assets/img/cars/staria-card.jpg",
+      "desc": "A modern seven-seat van with sliding doors, generous headroom and space for the whole family plus luggage. Easy for children and elderly passengers.",
+      "descAr": "فان حديث بسبعة مقاعد وأبواب منزلقة ومساحة رأسية واسعة تتسع للعائلة والأمتعة. مناسب للأطفال وكبار السن.",
+      "features": [
+        "Seven passenger seats",
+        "Sliding side doors",
+        "Air conditioning for all rows",
+        "Bottled water on board",
+        "Child seat on request",
+        "Large rear luggage space"
+      ],
+      "featuresAr": [
+        "سبعة مقاعد للركاب",
+        "أبواب جانبية منزلقة",
+        "تكييف لجميع الصفوف",
+        "مياه معدنية داخل السيارة",
+        "مقعد أطفال عند الطلب",
+        "مساحة كبيرة للأمتعة"
+      ],
+      "ideal": [
+        "Families",
+        "Small groups",
+        "Airport transfers"
+      ],
+      "idealAr": [
+        "العائلات",
+        "المجموعات الصغيرة",
+        "توصيل المطار"
+      ]
+    },
+    {
+      "slug": "coaster",
+      "name": "Toyota Coaster",
+      "nameAr": "تويوتا كوستر",
+      "category": "Mini coach",
+      "categoryAr": "حافلة صغيرة",
+      "badge": "Group travel",
+      "badgeAr": "سفر المجموعات",
+      "seats": 22,
+      "bags": 22,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/coaster.jpg",
+      "imageCard": "assets/img/cars/coaster-card.jpg",
+      "desc": "A 22-seat mini coach for medium groups — family gatherings, tour parties and staff transfers — with air conditioning and a roomy luggage hold.",
+      "descAr": "حافلة صغيرة بـ22 مقعداً للمجموعات المتوسطة — تجمعات عائلية ووفود سياحية ونقل موظفين — مع تكييف وصندوق أمتعة واسع.",
+      "features": [
+        "22 reclining seats",
+        "Air conditioning",
+        "Luggage hold",
+        "Professional group driver",
+        "Bottled water on board",
+        "Ziyarat & intercity ready"
+      ],
+      "featuresAr": [
+        "22 مقعداً قابلاً للإمالة",
+        "تكييف",
+        "صندوق للأمتعة",
+        "سائق محترف للمجموعات",
+        "مياه معدنية داخل الحافلة",
+        "جاهزة للزيارات والرحلات بين المدن"
+      ],
+      "ideal": [
+        "Family groups",
+        "Ziyarat tours",
+        "Staff transfers"
+      ],
+      "idealAr": [
+        "المجموعات العائلية",
+        "جولات الزيارة",
+        "نقل الموظفين"
+      ]
+    },
+    {
+      "slug": "hiace",
+      "name": "Toyota Hiace",
+      "nameAr": "تويوتا هايس",
+      "category": "Passenger van",
+      "categoryAr": "فان للركاب",
+      "badge": "12 seats",
+      "badgeAr": "12 مقعداً",
+      "seats": 12,
+      "bags": 16,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/hiace.jpg",
+      "imageCard": "assets/img/cars/hiace-card.jpg",
+      "desc": "A 12-seat passenger van that balances comfort and capacity. A popular choice for extended families and small groups travelling with several bags.",
+      "descAr": "فان للركاب بـ12 مقعداً يجمع بين الراحة والسعة. خيار شائع للعائلات الكبيرة والمجموعات الصغيرة المسافرة مع أمتعة متعددة.",
+      "features": [
+        "12 passenger seats",
+        "High roof & headroom",
+        "Air conditioning",
+        "Large luggage area",
+        "Bottled water on board",
+        "Airport meet & greet"
+      ],
+      "featuresAr": [
+        "12 مقعداً للركاب",
+        "سقف مرتفع ومساحة رأسية",
+        "تكييف",
+        "مساحة كبيرة للأمتعة",
+        "مياه معدنية داخل السيارة",
+        "استقبال في المطار"
+      ],
+      "ideal": [
+        "Extended families",
+        "Small groups",
+        "Intercity travel"
+      ],
+      "idealAr": [
+        "العائلات الكبيرة",
+        "المجموعات الصغيرة",
+        "السفر بين المدن"
+      ]
+    },
+    {
+      "slug": "big-bus",
+      "name": "Big Bus",
+      "nameAr": "حافلة كبيرة",
+      "category": "Touring coach",
+      "categoryAr": "حافلة سياحية",
+      "badge": "49 seats",
+      "badgeAr": "49 مقعداً",
+      "seats": 49,
+      "bags": 45,
+      "priceText": "WhatsApp for discounted price",
+      "priceTextAr": "واتساب لمعرفة السعر المخفض",
+      "image": "assets/img/cars/big-bus.jpg",
+      "imageCard": "assets/img/cars/big-bus-card.jpg",
+      "desc": "A full-size touring coach with 49 reclining seats, air conditioning and a large underfloor luggage hold — built for the biggest groups and organised tours.",
+      "descAr": "حافلة سياحية كبيرة بـ49 مقعداً قابلاً للإمالة وتكييف وصندوق أمتعة سفلي واسع — مصممة لأكبر المجموعات والرحلات المنظمة.",
+      "features": [
+        "49 reclining seats",
+        "Air conditioning",
+        "Underfloor luggage hold",
+        "Professional coach driver",
+        "Group tour support",
+        "Ziyarat & intercity ready"
+      ],
+      "featuresAr": [
+        "49 مقعداً قابلاً للإمالة",
+        "تكييف",
+        "صندوق أمتعة سفلي",
+        "سائق حافلات محترف",
+        "دعم الجولات الجماعية",
+        "جاهزة للزيارات والرحلات بين المدن"
+      ],
+      "ideal": [
+        "Large groups",
+        "Organised tours",
+        "Mass transfers"
+      ],
+      "idealAr": [
+        "المجموعات الكبيرة",
+        "الرحلات المنظمة",
+        "النقل الجماعي"
+      ]
+    }
+  ]
+}

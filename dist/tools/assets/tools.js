@@ -352,13 +352,16 @@
   /* ---------- hub search filter ---------- */
   D.addEventListener("DOMContentLoaded", () => {
     const q = $("#q");
-    if (q) {
-      const cards = $$(".t3d-card[data-search]"), secs = $$("[data-cat]");
+    /* Hub search only — on a single-tool page #q is the quality range input and
+       running this filter there would blank the whole <main>. */
+    if (q && q.type === "search") {
+      const CARD = ".t3d-card[data-search], .wt-card[data-search]";
+      const cards = $$(CARD), secs = $$("main[data-cat], section[data-cat]");
       q.addEventListener("input", () => {
         const v = q.value.trim().toLowerCase();
         cards.forEach(c => { c.hidden = !!v && (c.dataset.search || "").indexOf(v) === -1; });
-        secs.forEach(s => { s.hidden = !!v && !$$(".t3d-card[data-search]:not([hidden])", s).length; });
-        const n = $("#no-res"); if (n) n.hidden = !v || !!$$(".t3d-card[data-search]:not([hidden])").length;
+        secs.forEach(s => { s.hidden = !!v && !$$(CARD + ":not([hidden])", s).length; });
+        const n = $("#no-res"); if (n) n.hidden = !v || !!$$(CARD + ":not([hidden])").length;
       });
     }
     /* tools-page EN/UR note toggle (data-ur lines) */
