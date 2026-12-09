@@ -323,3 +323,9 @@ A clean copy of these three folders is in `umrah-taxi-site/` in this workspace a
 4. Edit build sources under `build/`, regenerate, then deploy.
 5. `.env`, `.env.seo`, `gsc-sa.json` and similar config files are included because you asked for nothing to be ignored. Treat them as sensitive — rotate any exposed keys before making the repo public.
 6. Do not paste GitHub tokens into files; use a local credential helper or environment variable for pushes.
+
+## 6. New GitHub repositories created for this handover
+- **Whole workspace:** https://github.com/sastishoppingstore/wafasmart-tech-full (branch `main`)
+- **Umrah Taxi site only:** https://github.com/sastishoppingstore/wafasmart-umrah-taxi (branch `main`)
+
+Both are new repositories. Nothing is git-ignored in either — every file from the working folder is included so a fresh clone can build and deploy without missing assets or config.
