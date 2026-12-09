@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Page not found | Masar Almutamar Land Transport Company</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1f19">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+  .nf{min-height:72vh;display:grid;place-items:center;text-align:center;padding:60px 20px}
+  .nf-code{font-family:var(--font-head);font-size:clamp(80px,16vw,150px);line-height:1;color:var(--em);margin:0}
+  .nf h1{font-size:clamp(24px,4vw,36px);margin:10px 0}
+  .nf p{color:var(--muted);max-width:480px;margin:0 auto 26px;font-size:14px}
+  .nf .nf-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+  <link rel="stylesheet" href="assets/css/native.css">
+  <script src="capacitor.js"></script>
+  <script src="assets/js/capacitor-plugins/network.js"></script>
+  <script src="assets/js/capacitor-plugins/status-bar.js"></script>
+  <script src="assets/js/capacitor-plugins/app.js"></script>
+  <script src="assets/js/capacitor-plugins/splash-screen.js"></script>
+  <script defer src="assets/js/native.js"></script>
+  </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <div class="wrap nf">
+    <div>
+      <p class="nf-code">404</p>
+      <h1 data-en="This road does not exist." data-ar="هذا الطريق غير موجود.">This road does not exist.</h1>
+      <p data-en="The page you were looking for has moved or never existed. Head back to the fleet, or message us on WhatsApp and we will take you where you need to go." data-ar="الصفحة التي تبحث عنها نُقلت أو لم تكن موجودة. عد إلى الأسطول، أو راسلنا على واتساب ونحن نوصلك إلى وجهتك.">The page you were looking for has moved or never existed. Head back to the fleet, or message us on WhatsApp.</p>
+      <div class="nf-actions">
+        <a class="btn dark" href="index.html" data-en="Back to home" data-ar="العودة للرئيسية">Back to home</a>
+        <a class="btn wa" href="https://wa.me/966543221471" target="_blank" rel="noopener" data-en="WhatsApp us" data-ar="راسلنا على واتساب">WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+</main>
+<p style="display:none" data-en="Masar Almutamar Land Transport Company" data-ar="شركه مسار المعتمر للنقل البري">Masar Almutamar Land Transport Company</p>
+<script>
+(function () {
+  try {
+    var lang = localStorage.getItem('masar:lang') ||
+      ((navigator.language || 'en').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+    if (lang !== 'ar') { return; }
+    document.documentElement.lang = 'ar';
+    document.documentElement.dir = 'rtl';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-ar');
+      if (v != null) { el.innerHTML = v; }
+    });
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

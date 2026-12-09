@@ -1,0 +1,39 @@
+{
+	"appId": "com.wafasmart.masaralmutamar",
+	"appName": "Masar Almutamar Land Transport Company",
+	"webDir": "www",
+	"backgroundColor": "#0a1f19",
+	"zoomEnabled": false,
+	"loggingBehavior": "none",
+	"android": {
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false,
+		"backgroundColor": "#0a1f19"
+	},
+	"ios": {
+		"backgroundColor": "#0a1f19",
+		"contentInset": "always",
+		"scrollEnabled": true
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchAutoHide": false,
+			"backgroundColor": "#0a1f19",
+			"androidSplashResourceName": "splash",
+			"showSpinner": false,
+			"splashFullScreen": true,
+			"splashImmersive": true
+		},
+		"StatusBar": {
+			"overlaysWebView": false,
+			"style": "LIGHT",
+			"backgroundColor": "#0a1f19"
+		}
+	},
+	"packageClassList": [
+		"AppPlugin",
+		"CAPNetworkPlugin",
+		"SplashScreenPlugin",
+		"StatusBarPlugin"
+	]
+}

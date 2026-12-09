@@ -1,0 +1,124 @@
+/* Injected only into the Capacitor web bundle by scripts/build-web.mjs */
+
+html.msr-native-ui,
+html.msr-native-ui body {
+  overscroll-behavior: none;
+  overflow-x: hidden;
+  -webkit-touch-callout: none;
+}
+
+/* Disable text selection on controls / chrome (forms remain selectable). */
+html.msr-native-ui button,
+html.msr-native-ui nav,
+html.msr-native-ui .site-header,
+html.msr-native-ui .site-footer,
+html.msr-native-ui .filter-chip,
+html.msr-native-ui a,
+html.msr-native-ui .stat,
+html.msr-native-ui .tb-note,
+html.msr-native-ui h1,
+html.msr-native-ui h2,
+html.msr-native-ui h3 {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+html.msr-native-ui img {
+  -webkit-user-drag: none;
+}
+
+/* Clean offline banner instead of a browser error page. */
+#msr-offline {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 99999;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: calc(8px + env(safe-area-inset-top)) 14px 9px;
+  background: #7a1c12;
+  color: #fff;
+  font: 600 12.5px/1.35 Manrope, Arial, sans-serif;
+  transform: translateY(-120%);
+  transition: transform .25s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
+}
+
+#msr-offline.show {
+  transform: translateY(0);
+}
+
+.msr-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffca6b;
+  flex: 0 0 auto;
+  box-shadow: 0 0 0 4px rgba(255, 202, 107, .18);
+}
+
+/* Exit confirmation on the root screen. */
+#msr-exit {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 15, 11, .74);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  padding: 24px;
+}
+
+#msr-exit.show {
+  display: flex;
+}
+
+.msr-dialog {
+  width: min(340px, 100%);
+  background: #0d2a20;
+  border: 1px solid rgba(201, 162, 39, .45);
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .5);
+}
+
+.msr-dialog h3 {
+  margin: 0 0 6px;
+  color: #fff;
+  font: 600 19px/1.2 Marcellus, Georgia, serif;
+}
+
+.msr-dialog p {
+  margin: 0 0 20px;
+  color: #b9c9c0;
+  font-size: 13px;
+}
+
+.msr-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.msr-actions button {
+  flex: 1;
+  padding: 12px 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 162, 39, .5);
+  background: transparent;
+  color: #e7c46a;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.msr-actions button#msr-exit-yes {
+  background: #c9a227;
+  color: #0a1f19;
+  border-color: #c9a227;
+}
