@@ -3,6 +3,11 @@
 User-agent: Googlebot
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+Disallow: /admin.html
+Disallow: /offline.html
+
 User-agent: GPTBot
 Allow: /
 
@@ -14,6 +19,12 @@ Allow: /
 
 User-agent: ClaudeBot
 Allow: /
+
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /admin.html
+Disallow: /offline.html
 
 User-agent: PerplexityBot
 Allow: /

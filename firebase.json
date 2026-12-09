@@ -1,6 +1,7 @@
 {
   "hosting": {
     "public": "dist",
+    "predeploy": ["node build/scripts/prepare-hosting-seo.js"],
     "ignore": [
       "firebase.json",
       ".firebaserc",
