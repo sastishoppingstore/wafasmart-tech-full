@@ -43,7 +43,8 @@ try {
   for (const f of ["index.html","ur/index.html","pricing.html","ur/pricing.html"]) {
     const type = f.endsWith("pricing.html") ? "pricing" : "home";
     const ur = f.startsWith("ur/");
-    const current = rebuildKeyPage(read(f), type, ur, cfg.offerActive(cfg.pakistanDay(new Date(before))));
+    const seed = read(f).replace('id="wa-clarity-style"','id="wa-clarity-style-for-test"');
+    const current = rebuildKeyPage(seed, type, ur, cfg.offerActive(cfg.pakistanDay(new Date(before))));
     const expired = rebuildKeyPage(current, type, ur, cfg.offerActive(cfg.pakistanDay(new Date(after))));
     const section = h => h.match(/<section class="w-sec tight wa-packs"[^]*?<\/section>/)[0];
     const activeSection = section(current), expiredSection = section(expired);
@@ -53,18 +54,20 @@ try {
     assert(activeSection.includes("choose .com for PKR 2,000"), f);
     assert(!expiredSection.includes(".com"), f);
     assert(!expiredSection.includes("data-wa-offer-active"), f);
+    assert(!activeSection.replace(/<script[^]*?<\/script>/g,"").includes("promotion has ended"),f);
     assert(expiredSection.includes("data-wa-offer-ended>"), f);
     const script = activeSection.match(/<script>([^]*?)<\/script>/)[1];
     for (const at of [before, after]) {
       let removed = 0, revealed = false;
+      const box={removeAttribute() {},setAttribute(key){revealed=key==="data-wa-offer-ended";}};
       vm.runInNewContext(script, {
         Intl, Date: class extends Date { constructor() { super(at); } },
         document: {
-          querySelectorAll: () => Array.from({length:6},()=>({remove() { removed++; }})),
-          querySelector: () => ({removeAttribute(key) { revealed = key === "hidden"; }})
+          querySelectorAll: () => [box,...Array.from({length:5},()=>({remove() { removed++; }}))],
+          querySelector: () => box
         }
       });
-      assert.equal(removed, at === after ? 6 : 0, f);
+      assert.equal(removed, at === after ? 5 : 0, f);
       assert.equal(revealed, at === after, f);
     }
   }

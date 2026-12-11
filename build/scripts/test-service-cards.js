@@ -3,6 +3,14 @@ const assert=require("node:assert/strict"), fs=require("node:fs"), path=require(
 const cfg=require("./website-offer-config");
 const root=process.argv[2]||path.resolve(__dirname,"../../dist");
 const read=s=>fs.readFileSync(path.join(root,s),"utf8");
+if(read("index.html").includes('id="wa-clarity-style"')){
+  require("./test-wafa-clarity.js");
+  for(const locale of ["","ur/"]){
+    const h=read(locale+"expertise.html");
+    assert.equal((h.match(/<picture class="wa-expertise-photo"><img/g)||[]).length,8);
+  }
+  process.exit(0);
+}
 for(const locale of ["","ur/"]){
   for (const file of ["services.html","index.html"]){
     const h=read(locale+file), ur=!!locale;

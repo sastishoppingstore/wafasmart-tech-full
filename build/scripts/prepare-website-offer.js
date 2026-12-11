@@ -45,10 +45,11 @@ function cards(ur, active) {
   const termsUr = `${urDeadline} تک (پاکستانی وقت) کے آرڈرز میں پہلے سال کی ہوسٹنگ شامل ہے۔ ڈومین والے پیکیجز میں دستیابی کے مطابق ${tlds} میں سے ایک ڈومین ایک سال کے لیے شامل ہے۔ .com کے لیے مزید ۲ ہزار روپے۔ اسٹارٹر میں ڈومین شامل نہیں۔ بکنگ سے پہلے تحریری تفصیلات اور تجدید کی شرائط پوچھیں۔`;
   const after = span("The first-year promotion has ended. Ask for current hosting and domain charges in your written quote.", "پہلے سال کی پروموشن ختم ہو گئی ہے۔ ہوسٹنگ اور ڈومین کی موجودہ قیمت تحریری کوٹ میں پوچھیں۔", ur);
   const promo = active ? `<p class="wa-pack-terms" data-wa-offer-active>${span(terms,termsUr,ur)}</p>` : "";
-  const expiry = active ? `<script>(()=>{const day=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Karachi"}).format(new Date());if(day<=${JSON.stringify(cfg.expires)})return;document.querySelectorAll("[data-wa-offer-active]").forEach(x=>x.remove());document.querySelector("[data-wa-offer-ended]")?.removeAttribute("hidden");})();</script>` : "";
+  const fallback = JSON.stringify(after);
+  const expiry = active ? `<script>(()=>{const day=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Karachi"}).format(new Date());if(day<=${JSON.stringify(cfg.expires)})return;const box=document.querySelector(".wa-pack-terms[data-wa-offer-active]");if(!box)return;document.querySelectorAll("[data-wa-offer-active]").forEach(x=>{if(x!==box)x.remove()});box.removeAttribute("data-wa-offer-active");box.setAttribute("data-wa-offer-ended","");box.innerHTML=${fallback};})();</script>` : "";
   return `${sectionOpening}<div class="w-wrap"><div class="w-head"><span class="w-kicker">${span("Website packages", "ویب سائٹ پیکیجز", ur)}</span><h2 id="website-packages-title">${span("Choose a website package for your business", "اپنے کاروبار کے لیے مناسب ویب سائٹ پیکیج منتخب کریں", ur)}</h2><p class="wa-packs-intro">${span("Compare website-only and management bundles. Two plans cost PKR 20,000: choose the 40-page website for more content, or the management bundle for daily operations.", "۲۰ ہزار روپے میں دو الگ آپشن ہیں: زیادہ مواد کے لیے ۴۰ صفحات کی ویب سائٹ، یا روزمرہ کام کے لیے ویب سائٹ کے ساتھ مینجمنٹ سسٹم۔", ur)}</p></div>
   <div class="wa-pack-grid">${cfg.plans.map(p => `<article class="wa-pack-card${p.id === "business" ? " featured" : ""}"><h3>${span(p.title,p.ur,ur)}</h3><b class="wa-pack-price" dir="ltr">${money(p.price)}</b><p>${span(...summary(p),ur)}</p>${active ? `<p data-wa-offer-active>${p.domain ? span("Offer: first-year hosting and an eligible domain.", "آفر: پہلے سال کی ہوسٹنگ اور اہل ڈومین۔", ur) : span("Offer: first-year hosting only.", "آفر: پہلے سال کی صرف ہوسٹنگ۔", ur)}</p>` : ""}<div class="wa-pack-links"><a class="w-btn w-btn-cyan w-btn-sm" href="${p.path}">${span("Package details","پیکیج کی تفصیل",ur)}</a><a class="w-btn w-btn-ghost w-btn-sm" href="https://wa.me/${cfg.phone}?text=${encodeURIComponent(message(p))}" rel="noopener">${span("WhatsApp quote","واٹس ایپ پر کوٹ",ur)}</a></div></article>`).join("")}</div>
-  ${promo}<p class="wa-pack-terms" data-wa-offer-ended${active ? " hidden" : ""}>${after}</p>${expiry}
+  ${active ? promo+expiry : `<p class="wa-pack-terms" data-wa-offer-ended>${after}</p>`}
   <p><a class="w-btn w-btn-ghost w-btn-sm" href="${cfg.hub}">${span("Compare all five packages","پانچوں پیکیجز کا موازنہ",ur)}</a></p></div></section>`;
 }
 
@@ -79,6 +80,7 @@ function schema(html, pricing) {
 }
 
 function rebuildKeyPage(html, type, ur, active) {
+  if (html.includes('id="wa-clarity-style"')) return html;
   if (html.includes(sectionOpening)) return html.replace(/<section class="w-sec tight wa-packs"[^]*?<\/section>/,()=>cards(ur,active));
   const info = brief[type];
   const title = e(info[ur ? 1 : 0]), description = e(info[ur ? 3 : 2]);

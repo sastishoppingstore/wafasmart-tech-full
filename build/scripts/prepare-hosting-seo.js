@@ -76,6 +76,8 @@ function main() {
   const sitemap = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");
   const indexable = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url));
   const fixed = prepareDirectory(dist, indexable);
+  require("./prepare-wafa-clarity")(dist);
+  require("./prepare-unified-wafa-header")(dist);
   syncSitemap();
   console.log(`Hosting SEO: corrected invalid Urdu alternates in ${fixed} files and checked the Pakistan packages page`);
 }
