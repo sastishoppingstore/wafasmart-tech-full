@@ -5,6 +5,7 @@ const path = require("node:path");
 const cfg = require("./website-offer-config.js");
 const buildPages = require("./offer-pages.js");
 const prepareServiceCards = require("./prepare-service-cards.js");
+const prepareStudioHome = require("./prepare-studio-home.js");
 const origin = "https://wafasmart.tech";
 const e = s => String(s).replace(/[&<>"']/g, x => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[x]);
 const money = n => "PKR " + n.toLocaleString("en-PK");
@@ -166,6 +167,7 @@ module.exports = function prepareWebsiteOffer(dist, opts = {}) {
       `<p>${span("Website and management offers are described on the packages page. The written quote specifies the selected scope, domain, hosting and renewal terms. Additional features are agreed separately.","ویب سائٹ اور مینجمنٹ کی آفرز پیکیج پیج پر موجود ہیں۔ تحریری کوٹ میں کام، ڈومین، ہوسٹنگ اور تجدید کی تفصیل ہوگی۔ اضافی سہولیات الگ طے ہوں گی۔",ur)} <a href="${cfg.hub}">${span("Website packages","ویب سائٹ پیکیجز",ur)}</a></p>`));
   }
   const serviceChanges=prepareServiceCards(dist,active,cards,css);
+  prepareStudioHome(dist);
   refreshSitemap(dist, [...files,"terms.html","ur/terms.html",...serviceChanges.filter(f=>!f.endsWith("index.html"))], date);
   updateNotes(dist, edit, active);
   prepareServiceCards.reconcileMachineReadableNotes(dist);
