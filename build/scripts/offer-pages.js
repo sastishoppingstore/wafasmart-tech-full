@@ -77,9 +77,6 @@ function price(x) { return "PKR " + new Intl.NumberFormat("en-PK").format(x); }
 function formatDate(iso) {
   return new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(iso+"T00:00:00Z"));
 }
-function pkDate() {
-  return new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Karachi"}).format(new Date());
-}
 function whats(config, plan, domainNote=false) {
   const scope = plan ? DETAILS[plan.id].label : "website and management packages";
   return "https://wa.me/" + config.phone + "?text=" + encodeURIComponent(
@@ -229,8 +226,7 @@ function offerPages(dist, config) {
     config.plans.some(x=>!ids.includes(x.id)||!/^\/[a-z0-9-]+\.html$/.test(x.path)||x.path===OVERVIEW||
       !Number.isInteger(x.price)||x.price<=0||!Array.isArray(x.items)||typeof x.title!=="string" || typeof x.summary!=="string" || typeof x.domain!=="boolean"))
     throw new Error("Invalid or repeated WAFA package route");
-  const current=(config.today || pkDate());
-  const active=current <= config.expires;
+  const active = require("./website-offer-config.js").offerActive(config.today, config.expires);
   const pages=[[OVERVIEW,renderPage(config,undefined,active)]].concat(
     config.plans.map(plan=>[plan.path,renderPage(config,plan,active)]));
   for(const [slug,html] of pages) {

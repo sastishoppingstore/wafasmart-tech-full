@@ -1,11 +1,18 @@
 "use strict";
 
 const common = { expires: "2027-02-01", tlds: [".online", ".store", ".site", ".shop", ".pro"], comExtra: 2000, phone: "923246627054" };
+const pakistanDay = (at = new Date()) => new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Karachi"}).format(at);
+const offerActive = (today = pakistanDay(), expires = common.expires) => today <= expires;
+const neutralSummary = {
+  starter: ["Business website. Domain registration is separate.", "بزنس ویب سائٹ۔ ڈومین کی رجسٹریشن الگ ہے۔"],
+  business: ["Up to 25 pages with basic SEO.", "بنیادی SEO کے ساتھ ۲۵ صفحات تک۔"],
+  growth: ["Up to 40 website pages.", "ویب سائٹ کے ۴۰ صفحات تک۔"],
+};
 const plan = (id, title, ur, price, path, summary, urSummary, items, domain) =>
   ({ id, title, ur, price, path: "/" + path + ".html", summary, urSummary, items, domain });
 
 module.exports = {
-  ...common,
+  ...common, pakistanDay, offerActive, neutralSummary,
   hub: "/affordable-web-development-packages-pakistan.html",
   plans: [
     plan("starter", "Starter Website", "اسٹارٹر ویب سائٹ", 12000, "12000-pkr-website-design-package-pakistan",
