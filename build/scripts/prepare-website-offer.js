@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const cfg = require("./website-offer-config.js");
 const buildPages = require("./offer-pages.js");
+const prepareServiceCards = require("./prepare-service-cards.js");
 const origin = "https://wafasmart.tech";
 const e = s => String(s).replace(/[&<>"']/g, x => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[x]);
 const money = n => "PKR " + n.toLocaleString("en-PK");
@@ -64,7 +65,7 @@ function schema(html, pricing) {
     }
     const items = d.hasOfferCatalog?.itemListElement;
     if (!items || d["@type"] === "Service") return all;
-    const rest = items.filter(x => !/^(Business Website|E-commerce Website|Website \+ Management System)/i.test(x.itemOffered?.name || "")).map(x => {
+    const rest = items.filter(x => !/^(Business Website|E-commerce Website|Website \+ Management System|Android App|Windows Desktop Software|iOS App)/i.test(x.itemOffered?.name || "")).map(x => {
       if (x.itemOffered?.description) x.itemOffered.description=x.itemOffered.description.replace(/Free domain for 1 year\. Free shared hosting for the first year\./gi,"See written package terms for first-year hosting and domain eligibility.");
       return x;
     });
@@ -164,8 +165,10 @@ module.exports = function prepareWebsiteOffer(dist, opts = {}) {
     edit(locale+"terms.html", html=>html.replace(oldHeader,()=>banner(ur)).replace(/<p>We work from a published rate card:[^]*?<\/p>/,
       `<p>${span("Website and management offers are described on the packages page. The written quote specifies the selected scope, domain, hosting and renewal terms. Additional features are agreed separately.","ویب سائٹ اور مینجمنٹ کی آفرز پیکیج پیج پر موجود ہیں۔ تحریری کوٹ میں کام، ڈومین، ہوسٹنگ اور تجدید کی تفصیل ہوگی۔ اضافی سہولیات الگ طے ہوں گی۔",ur)} <a href="${cfg.hub}">${span("Website packages","ویب سائٹ پیکیجز",ur)}</a></p>`));
   }
-  refreshSitemap(dist, [...files,"terms.html","ur/terms.html"], date);
+  const serviceChanges=prepareServiceCards(dist,active,cards,css);
+  refreshSitemap(dist, [...files,"terms.html","ur/terms.html",...serviceChanges.filter(f=>!f.endsWith("index.html"))], date);
   updateNotes(dist, edit, active);
+  prepareServiceCards.reconcileMachineReadableNotes(dist);
 };
 
 module.exports.reconcileAnnouncement = function reconcileAnnouncement(html) {
