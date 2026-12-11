@@ -46,7 +46,7 @@ function addRelatedLinks() {
 
 function addPackageReference() {
   update("llms.txt", text => {
-    const entry = `- **Affordable website packages in Pakistan:** ${origin}${packagePath} — compare Starter and Business Pro websites, scope, renewal questions and written quotes.\n`;
+    const entry = `- **Affordable website packages in Pakistan:** ${origin}${packagePath} — compare five website and management packages, first-year terms and written quotes.\n`;
     if (text.includes(entry.trimEnd())) return text;
     const nextEntry = "- **Pricing page:**";
     if (!text.includes(nextEntry)) throw new Error("Missing pricing section in llms.txt");

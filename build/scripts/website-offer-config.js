@@ -1,0 +1,27 @@
+"use strict";
+
+const common = { expires: "2027-02-01", tlds: [".online", ".store", ".site", ".shop", ".pro"], comExtra: 2000, phone: "923246627054" };
+const plan = (id, title, ur, price, path, summary, urSummary, items, domain) =>
+  ({ id, title, ur, price, path: "/" + path + ".html", summary, urSummary, items, domain });
+
+module.exports = {
+  ...common,
+  hub: "/affordable-web-development-packages-pakistan.html",
+  plans: [
+    plan("starter", "Starter Website", "اسٹارٹر ویب سائٹ", 12000, "12000-pkr-website-design-package-pakistan",
+      "Website with first-year hosting. Domain not included.", "ویب سائٹ اور پہلے سال کی ہوسٹنگ۔ ڈومین شامل نہیں۔",
+      ["Business website", "First-year hosting under the offer", "Domain not included"], false),
+    plan("business", "25-Page Business Website", "۲۵ صفحات کی بزنس ویب سائٹ", 14000, "business-pro-14000-pkr-website-package-pakistan",
+      "Up to 25 pages, basic SEO, hosting and an eligible domain.", "۲۵ صفحات تک، بنیادی SEO، ہوسٹنگ اور اہل ڈومین۔",
+      ["Up to 25 website pages", "Basic SEO", "First-year hosting and eligible domain under the offer"], true),
+    plan("growth", "40-Page Website", "۴۰ صفحات کی ویب سائٹ", 20000, "20000-pkr-40-page-website-pakistan",
+      "Up to 40 pages, hosting and an eligible domain.", "۴۰ صفحات تک، ہوسٹنگ اور اہل ڈومین۔",
+      ["Up to 40 website pages", "First-year hosting and eligible domain under the offer"], true),
+    plan("management", "Website + Management System", "ویب سائٹ + مینجمنٹ سسٹم", 20000, "website-management-system-package-pakistan",
+      "A website plus a management system scoped to your business.", "ویب سائٹ کے ساتھ آپ کے کاروبار کے مطابق مینجمنٹ سسٹم۔",
+      ["Business website", "Management system for the agreed workflow", "First-year hosting and eligible domain under the offer"], true),
+    plan("windows", "Website + Management + Windows App", "ویب سائٹ + مینجمنٹ سسٹم + ونڈوز ایپ", 25000, "website-management-windows-app-package-pakistan",
+      "A website and management system with a Windows desktop app.", "ویب سائٹ، مینجمنٹ سسٹم اور ونڈوز ڈیسک ٹاپ ایپ۔",
+      ["Business website", "Management system for the agreed workflow", "Windows desktop app", "First-year hosting and eligible domain under the offer"], true),
+  ]
+};
