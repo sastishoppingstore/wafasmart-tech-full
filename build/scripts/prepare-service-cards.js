@@ -119,6 +119,7 @@ module.exports = function prepareServiceCards(dist, active, renderPackages, pack
       const p=path.join(dist,file);
       if(!fs.existsSync(p)) continue;
       const original=fs.readFileSync(p,"utf8");
+      if(original.includes('id="wa-clarity-style"')) continue;
       let h=original;
       if(page!=="expertise.html") h=serviceCards(h,ur,photos);
       if(page==="services.html") {
