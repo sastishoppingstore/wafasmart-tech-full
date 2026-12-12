@@ -4,6 +4,7 @@ const cfg=require("./website-offer-config"),art=require("./wafa-cover-art");
 const location=require("./wafa-location");
 const servicePages=require("./wafa-service-details");
 const clientPreview=require("./wafa-client-preview");
+const homeSections=require("./wafa-home-sections");
 const origin="https://wafasmart.tech";
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const j=o=>JSON.stringify(o).replace(/</g,"\\u003c");
@@ -109,24 +110,9 @@ function main(html,dist,ur,isHome){
   .replace(/(<a class="ws-btn ws-btn-alt" href=")\/demos\.html(">)<span[^]*?<\/span>/,
    (_all,a,b)=>a+"#clients"+b+tr(l("See client websites","کلائنٹس کی ویب سائٹس"),ur))
   .replace(/(<img src="[^"]+"[^>]* alt=")"/g,(_all,a)=>a+e(choose(heroArt[heroIndex++],ur))+'"');
- const about=section("about",split(head(l("02 / ABOUT","۰۲ / تعارف"),l("A software house built around your business.","آپ کے کاروبار کے مطابق سافٹ ویئر ہاؤس۔"),l("WAFA Smart Tech designs websites, develops business software and connects the tools your team uses every day. We start with the job the site or system needs to do.","وفا سمارٹ ٹیک ویب سائٹس، بزنس سافٹ ویئر اور روزمرہ استعمال کے ٹولز بناتی ہے۔ آغاز آپ کے اصل کام اور ضرورت سے کرتے ہیں۔"),ur)+button("/about.html",l("About WAFA","وفا کا تعارف"),ur),feature("team",l("WAFA Smart Tech studio capabilities illustration","وفا سمارٹ ٹیک کی صلاحیتوں کا خاکہ"),ur)));
- const list=(items)=>`<div class="wc-directory"><ul>${items.map(([x,y])=>`<li><strong>${tr(x,ur)}</strong><p>${tr(y,ur)}</p></li>`).join("")}</ul></div>`;
- const why=section("why-choose-us",head(l("03 / WHY WAFA","۰۳ / وفا کیوں"),l("Know what you’re getting before work starts.","کام شروع ہونے سے پہلے جانیں کیا ملے گا۔"),null,ur)+list([
-  [l("Written scope","تحریری تفصیل"),l("Page limits, required features and renewal terms are set out in the quote.","صفحات، فیچرز اور تجدید کی شرائط کوٹ میں لکھی جاتی ہیں۔")],
-  [l("See real work","اصل کام دیکھیں"),l("Open actual public client homepages before deciding.","فیصلے سے پہلے اصل کلائنٹ ویب سائٹس کھول کر دیکھیں۔")],
-  [l("Designed for phones","موبائل کو سامنے رکھ کر ڈیزائن"),l("Make key actions easy to find and tap.","اہم بٹن تلاش اور استعمال کرنا آسان رکھیں۔")]
- ]));
- const xp=section("expertise",head(l("04 / EXPERTISE","۰۴ / مہارت"),l("Design, engineering and search.","ڈیزائن، انجینئرنگ اور سرچ۔"),null,ur)+list([
-  [l("Web & e-commerce","ویب اور ای کامرس"),l("Responsive interface design, stores and enquiries.","ریسپانسیو ڈیزائن، اسٹور اور رابطے۔")],
-  [l("Systems & automation","سسٹمز اور آٹومیشن"),l("ERP, CRM, booking and API workflows.","ای آر پی، سی آر ایم، بکنگ اور API ورک فلو۔")],
-  [l("SEO & marketing","ایس ای او اور مارکیٹنگ"),l("Technical search foundations, accessible pages and campaign landing pages.","ٹیکنیکل سرچ، قابل رسائی صفحات اور کمپین لینڈنگ پیجز۔")]
- ])+`<div class="wc-more">${button(ur?"/ur/expertise.html":"/expertise.html",l("Explore our expertise","ہماری مہارت دیکھیں"),ur)}</div>`);
- const experts=section("team",head(l("05 / THE TEAM","۰۵ / ٹیم"),l("Meet your project specialists.","اپنے پروجیکٹ کے ماہرین سے ملیں۔"),null,ur)+list(team.map(r=>[l(r[0],r[1]),l(r[2]+". "+r[4],r[3]+"۔ "+r[5])]))+`<div class="wc-more">${button(ur?"/ur/team.html":"/team.html",l("See the team","ٹیم دیکھیں"),ur)}</div>`);
- const portfolio=section("clients",`<div id="demos"></div>`+head(l("06 / LIVE CLIENT WORK","۰۶ / لائیو کلائنٹ کام"),l("Open real client websites.","اصل کلائنٹ ویب سائٹس دیکھیں۔"),l("Scroll the live previews where the site allows it, or open any client website in a new tab.","جہاں اجازت ہو وہاں اصل ویب سائٹ اسکرول کریں، یا کسی بھی کلائنٹ کی سائٹ نئے ٹیب میں کھولیں۔"),ur)+grid(clients.map(r=>clientPreview.render(r,ur))));
- const reviews=section("reviews",split(head(l("07 / CLIENT FEEDBACK","۰۷ / کلائنٹس کی رائے"),l("Want to hear how a project went?","کسی پروجیکٹ کے بارے میں جاننا چاہتے ہیں؟"),l("Ask for a reference relevant to your project. We share client contact details only with their permission.","اپنے پروجیکٹ سے متعلق ریفرنس مانگیں۔ کلائنٹس کی رابطہ تفصیلات صرف ان کی اجازت سے شیئر کرتے ہیں۔"),ur)+button(quoteURL("Assalam o Alaikum WAFA Smart Tech! Can you share an approved client reference for my type of project?"),l("Ask for a reference","ریفرنس مانگیں"),ur,false,true),feature("review",l("WAFA feedback interface concept, not a review or rating","وفا فیڈ بیک انٹرفیس کا نمونہ، یہ اصل ریویو یا ریٹنگ نہیں"),ur)));
- const tools=section("tools",head(l("08 / FREE TOOLS","۰۸ / مفت ٹولز"),l("Useful tools for everyday work.","روزمرہ کام کے لیے مفید ٹولز۔"),null,ur)+grid(toolRows.map(([key,en,u,x,y,url])=>card(l(en,u),l(x,y),art.cover(key),choose(l(`WAFA ${en} interface illustration`,`وفا ${u} انٹرفیس کا نمونہ`),ur),button(url,l("Open tool","ٹول کھولیں"),ur),ur)))+`<div class="wc-more">${button("/tools",l("Browse free tools","تمام مفت ٹولز"),ur)}</div>`);
+ const editorial=homeSections.render({ur,art,location,clients,team,toolRows,clientPreview,head,tr,section,split,grid,card,button,quoteURL});
  const contact=section("contact",head(l("WAFA SMART TECH", "وفا سمارٹ ٹیک"),l("Tell us what you want to build.","بتائیں آپ کیا بنوانا چاہتے ہیں۔"),null,ur)+`<div class="wc-art-links">${button("/contact.html",l("Project enquiry","پروجیکٹ انکوائری"),ur)}${button(quoteURL("Assalam o Alaikum WAFA Smart Tech! I want to discuss a project."),l("WhatsApp","واٹس ایپ"),ur,true,true)}${button(location.listing,l("Open in Google Maps","گوگل میپس میں کھولیں"),ur,false,true)}</div><p class="wc-location">${tr(l(location.addressEn,location.addressUr),ur)}</p><div class="w-map-widget">${location.frame(ur)}</div>`);
- return shorterHero+catalogue+about+why+xp+experts+portfolio+reviews+tools+contact;
+ return shorterHero+catalogue+editorial+contact;
 }
 function setDescription(html,text){
  return html.replace(/(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*(")/g,(_q,a,b)=>a+e(text)+b);
@@ -141,7 +127,7 @@ function writeMain(dist,ur,isHome,css){
  html=html.replace(m,(_all,a,b)=>a+content+b)
   .replace(/<body class="w-body( wa-studio-home)?"/,(_m,a="")=>`<body class="w-body${a||""} wa-clarity"`)
   .replace(/<script type="application\/ld\+json"[^>]*>([^]*?)<\/script>/g,(all,json)=>{const q=JSON.parse(json);return (q["@type"]==="FAQPage"||(isHome&&q["@type"]==="Service"&&q.hasOfferCatalog))?"":all;})
-  .replace("</head>",`<style id="wa-clarity-style">${css}</style>${isHome?clientPreview.style:""}\n</head>`)
+  .replace("</head>",`<style id="wa-clarity-style">${css}</style>${isHome?clientPreview.style+homeSections.style:""}\n</head>`)
   .replace("</body>",motion+(isHome?clientPreview.script:"")+"\n</body>");
  const desc=isHome?choose(l("WAFA Smart Tech designs websites, business systems and AI workflows. Compare Pakistan package prices and explore real client websites and free tools.","وفا سمارٹ ٹیک کی ویب سائٹس، بزنس سسٹمز اور اے آئی سروسز۔ پاکستان کے پیکیجز، اصل کلائنٹ ویب سائٹس اور مفت ٹولز دیکھیں۔"),ur):choose(l("Compare website, travel, hospital, dental, property and ecommerce services from WAFA Smart Tech. Find published Pakistan packages and request a written quote.","وفا سمارٹ ٹیک کی ویب سائٹ، ٹریول، ہسپتال، ڈینٹل، پراپرٹی اور ای کامرس سروسز۔ قیمتیں دیکھیں اور تحریری کوٹ لیں۔"),ur);
  html=setDescription(html,desc);

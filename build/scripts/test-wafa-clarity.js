@@ -3,7 +3,7 @@ const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("n
 const {rows,clients}=require("./prepare-wafa-clarity");
 const dist=process.argv[2]||path.join(__dirname,"../../dist");
 const read=f=>fs.readFileSync(path.join(dist,f),"utf8");
-const heads=["studio-home","services","website-packages","about","why-choose-us","expertise","team","clients","reviews","tools","contact"];
+const heads=["studio-home","services","website-packages","about","why-choose-us","expertise","team","demos","clients","reviews","tools","contact"];
 for(const loc of ["","ur/"]){
  const home=read(loc+"index.html"),services=read(loc+"services.html");
  for(const h of [home,services]){
@@ -17,6 +17,14 @@ for(const loc of ["","ur/"]){
  }
  let offset=-1;
  for(const id of heads){const i=home.indexOf('id="'+id+'"');assert(i>offset,id);offset=i}
+ const demos=home.match(/<section class="wc-zone" id="demos">[^]*?<\/section>/)?.[0];
+ assert(demos && ["/demo4/","/demo30/","/demo40/"].every(link=>demos.includes('href="'+link+'"')));
+ assert.equal((home.match(/class="wh-person"/g)||[]).length,4);
+ assert(home.includes('href="/'+loc+'team.html#jamshaid-rana"'));
+ assert(!/best rated|5 out of 5|Founder of (?:BrightSmile|Raza Traders)/i.test(home.match(/id="reviews"[^]*?<\/section>/)?.[0]||""));
+ assert(home.includes('id="wh-home-sections"')&&!services.includes('id="wh-home-sections"'));
+ const clientSection=home.match(/<section class="wc-zone" id="clients">[^]*?<\/section>/)?.[0];
+ assert(clientSection && !clientSection.includes('id="demos"')&&!clientSection.includes("<img"),"real clients must remain live, not screenshots");
  assert.equal((services.match(/<article class="wc-card"/g)||[]).length,rows.length);
  assert.equal((home.match(/class="wc-card wc-client-card"/g)||[]).length,7);
  assert.equal((home.match(/data-wc-client-preview="https:/g)||[]).length,4);
