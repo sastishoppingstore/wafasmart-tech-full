@@ -1,5 +1,6 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
+const editorial=require("./wafa-photo-catalog");
 const root="/assets/img/wafa-work-v4/";
 const rows={
  aesthetic:["Aesthetic clinic","AESTHETIC CLINIC WEBSITE","Consultations made clear","Treatments|Clinic team|Consultation",0,"#f8aebd"],salon:["Beauty salon","BEAUTY SALON WEBSITE","Find your next look","Services|Bridal gallery|Booking",0,"#ecabf1"],construction:["Construction company","CONTRACTOR WEBSITE","Built to show your work","Projects|Capabilities|Get a quote",0,"#edba7d"],recovery:["Website recovery","DEFENSIVE RECOVERY","Site restoration workspace","Check|Restore|Verify",2,"#f2b0a2"],seo:["SEO services","SEARCH VISIBILITY","Organic search dashboard","Indexing|Content|Reports",1,"#a9e1a3"],mobile:["Mobile app development","APP DESIGN & BUILD","Mobile product studio","Screens|Devices|Release",3,"#8bb9ff"],
@@ -7,7 +8,13 @@ const rows={
  "ai-business":["AI agents","CONNECTED AUTOMATION","Business agent","Ask|Route|Follow-up",2,"#a0a8ff"],"ai-chat":["AI chat","CONVERSATIONAL AI","Website chat flow","Question|Answer|Handoff",3,"#87edbc"],"ai-voice":["AI voice","VOICE ASSISTANT","Call workflow","Listen|Respond|Handoff",3,"#faaff0"],integration:["Integrations","CONNECTED SOFTWARE","System connections","Website|API|Workspace",2,"#8be6f8"],tools:["Free tools","UTILITY LIBRARY","Browser tools","Image|PDF|Calculators",0,"#8de3ff"],pdf:["PDF tools","DOCUMENT WORKSPACE","Merge your PDFs","Choose files|Order pages|Export",2,"#ff9fba"],image:["Image tools","MEDIA WORKSPACE","Make images lighter","Upload|Compress|Save",2,"#adadff"],calculator:["Calculators","UTILITY WORKSPACE","Percentage calculator","Enter value|Calculate|Result",1,"#f6d28b"],review:["Client reviews","PROJECT FEEDBACK","Client feedback","Project|Feedback|Reply",3,"#f3c78a"],contact:["Contact and map","BUSINESS ENQUIRIES","Get in touch","Enquiry|Location|Next step",2,"#8eedc2"],team:["WAFA team","PEOPLE AND SKILLS","Studio directory","Engineering|Marketing|SEO",0,"#9cd2ff"]
 };
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
-function cover(key){if(!Object.hasOwn(rows,key))throw Error("Unknown WAFA art "+key);return root+key+".svg";}
+function fallbackCover(key){if(!Object.hasOwn(rows,key))throw Error("Unknown WAFA art "+key);return root+key+".svg";}
+function visual(key,ur=false){
+ const photo=editorial.photo(key,ur);if(photo)return photo;
+ const src=fallbackCover(key),name=rows[key][0],alt=ur?"وفا سمارٹ ٹیک کا انٹرفیس نمونہ":name+" interface concept";
+ return {src,srcset:"",width:640,height:360,alt,title:alt,description:alt,editorial:false};
+}
+function cover(key){return visual(key).src;}
 const rect=(x,y,w,h,r=8,f="#192f40",s="none",o=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" opacity="${o}"/>`;
 const text=(x,y,v,z=12,c="#e8f7ff",w=650)=>`<text x="${x}" y="${y}" font-family="Arial,sans-serif" font-size="${z}" font-weight="${w}" fill="${c}">${e(v)}</text>`;
 function render(key){
@@ -29,4 +36,4 @@ function render(key){
  return `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img"><title>${e(title)} — WAFA Smart Tech</title><desc>${e(headline)}; original illustrative interface, not a customer screenshot.</desc><defs><linearGradient id="b" x2="100%" y2="100%"><stop stop-color="#080f1b"/><stop offset="1" stop-color="#1a3848"/></linearGradient><radialGradient id="l"><stop stop-color="${c}" stop-opacity=".23"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" stroke="#a5c7d4" stroke-opacity=".16" fill="none"/></pattern></defs><path d="M0 0h640v360H0z" fill="url(#b)"/><path d="M0 0h640v360H0z" fill="url(#g)"/><ellipse cx="490" cy="150" rx="225" ry="160" fill="url(#l)"/>${rect(57,47,526,265,20,"#07121c","#3a596a")}${rect(62,55,516,39,11,"#172b3c")}<circle cx="78" cy="74" r="3.5" fill="${c}"/><circle cx="89" cy="74" r="3.5" fill="#6e92a2"/><circle cx="100" cy="74" r="3.5" fill="#6e92a2"/>${text(116,78,"WAFA SMART TECH",13,"#f3fbff",800)}${text(441,78,"PRODUCT STUDIO",9,c,800)}${text(77,116,tag,10,c,760)}${text(77,142,headline,25,"#f1f9fc",800)}${content}${text(77,286,"STUDIO CONCEPT · ORIGINAL WAFA SMART TECH INTERFACE",9,"#adc2d1",720)}${text(58,337,title,16)}${text(478,337,"WAFA / STUDIO",11,c,800)}</svg>`;
 }
 function writeCovers(dist){const d=path.join(dist,root.slice(1));fs.mkdirSync(d,{recursive:true});for(const key of Object.keys(rows))fs.writeFileSync(path.join(d,key+".svg"),render(key));}
-module.exports={cover,writeCovers};
+module.exports={cover,visual,fromSrc:editorial.fromSrc,writeCovers};

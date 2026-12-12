@@ -86,3 +86,56 @@ html[dir=rtl] .ws-slide-copy strong{line-height:1.55}
 .ws-hero-chat{display:inline-flex;align-items:center;gap:.36rem;min-height:44px;font-size:.82rem;color:#b3ffe4;text-underline-offset:.22rem}
 .wa-studio-home.wa-studio-in-view .w-fab{visibility:hidden;pointer-events:none}
 }
+
+/* Constrain intrinsic width without disabling pinch zoom. Decorative 3D never
+   participates in grid sizing or hit-testing. */
+body.wa-studio-home{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wa-studio-home .ws-grid,.wa-studio-home .ws-showcase,.wa-studio-home .ws-actions,.wa-studio-home .ws-links{max-inline-size:100%}
+.wa-studio-home .ws-copy{overflow-wrap:anywhere}
+.wa-studio-home .ws-actions .ws-btn,.wa-studio-home .ws-links a,.wa-studio-home .ws-switch button{min-inline-size:0;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere}
+.wa-studio-home .ws-actions svg,.wa-studio-home .ws-links svg{flex:none}
+.ws-cube-scene{--cube-size:clamp(104px,11vw,162px);padding-block-start:clamp(70px,7.7vw,114px)}
+.ws-cube-field{position:absolute;z-index:2;inset-block-start:12px;inset-inline-end:12%;inline-size:var(--cube-size);block-size:var(--cube-size);display:grid;place-items:center;perspective:760px;pointer-events:none}
+.ws-cube-field::before,.ws-cube-field::after{content:"";position:absolute;pointer-events:none;border-radius:50%}
+.ws-cube-field::before{inset:-9%;background:radial-gradient(ellipse,#6bffdc45,transparent 71%)}
+.ws-cube-field::after{inset:12% -30%;border:1px solid #f8cb8475;transform:rotate(-22deg);box-shadow:0 0 17px #ffbe4a29}
+.ws-cube{direction:ltr;--cube-half:calc(var(--cube-size) / 2);position:relative;inline-size:100%;block-size:100%;transform-style:preserve-3d;transform:rotateX(-18deg) rotateY(-31deg);animation:ws-cube-orbit 24s linear infinite;animation-play-state:paused}
+.wa-studio-in-view:not(.motion-paused) .ws-cube{animation-play-state:running}
+.ws-cube-face{box-sizing:border-box;position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:4px;padding:7px;line-height:1.12;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid #a2f3e4a6;border-radius:5px;box-shadow:inset 0 0 0 3px #081c2866,inset 0 0 23px #abffed31;color:#e7fff8;background:repeating-linear-gradient(0deg,#8fffe00d 0 1px,transparent 1px 7px),linear-gradient(155deg,var(--cube-light,#1b6067),#0a1b2d 84%)}
+.ws-cube-face b{font:900 clamp(.73rem,1.38vw,1.2rem)/1 ui-sans-serif,system-ui,sans-serif;letter-spacing:.08em}
+.ws-cube-face small{color:#c3f5e6;font:750 clamp(.38rem,.65vw,.59rem)/1.2 ui-monospace,monospace;letter-spacing:.12em}
+.ws-cube-face svg{color:#a8ffe5;inline-size:clamp(15px,1.9vw,26px);block-size:auto}
+.ws-cube-front{transform:translateZ(var(--cube-half))}
+.ws-cube-right{--cube-light:#20417a;transform:rotateY(90deg) translateZ(var(--cube-half))}
+.ws-cube-back{--cube-light:#273b76;transform:rotateY(180deg) translateZ(var(--cube-half))}
+.ws-cube-left{--cube-light:#423e77;transform:rotateY(-90deg) translateZ(var(--cube-half))}
+.ws-cube-top{--cube-light:#26766e;transform:rotateX(90deg) translateZ(var(--cube-half))}
+.ws-cube-bottom{--cube-light:#163a54;transform:rotateX(-90deg) translateZ(var(--cube-half))}
+@keyframes ws-cube-orbit{
+  from{transform:rotateX(-18deg) rotateY(-31deg)}
+  50%{transform:rotateX(-26deg) rotateY(149deg)}
+  to{transform:rotateX(-18deg) rotateY(329deg)}
+}
+@media(max-width:1180px){
+ .wa-studio-home .wa-sh-desktop,.wa-studio-home .wa-sh-demo{display:none}
+}
+@media(max-width:760px){
+ .wa-studio-home .ws-grid{gap:11px}
+ .wa-studio-home .ws-scene.ws-cube-scene{--cube-size:clamp(78px,25vw,112px);padding:clamp(62px,18vw,91px) 3% 0}
+ .wa-studio-home .ws-depth{transform:none;transition:none}
+ .wa-studio-home .ws-surface{animation:none}
+ .wa-studio-home .ws-chip{display:none}
+ .wa-studio-home .ws-cube-field{inset-inline-end:13%;inset-block-start:12px}
+ .wa-studio-home .ws-slide{min-block-size:157px}
+ .wa-studio-home .ws-switch button{min-block-size:48px}
+}
+@media(prefers-reduced-motion:reduce){
+ .wa-studio-home .ws-cube{animation:none!important;transform:rotateX(-18deg) rotateY(-31deg)}
+}
+
+/* Keyboard/touch users can pause the continuous studio motion explicitly. */
+.wa-studio-hero .ws-motion-toggle{display:block;margin-inline-start:auto;min-height:44px;padding:6px 12px;border:0;background:transparent;color:#c9e6de;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:.78rem;cursor:pointer}
+.wa-studio-hero .ws-motion-toggle[hidden]{display:none}
+.wa-studio-hero .ws-motion-toggle:focus-visible{outline:2px solid #9bf2df;outline-offset:2px;border-radius:5px}
+.wa-studio-hero.ws-motion-paused .ws-cube,.wa-studio-hero.ws-motion-paused .ws-surface,.wa-studio-hero.ws-motion-paused .ws-rings i,.wa-studio-hero.ws-motion-paused .ws-chip{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.wa-studio-hero .ws-motion-toggle{display:none}}

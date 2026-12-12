@@ -2,6 +2,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
+const covers = require("./wafa-photo-catalog");
 
 const SITE = "https://wafasmart.tech";
 const OVERVIEW = "/affordable-web-development-packages-pakistan.html";
@@ -99,13 +100,20 @@ const css = `
 .wrap{width:min(calc(100% - 2rem),var(--max));margin-inline:auto}.stack{display:grid;gap:1rem}.skip{position:absolute;inset:auto auto auto 1rem;transform:translateY(-110%);padding:.55rem 1rem;background:var(--ink);color:var(--bg);z-index:2}.skip:focus{transform:translateY(0)}.bar{background:#0a101e;border-bottom:1px solid var(--edge)}.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem;flex-wrap:wrap}.brand{text-decoration:none;color:var(--ink);font-weight:780;letter-spacing:.07em}.brand b{color:var(--accent)}.nav{display:flex;flex-wrap:wrap;gap:.65rem 1rem}.nav a{color:var(--sub);font-size:.9rem;text-underline-offset:.22em}
 .hero{padding:clamp(2.75rem,7vw,6rem) 0;background:radial-gradient(ellipse at 90% 10%,#194b54 0,transparent 54%),linear-gradient(150deg,#0d1931,#090e1e 66%);border-bottom:1px solid var(--edge)}.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.25rem,5vw,4rem);align-items:center}.hero-lede{font-size:clamp(1rem,2vw,1.18rem);max-width:59ch}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.buttonrow{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}.button{min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center;padding:.65rem 1rem;border-radius:.7rem;background:var(--accent);color:#061a16;text-decoration:none;font-weight:750;line-height:1.3}.button.alt{color:var(--ink);background:#101e30;border:1px solid var(--edge)}.panel,.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--edge);border-radius:1.05rem;padding:clamp(1rem,3vw,1.65rem)}.panel>.figure{margin-top:.65rem}.figure{display:block;font-size:clamp(1.65rem,3vw,2.5rem);color:var(--ink);font-weight:850;line-height:1.2}.offer-terms{padding:1rem 1.15rem;background:#102731;border:1px solid #35666b;border-radius:.8rem;margin-top:1.3rem;max-width:77ch}.hero .offer-terms{margin-top:1.45rem}
 section.content{padding:clamp(2.4rem,6vw,4.4rem) 0}section.content+section.content{border-top:1px solid var(--edge)}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem}.card{display:flex;flex-direction:column;gap:.8rem}.card .button{margin-top:auto;align-self:flex-start}.card ul{margin:0 0 .35rem}.card a{font-weight:700}.body-copy{max-width:66ch}.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.question{border-top:1px solid var(--edge);padding:.75rem 0}.question summary{cursor:pointer;font-weight:750}.question p{margin-top:.5rem}.footer{border-top:1px solid var(--edge);padding:1.6rem 0}.footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.crumb{margin-bottom:1.4rem}.crumb a{color:var(--sub);text-underline-offset:.2em}
-@media(max-width:48rem){.hero-grid,.two{grid-template-columns:1fr}.bar .wrap{align-items:flex-start}.hero h1{max-width:16ch}.hero{padding-top:2.35rem}}
+ .hero .hero-grid{grid-template-areas:"intro media" "actions price";column-gap:clamp(1.25rem,5vw,4rem);row-gap:1.1rem}.hero-intro{grid-area:intro;min-width:0}.hero-media{grid-area:media;min-width:0}.hero-actions{grid-area:actions;align-self:start;min-width:0}.hero-price{grid-area:price;align-self:start;min-width:0}.package-art{margin:0;min-width:0}.package-art img{display:block;aspect-ratio:16/9;width:100%;height:auto;border-radius:.85rem;border:1px solid var(--edge);background:#14232a}.package-art figcaption{color:var(--sub);font-size:.86rem;margin:.45rem 0 0}
+ .package-art img{box-shadow:0 16px 40px #0008,0 1px 0 #faf0cb24 inset}.offer-package-card{position:relative;box-shadow:0 1px 0 #d9f8f027 inset,0 12px 24px #0006;transform-style:preserve-3d}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.offer-package-card{transition:transform .25s ease,box-shadow .25s ease}.offer-package-card:hover{transform:perspective(880px) translateY(-4px) rotateX(2deg);box-shadow:0 1px 0 #d9f8f027 inset,0 16px 30px #0008}.offer-package-card .package-art{transform:translateZ(11px)}}
+@media(max-width:48rem){.hero-grid,.two{grid-template-columns:1fr}.hero .hero-grid{grid-template-areas:"intro" "media" "price" "actions";row-gap:.9rem}.hero h1{font-size:clamp(2rem,9vw,3.5rem)}.hero .crumb{margin-bottom:.85rem}.hero-actions .buttonrow{margin-top:.15rem}.bar .wrap{align-items:flex-start}.hero h1{max-width:16ch}.hero{padding-top:2.35rem}}
 @media(max-width:26rem){.buttonrow .button{width:100%;justify-content:center}}
 `;
 
+function packageArt(id, priority=false) {
+  const img=covers.photo(covers.packageKey(id));
+  return '<figure class="package-art"><img src="'+esc(img.src)+'" srcset="'+esc(img.srcset)+'" sizes="'+(priority?'(min-width: 48rem) 46vw, calc(100vw - 2rem)':'(min-width: 74rem) 260px, (min-width: 40rem) 34vw, calc(100vw - 4rem)')+'" width="'+img.width+'" height="'+img.height+'" alt="'+esc(img.alt)+'" '+(priority?'fetchpriority="high"':'loading="lazy"')+' decoding="async">'+(priority?'<figcaption>WAFA Smart Tech design concept. Not a client screenshot.</figcaption>':'')+'</figure>';
+}
 function compareCards(config, active) {
   return '<div class="tiles">'+config.plans.map(plan =>
-    '<article class="card"><h3>'+esc(plan.title)+'</h3><p class="figure">'+esc(price(plan.price))+
+    '<article class="card offer-package-card">'+packageArt(plan.id)+'<h3>'+esc(plan.title)+'</h3><p class="figure">'+esc(price(plan.price))+
     '</p><p data-neutral-summary="'+esc(neutralSummaries[plan.id])+'">'+esc(active?plan.summary:neutralSummaries[plan.id])+'</p>'+
     (active ? '<p class="promo-inclusions">'+esc(plan.domain?"Hosting and eligible domain for year one.":"Hosting for year one; domain not included.")+'</p>' : '')+
     '<a class="button alt" aria-label="'+esc("View "+plan.title)+'" href="'+esc(plan.path)+'">Package details</a></article>').join("")+'</div>';
@@ -161,6 +169,7 @@ function renderPage(config, plan, active) {
   const slug=plan?plan.path:OVERVIEW;
   const canonical=SITE+slug;
   const blurb = active ? d.desc : d.desc.split(".").filter(s=> !/first-year|first year|current offer/i.test(s)).join(".").trim().replace(/\.$/,"")+".";
+  const image=covers.photo(covers.packageKey(plan?.id));
   const escapedTitle=esc(d.title);
   const escapedDesc=esc(blurb==="."?d.intro:blurb);
   const packageInfo=plan ? '<span class="figure">'+esc(price(plan.price))+'</span><ul>'+
@@ -183,29 +192,33 @@ function renderPage(config, plan, active) {
 <meta property="og:title" content="${escapedTitle}">
 <meta property="og:description" content="${escapedDesc}">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:image" content="${SITE}/assets/img/og-cover.jpg">
+<meta property="og:image" content="${SITE+esc(image.src)}">
+<meta property="og:image:alt" content="${esc(image.alt)}">
+<meta property="og:image:width" content="${image.width}">
+<meta property="og:image:height" content="${image.height}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${escapedTitle}">
 <meta name="twitter:description" content="${escapedDesc}">
-<meta name="twitter:image" content="${SITE}/assets/img/og-cover.jpg">
+<meta name="twitter:image" content="${SITE+esc(image.src)}">
+<meta name="twitter:image:alt" content="${esc(image.alt)}">
 <link rel="icon" href="/assets/img/favicon-32.png">
 <style>${css}</style>
 ${structured(config,plan,slug,schemaDetail)}
+<script type="application/ld+json">${json({"@context":"https://schema.org","@type":"ImageObject",contentUrl:SITE+image.src,caption:image.alt,description:image.description,width:image.width,height:image.height})}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="Wafa Smart Tech home">WAFA<b>.</b>SMARTTECH</a>
 <nav class="nav" aria-label="Main"><a href="/">Home</a><a href="${OVERVIEW}"${plan ? "" : ' aria-current="page"'}>Website packages</a><a href="/pricing.html">Other services &amp; pricing</a><a href="/contact.html">Contact</a></nav></div></header>
 <main id="main">
-<section class="hero"><div class="wrap hero-grid"><div>
+<section class="hero"><div class="wrap hero-grid"><div class="hero-intro">
 ${plan?'<nav class="crumb" aria-label="Breadcrumb"><a href="'+OVERVIEW+'">All website packages</a> / <span>'+esc(plan.title)+'</span></nav>':""}
 <p class="eyebrow">Pakistan · WAFA Smart Tech</p>
-<h1>${esc(d.heading)}</h1><p class="hero-lede">${esc(d.intro)}</p>
-<div class="buttonrow"><a class="button" href="${esc(whats(config,plan,!!plan?.domain))}">Request a written quote</a><a class="button alt" href="${plan?OVERVIEW:"#compare-website-packages"}">Compare packages</a></div>
+<h1>${esc(d.heading)}</h1><p class="hero-lede">${esc(d.intro)}</p></div>
+<div class="hero-media">${packageArt(plan?.id,true)}</div><aside class="panel hero-price" aria-label="Package overview"><p class="eyebrow">${plan?"Build price":"Website packages"}</p>${packageInfo}</aside>
+<div class="hero-actions"><div class="buttonrow"><a class="button" href="${esc(whats(config,plan,!!plan?.domain))}">Request a written quote</a><a class="button alt" href="${plan?OVERVIEW:"#compare-website-packages"}">Compare packages</a></div>
 ${promo(config,active,plan?.domain)}
-</div><aside class="panel" aria-label="Package overview">
-<p class="eyebrow">${plan?"Build price":"Website packages"}</p>${packageInfo}
-</aside></div></section>
+</div></div></section>
 ${plan?about(config,plan,active):''}
 <section class="content" id="compare-website-packages"><div class="wrap"><p class="eyebrow">Package comparison</p><h2>${plan?"Compare with other packages":"Compare the five packages"}</h2>${compareCards(config,active)}</div></section>
 ${plan?'':about(config,plan,active)}

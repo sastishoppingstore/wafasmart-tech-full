@@ -3,6 +3,7 @@
 const fs=require("node:fs");
 const path=require("node:path");
 const cfg=require("./website-offer-config");
+const coverArt=require("./wafa-cover-art");
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const t=(en,ur,rtl)=>`<span data-en="${e(en)}" data-ur="${e(ur)}">${e(rtl?ur:en)}</span>`;
 const media="/assets/img/wafa-cards-202612/";
@@ -19,14 +20,36 @@ const points=[
   ["03","Put AI to work","اے آئی سے کام لیں","Automate repeat questions and route important enquiries to your team.","بار بار کے سوال خودکار کریں اور اہم پیغامات اپنی ٹیم تک پہنچائیں۔","/services/ai-voice-chat-agents-pakistan"]
 ];
 const heroMarker='<section class="wa-studio-hero"';
+
+/* Six CSS faces; the separate preview buttons remain the semantic controls. */
+function heroCube() {
+  const faces = [
+    ["front", "WAFA", "SMART TECH", '<path d="M3 6l3 12 6-9 6 9 3-12"/>'],
+    ["right", "BUILD", "WEBSITES", '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18m-11 5-2 2 2 2m4-4 2 2-2 2"/>'],
+    ["back", "SYSTEMS", "ERP / CRM", '<path d="M4 5h16v14H4zm0 5h16m-11 0v9m5-6h3m-3 3h3"/>'],
+    ["left", "AUTOMATE", "AI WORKFLOWS", '<path d="m12 2 2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6L12 2Z"/>'],
+    ["top", "WAFA", "DESIGN / BUILD", '<path d="M3 6l3 12 6-9 6 9 3-12"/>'],
+    ["bottom", "WAFA", "SMART TECH", '<path d="M3 6l3 12 6-9 6 9 3-12"/>'],
+  ];
+  return `<div class="ws-cube-field" aria-hidden="true"><div class="ws-cube">
+    ${faces.map(([side,title,label,icon])=>`<span class="ws-cube-face ws-cube-${side}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">${icon}</svg><b>${title}</b><small>${label}</small></span>`).join("")}
+  </div></div>`;
+}
+
 function hero(ur) {
   const s=(a,b)=>t(a,b,ur);
   const starter=cfg.plans.find(p=>p.id==="starter");
   const amount="PKR "+starter.price.toLocaleString("en-PK");
   const slide=(entry,i)=>{
     const [num,key,title,titleUr,head,headUr,support,supportUr]=entry;
+    const authored=typeof coverArt.visual==="function" ? coverArt.visual(key,ur) : null;
+    const art=authored&&/\.(?:jpe?g|webp|avif)(?:\?.*)?$/i.test(authored.src) ? authored : {
+      src:productArt+key+"-640.webp",
+      srcset:productArt+key+"-320.webp 320w, "+productArt+key+"-640.webp 640w",
+      width:640,height:360,alt:""
+    };
     return `<div class="ws-slide" data-ws-slide="${i}"${i?" hidden":""}>
-      <div class="ws-photo"><img src="${productArt+key}-640.webp" srcset="${productArt+key}-320.webp 320w, ${productArt+key}-640.webp 640w" sizes="(max-width:600px) 90vw, (max-width:900px) 560px, 43vw" width="640" height="360" alt="" ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async"></div>
+      <div class="ws-photo"><img src="${e(art.src)}"${art.srcset?` srcset="${e(art.srcset)}" sizes="(max-width:600px) 90vw, (max-width:900px) 560px, 43vw"`:""} width="${art.width}" height="${art.height}" alt="${e(art.alt||"")}"${art.title?` title="${e(art.title)}"`:""} ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async"></div>
       <div class="ws-slide-copy"><small>${num} / ${s(title,titleUr)}</small><strong>${s(head,headUr)}</strong><p>${s(support,supportUr)}</p></div>
     </div>`;
   };
@@ -46,8 +69,9 @@ function hero(ur) {
         </div>
       </div>
       <div class="ws-showcase">
-        <div class="ws-scene">
+        <div class="ws-scene ws-cube-scene">
           <div class="ws-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          ${heroCube()}
           <div class="ws-depth">
             <div class="ws-surface">
               <div class="ws-browser" aria-hidden="true"><span class="ws-dots"><i></i><i></i><i></i></span><span>WAFA / STUDIO CONCEPT</span><b>✳</b></div>
@@ -60,6 +84,7 @@ function hero(ur) {
         <div class="ws-switch" data-ws-switch hidden role="group" aria-label="${ur?"سروس کا پیش منظر":"Choose a service preview"}">
           ${stages.map(([n,_key,en,tr],i)=>`<button type="button" aria-pressed="${!i}" data-ws-mode="${i}"><b aria-hidden="true">${n}</b>${s(en,tr)}</button>`).join("")}
         </div>
+        <button type="button" class="ws-motion-toggle" hidden data-ws-motion aria-pressed="false">${s("Pause animation","اینیمیشن روکیں")}</button>
       </div>
     </div>
     <div class="w-wrap ws-paths" aria-label="${ur?"ہماری سروسز":"Our capabilities"}">
@@ -77,6 +102,8 @@ const motion=`<script id="wa-studio-motion">(()=>{
     new IntersectionObserver(([entry])=>{
       document.body.classList.toggle("wa-studio-in-view",entry.isIntersecting);
     },{threshold:0}).observe(root);
+  }else{
+    document.body.classList.add("wa-studio-in-view");
   }
   const set=i=>{
     if(!slides[i])return;
@@ -85,11 +112,20 @@ const motion=`<script id="wa-studio-motion">(()=>{
   };
   modes.forEach((btn,i)=>btn.addEventListener("click",()=>set(i)));
   const scene=root.querySelector(".ws-scene"), depth=scene.querySelector(".ws-depth");
-  const fine=matchMedia("(pointer:fine) and (hover:hover) and (prefers-reduced-motion:no-preference)");
+  const fine=matchMedia("(min-width:761px) and (pointer:fine) and (hover:hover) and (prefers-reduced-motion:no-preference)");
   let frame=0;
   const reset=()=>{cancelAnimationFrame(frame);depth.style.setProperty("--ws-x","0deg");depth.style.setProperty("--ws-y","0deg");};
+  const motionToggle=root.querySelector("[data-ws-motion]");
+  if(motionToggle){
+    motionToggle.hidden=false;
+    motionToggle.addEventListener("click",()=>{
+      const paused=root.classList.toggle("ws-motion-paused");
+      motionToggle.setAttribute("aria-pressed",String(paused));
+      if(paused)reset();
+    });
+  }
   scene.addEventListener("pointermove",ev=>{
-    if(!fine.matches||ev.pointerType!=="mouse")return;
+    if(!fine.matches||ev.pointerType!=="mouse"||root.classList.contains("ws-motion-paused"))return;
     const b=scene.getBoundingClientRect(), x=(ev.clientX-b.left)/b.width-.5,y=(ev.clientY-b.top)/b.height-.5;
     cancelAnimationFrame(frame);
     frame=requestAnimationFrame(()=>{depth.style.setProperty("--ws-x",(-y*9).toFixed(2)+"deg");depth.style.setProperty("--ws-y",(x*13).toFixed(2)+"deg");});
