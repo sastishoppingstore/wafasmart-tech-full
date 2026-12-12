@@ -5,6 +5,7 @@ const location=require("./wafa-location");
 const servicePages=require("./wafa-service-details");
 const clientPreview=require("./wafa-client-preview");
 const homeSections=require("./wafa-home-sections");
+const support=require("./wafa-support-copy");
 const origin="https://wafasmart.tech";
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const j=o=>JSON.stringify(o).replace(/</g,"\\u003c");
@@ -42,7 +43,8 @@ const rows=[
  ["integration","Automation & integrations","آٹومیشن اور انٹیگریشن","Connect data and tasks between tools you already use.","موجودہ ٹولز کے درمیان معلومات اور کام کو جوڑیں۔",quote,"/custom-crm-lead-automation-software.html"],
  ["seo","SEO services","ایس ای او سروسز","Improve site structure and search visibility; track qualified enquiries.","سائٹ کی ساخت اور تلاش میں رسائی بہتر کریں اور اصل انکوائریز دیکھیں۔",quote,"/seo-services-agency-pakistan-top-ranking.html"],
  ["mobile","Mobile app development","موبائل ایپ ڈیولپمنٹ","Plan Android and iOS features, testing and delivery scope.","اینڈرائیڈ اور iOS کے فیچرز، ٹیسٹنگ اور ڈیلیوری طے کریں۔",quote,"/mobile-app-development-lahore.html"],
- ["recovery","Hacked website recovery","ہیک شدہ ویب سائٹ کی بحالی","Restore your authorised website and verify that core pages work again.","اپنی ویب سائٹ کی بحالی اور بنیادی صفحات کی جانچ۔",l("PKR 7,000 · standard recovery","PKR 7,000، معیاری بحالی"),"/hacked-website-recovery.html"]
+ ["recovery-v2","Hacked website recovery","ہیک شدہ ویب سائٹ کی بحالی","Restore your authorised website and verify that core pages work again.","اپنی ویب سائٹ کی بحالی اور بنیادی صفحات کی جانچ۔",l("PKR 7,000 · standard recovery","PKR 7,000، معیاری بحالی"),"/hacked-website-recovery.html"],
+ ...Object.entries(support).map(([key,v])=>[key,...v.title,...v.brief,quote,v.path])
 ];
 const clients=[
  ["al-syed","Al-Syed International Travels","Al-Syed International Travels","Travel agency","ٹریول ایجنسی","https://alsyedtravels.pk/","travel"],
@@ -79,7 +81,9 @@ function card(title,desc,source,alt,actions,ur,rate,mark){
 function serviceCard(row,ur){
  const [key,en,u,desc,du,rate,url]=row;
  const label=choose(l(`WAFA Smart Tech ${en} interface concept`,`وفا سمارٹ ٹیک کا ${u} انٹرفیس نمونہ`),ur);
- return card(l(en,u),l(desc,du),art.cover(key),label,button(url,detail,ur).replace('class="wc-btn"','class="wc-btn wc-full-card-link"')+button(quoteURL(`Assalam o Alaikum WAFA Smart Tech! Please send a written quote for ${en}.`),l("WhatsApp quote","واٹس ایپ کوٹ"),ur,true,true),ur,rate);
+ const detailURL=ur&&support[key] ? "/ur"+url : url;
+ const draft=support[key] ? choose(support[key].ask,ur) : `Please send a written quote for ${en}.`;
+ return card(l(en,u),l(desc,du),art.cover(key),label,button(detailURL,detail,ur).replace('class="wc-btn"','class="wc-btn wc-full-card-link"')+button(quoteURL(`Assalam o Alaikum WAFA Smart Tech! ${draft}`),l("WhatsApp quote","واٹس ایپ کوٹ"),ur,true,true),ur,rate);
 }
 function feature(key,caption,ur){return `<figure class="wc-feature">${image(art.cover(key),choose(caption,ur))}<figcaption>${tr(caption,ur)}</figcaption></figure>`;}
 function split(a,b){return `<div class="wc-split"><div>${a}</div>${b}</div>`;}
