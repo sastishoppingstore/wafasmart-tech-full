@@ -2,6 +2,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const art=require("./wafa-cover-art"),cfg=require("./website-offer-config");
 const origin="https://wafasmart.tech";
+const support=require("./wafa-support-copy");
 const starter=cfg.plans.find(p=>p.id==="starter");
 const rate="PKR "+starter.price.toLocaleString("en-PK");
 const industries={
@@ -98,6 +99,35 @@ function updateExisting(dist, [key,englishName,urduName,englishBrief,urduBrief,,
   .replace(/<\/head>/i,x=>cssTag+tags+( /<meta\b[^>]*name="description"/i.test(h)?"":`<meta name="description" content="${e(brief)}">`)+x);
  fs.writeFileSync(file,h);
 }
+function supportHtml(key, service, css, ur){
+ const loc=ur?1:0, t=pair=>pair[loc], lang=ur?"ur-PK":"en-PK", prefix=ur?"/ur":"";
+ const url=origin+prefix+service.path, en=origin+service.path, pk=origin+"/ur"+service.path;
+ const a=art.visual(key,ur), social=origin+a.src, title=t(service.title)+" | WAFA Smart Tech", desc=t(service.brief);
+ const wa="https://wa.me/"+cfg.phone+"?text="+encodeURIComponent(t(["Assalam o Alaikum WAFA Smart Tech! ","السلام علیکم وفا سمارٹ ٹیک! "])+t(service.ask));
+ const ld={"@context":"https://schema.org","@type":"Service",name:t(service.title),description:desc,url,provider:{"@type":"Organization",name:"WAFA Smart Tech",url:origin},image:imageData(key,a.alt,a.description,ur)};
+ const recovery=key==="web-security"?button("/hacked-website-recovery.html",t(["Hacked Website Recovery","ہیک شدہ ویب سائٹ کی بحالی"]),"wc-btn-plain"):"";
+ return `<!doctype html>
+<html lang="${lang}" dir="${ur?"rtl":"ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${e(title)}</title><meta name="description" content="${e(desc)}"><meta name="robots" content="index, follow"><link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="en-PK" href="${en}"><link rel="alternate" hreflang="ur-PK" href="${pk}"><link rel="alternate" hreflang="x-default" href="${en}">
+<link rel="icon" href="/assets/img/logo-mark.webp">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WAFA Smart Tech"><meta property="og:url" content="${url}">
+<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:image" content="${social}"><meta property="og:image:alt" content="${e(a.alt)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(title)}"><meta name="twitter:description" content="${e(desc)}"><meta name="twitter:image" content="${social}"><meta name="twitter:image:alt" content="${e(a.alt)}">
+<script type="application/ld+json">${json(ld)}</script><style>${css}\n${extraCss}</style></head>
+<body class="w-body wa-clarity wa-detail"><header class="w-header"><nav><a href="${prefix}/">WAFA Smart Tech</a> · <a href="${prefix}/services.html">${t(["Services","سروسز"])}</a></nav></header>
+<main id="main"><section class="wc-zone"><div class="w-wrap"><div class="wc-split"><div>
+<p class="wc-kicker">WAFA SMART TECH / SERVICES</p><h1>${e(t(service.title))}</h1><p>${e(desc)}</p>
+<p><strong>${t(["Written quote after scope review","کام کی تفصیل دیکھنے کے بعد تحریری کوٹ"])}</strong></p>
+<div class="wc-art-links">${button(wa,t(["Get a WhatsApp quote","واٹس ایپ پر کوٹ لیں"]))}${button(ur?service.path:"/ur"+service.path,ur?"English":"اردو","wc-btn-plain")}</div>
+</div>${picture(key,a.alt,a.description,ur,true)}</div></div></section>
+<section class="wc-zone"><div class="w-wrap"><h2>${t(["What you can include","سروس میں کیا شامل ہو سکتا ہے؟"])}</h2><ul>${service.scope.map(line=>`<li>${e(t(line))}</li>`).join("")}</ul></div></section>
+<section class="wc-zone"><div class="w-wrap"><h2>${t(["What to share for a quote","کوٹ کے لیے کیا بتائیں؟"])}</h2><p>${e(t(service.note))}</p>
+<details><summary>${e(t(service.qa[0]))}</summary><p>${e(t(service.qa[1]))}</p></details><p>${recovery}</p>
+<div class="wc-art-links">${button(wa,t(["Open WhatsApp quote draft","واٹس ایپ کوٹ کا ڈرافٹ کھولیں"]))}${button(prefix+"/services.html",t(["All services","تمام سروسز"]),"wc-btn-plain")}</div>
+</div></section></main>
+<footer><div class="w-wrap"><a href="${prefix}/contact.html">${t(["Contact WAFA Smart Tech","وفا سمارٹ ٹیک سے رابطہ"])}</a> · <a href="${prefix}/services.html">${t(["Services","سروسز"])}</a></div></footer></body></html>`;
+}
 function prepare(dist,rows,css){
  const copy=require("./wafa-industry-copy");
  const sitemap=path.join(dist,"sitemap.xml");
@@ -108,6 +138,11 @@ function prepare(dist,rows,css){
   fs.writeFileSync(path.join(dist,dest),starterHtml(key,copy[key],css));
   if(!xml.includes(`<loc>${url}</loc>`))missing+=`  <url><loc>${url}</loc></url>\n`;
  }
+ for(const [key, service] of Object.entries(support))for(const ur of [false,true]){
+  const dest=(ur?"/ur":"")+service.path, url=origin+dest;
+  fs.writeFileSync(path.join(dist,dest),supportHtml(key,service,css,ur));
+  if(!xml.includes(`<loc>${url}</loc>`))missing+=`  <url><loc>${url}</loc></url>\n`;
+ }
  if(missing)fs.writeFileSync(sitemap,xml.replace("</urlset>",missing+"</urlset>"));
  const starterFile=lookup(dist,starter.path);
  let starterHTML=fs.readFileSync(starterFile,"utf8");
@@ -116,6 +151,6 @@ function prepare(dist,rows,css){
    .replace("</head>",`<style>${css}\n${extraCss}</style></head>`);
   fs.writeFileSync(starterFile,starterHTML);
  }
- for(const row of rows)for(const ur of [false,true])updateExisting(dist,row,css,ur);
+ for(const row of rows)if(!support[row[0]])for(const ur of [false,true])updateExisting(dist,row,css,ur);
 }
 module.exports={starterPath,prepare,industries};

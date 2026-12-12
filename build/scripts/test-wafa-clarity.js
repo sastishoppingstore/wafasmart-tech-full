@@ -69,7 +69,7 @@ for(const row of rows){
  assert(/<meta name="description" content="[^"]+"/.test(h),url);
  assert(/og:image:alt" content="[^"]+"/.test(h),url);
  assert(h.includes(require("./wafa-cover-art").cover(row[0])),url);
- if(!url.startsWith("/12000-pkr-")) assert(h.includes('id="wc-product-image"'),url);
+ if(!url.startsWith("/12000-pkr-")&&!require("./wafa-support-copy")[row[0]]) assert(h.includes('id="wc-product-image"'),url);
 }
 for(const key of Object.keys(industries)){
  const url=starterPath(key),h=read(url);
