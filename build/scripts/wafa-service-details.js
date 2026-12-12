@@ -19,8 +19,11 @@ const json=o=>JSON.stringify(o).replace(/</g,"\\u003c");
 const lookup=(dist,url)=>[url,url+"/index.html"].map(x=>path.join(dist,x)).find(f=>fs.statSync(f,{throwIfNoEntry:false})?.isFile());
 const quote=(name)=>"https://wa.me/"+cfg.phone+"?text="+encodeURIComponent("Assalam o Alaikum WAFA Smart Tech! Please confirm the written scope for "+name+".");
 const button=(url,txt,extra="")=>`<a class="wc-btn ${extra}" href="${e(url)}">${e(txt)} <span aria-hidden="true">↗</span></a>`;
-const picture=(key,alt,desc)=>`<figure class="wc-feature"><img src="${art.cover(key)}" alt="${e(alt)}" title="${e(alt)}" width="640" height="360" decoding="async"><figcaption>${e(desc)}</figcaption></figure>`;
-const imageData=(key,title,desc)=>({"@type":"ImageObject",contentUrl:origin+art.cover(key),name:title,description:desc});
+const picture=(key,alt,desc,ur=false,priority=false)=>{
+ const a=art.visual(key,ur);
+ return `<figure class="wc-feature"><img src="${e(a.src)}"${a.srcset?` srcset="${e(a.srcset)}" sizes="(min-width:880px) 50vw, calc(100vw - 40px)" data-wafa-editorial`:""} alt="${e(a.editorial?a.alt:alt)}" title="${e(a.title)}" width="${a.width}" height="${a.height}" ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async"><figcaption>${e(a.editorial?a.description:desc)}</figcaption></figure>`;
+};
+const imageData=(key,title,desc,ur=false)=>{const a=art.visual(key,ur);return {"@type":"ImageObject",contentUrl:origin+a.src,name:a.editorial?a.alt:title,description:a.editorial?a.description:desc,width:a.width,height:a.height};};
 const extraCss=`
 body.wa-detail{margin:0;font:16px/1.65 system-ui,sans-serif;color:#eaf5f9;background:#080f18}
 .wa-detail .w-wrap{width:min(1180px,calc(100% - 40px));margin:auto}
@@ -46,7 +49,7 @@ function starterList(exclude){
 function starterHtml(key,data,css){
  const [,artKey,label]=industries[key];
  const url=origin+starterPath(key),title=`${label} website in Pakistan: ${rate} | WAFA Smart Tech`;
- const desc=data.meta,alt=`WAFA Smart Tech ${label.toLowerCase()} website design concept`;
+ const desc=data.meta,alt=art.visual(artKey).alt;
  const coverDesc=`Original WAFA Smart Tech interface concept for a ${label.toLowerCase()} website, showing the visitor's route from information to an enquiry.`;
  const offer={"@type":"Offer",price:starter.price,priceCurrency:"PKR",url,
   priceSpecification:{"@type":"PriceSpecification",price:starter.price,priceCurrency:"PKR"},
@@ -68,24 +71,26 @@ function starterHtml(key,data,css){
   <p class="wc-kicker">STARTER WEBSITE / PAKISTAN</p><h1>${e(data.title)}</h1><p>${e(data.intro)}</p>
   <h2>${rate}</h2><p>Informational website. Domain registration is not included. ${terms()} Page count and content responsibilities are confirmed in writing.</p>
   <div class="wc-art-links">${button(quote(data.title+" at "+rate),"Get a written quote")}${button(starter.path,"See Starter Website terms","wc-btn-plain")}</div>
-</div>${picture(artKey,alt,coverDesc)}</div></div></section>
+</div>${picture(artKey,alt,coverDesc,false,true)}</div></div></section>
 ${sections}
 <section class="wc-zone"><div class="w-wrap"><h2>Frequently asked questions</h2>${faqs}</div></section>
 <section class="wc-zone"><div class="w-wrap"><h2>Explore other Starter websites</h2>${starterList(key)}<p>${button(cfg.hub,"Compare all five packages")}</p></div></section></main>
 <footer><div class="w-wrap"><a href="/contact.html">Contact WAFA Smart Tech</a> · <a href="/services.html">Services</a> · <a href="/terms.html">Terms</a></div></footer></body></html>`;
 }
-function updateExisting(dist, [key,name,,brief,,,url], css){
+function updateExisting(dist, [key,englishName,urduName,englishBrief,urduBrief,,url], css, ur=false){
+ const name=ur?urduName:englishName, brief=ur?urduBrief:englishBrief;
  if(Object.keys(industries).some(k=>url===starterPath(k)))return;
- const file=lookup(dist,url);
- if(!file)throw Error("Missing service detail "+url);
+ const localizedUrl=ur ? "/ur"+url : url;
+ const file=lookup(dist,localizedUrl);
+ if(!file){if(ur)return;throw Error("Missing service detail "+url);}
  let h=fs.readFileSync(file,"utf8");
  if(h.includes('id="wafa-vertical-concept"'))return;
- const alt=`WAFA Smart Tech ${name.toLowerCase()} interface concept`, desc=brief+" Original WAFA Smart Tech concept illustration.";
- const concept=`<section id="wafa-vertical-concept" class="wc-vertical wc-detail-intro"><div class="wc-split"><div><p class="wc-kicker">WAFA / SERVICE STUDIO</p><h2>See the ${e(name.toLowerCase())} concept</h2><p>${e(brief)}</p><div class="wc-art-links">${button(cfg.hub,"Compare website packages","wc-btn-plain")}${button(quote(name),"Ask about this service")}</div></div>${picture(key,alt,desc)}</div></section>`;
+ const a=art.visual(key,ur),alt=a.alt,desc=a.description;
+ const concept=`<section id="wafa-vertical-concept" class="wc-vertical wc-detail-intro"><div class="wc-split"><div><p class="wc-kicker">WAFA / SERVICE STUDIO</p><h2>${e(ur?name+" کا ڈیزائن نمونہ":"See the "+name.toLowerCase()+" concept")}</h2><p>${e(brief)}</p><div class="wc-art-links">${button(cfg.hub,ur?"ویب سائٹ پیکیجز کا موازنہ":"Compare website packages","wc-btn-plain")}${button(quote(name),ur?"اس سروس کے بارے میں پوچھیں":"Ask about this service")}</div></div>${picture(key,alt,desc,ur)}</div></section>`;
  const main=/<main\b[^>]*>/i;
  if(!main.test(h))throw Error("Missing detail main "+url);
  // Keep existing titles, canonical and pricing markup; set unique cover/social metadata.
- const tags=`<meta property="og:image" content="${origin+art.cover(key)}"><meta property="og:image:alt" content="${e(alt)}"><meta name="twitter:image" content="${origin+art.cover(key)}"><meta name="twitter:image:alt" content="${e(alt)}"><script id="wc-product-image" type="application/ld+json">${json({"@context":"https://schema.org",...imageData(key,alt,desc)})}</script>`;
+ const tags=`<meta property="og:image" content="${origin+art.cover(key)}"><meta property="og:image:alt" content="${e(alt)}"><meta name="twitter:image" content="${origin+art.cover(key)}"><meta name="twitter:image:alt" content="${e(alt)}"><script id="wc-product-image" type="application/ld+json">${json({"@context":"https://schema.org",...imageData(key,alt,desc,ur)})}</script>`;
  const cssTag=h.includes('id="wa-clarity-style"')?"":`<style id="wa-clarity-style">${css}\n.wc-detail-intro{--wc-mint:#acf2df;--wc-ink:#eaf5f9;--wc-muted:#aec0cf;--wc-line:#436171;padding:clamp(28px,6vw,74px) 0}</style>`;
  const afterHero=/(<main\b[^>]*>(?:(?!<\/main>)[\s\S])*?<\/section>)/i;
  h=h.replace(afterHero.test(h)?afterHero:main,x=>x+concept)
@@ -111,6 +116,6 @@ function prepare(dist,rows,css){
    .replace("</head>",`<style>${css}\n${extraCss}</style></head>`);
   fs.writeFileSync(starterFile,starterHTML);
  }
- for(const row of rows)updateExisting(dist,row,css);
+ for(const row of rows)for(const ur of [false,true])updateExisting(dist,row,css,ur);
 }
 module.exports={starterPath,prepare,industries};
