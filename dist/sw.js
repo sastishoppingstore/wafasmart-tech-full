@@ -6,6 +6,7 @@ self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.
 self.addEventListener("fetch",e=>{
   const u=new URL(e.request.url);
   if(u.origin!==location.origin||e.request.method!=="GET")return;
+  if(/^\/wifi(?:\.html|\/)?$/.test(u.pathname))return;
   if(e.request.mode==="navigate"){
     e.respondWith(fetch(e.request).then(n=>{if(n.ok)caches.open(C).then(c=>c.put(e.request,n.clone()));return n;}).catch(()=>caches.match(e.request).then(r=>r||caches.match("/offline.html"))));
     return;

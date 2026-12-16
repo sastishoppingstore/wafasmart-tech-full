@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, noarchive">
+<title>Guest Wi-Fi | WAFA Smart Tech</title>
+<style>
+:root{color-scheme:dark;--ink:#f0f7ff;--muted:#b5c7da;--mint:#89f5dc;--border:#30556a;--card:#102239}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 82% 9%,#153d4e 0,transparent 43%),radial-gradient(ellipse at 9% 83%,#39305b 0,transparent 45%),#090f1d;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{width:min(59rem,100% - 2rem);padding:2.2rem 0}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 1.75rem;flex-wrap:wrap}a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}.brand{letter-spacing:.15em;font-weight:850;color:var(--ink)}
+.card{padding:clamp(1.2rem,4vw,3.3rem);display:grid;grid-template-columns:1.1fr minmax(0,.9fr);gap:clamp(1.3rem,4vw,3.2rem);align-items:center;border:1px solid #41677b;border-radius:2rem;background:linear-gradient(151deg,#18324a,#101c31 56%,#171b33);box-shadow:inset 0 1px 0 #ffffff25,0 .65rem 0 #060a13,0 .74rem 0 #3b4f65,0 2.1rem 4.3rem #0008}
+.badge{display:inline-flex;gap:.6rem;align-items:center;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--mint);padding:.35rem .75rem;border:1px solid #518c88;border-radius:30px;background:#102d38}.badge span{display:block;background:var(--mint);border-radius:100%;width:.5rem;height:.5rem;box-shadow:0 0 1rem var(--mint)}
+h1{font-size:clamp(2rem,6vw,3.65rem);line-height:1.05;margin:.7rem 0 .4rem;letter-spacing:-.055em}.intro,.scan p,.urdu{color:var(--muted)}.intro{margin:.5rem 0 1.3rem}.credential{background:#081321aa;border:1px solid var(--border);border-radius:1rem;padding:.8rem 1rem;margin:.7rem 0;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}.credential small{display:block;color:var(--muted);font-size:.85rem}.credential code{font-size:clamp(.92rem,3vw,1.12rem);color:var(--ink);overflow-wrap:anywhere}.copy{font:inherit;font-weight:750;border:0;border-radius:.6rem;padding:.45rem .8rem;background:#91f3dd;color:#071b21;cursor:pointer}.copy:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.scan{align-self:center;text-align:center;margin:0}.qr{width:min(17rem,100%);aspect-ratio:1;margin:auto;display:grid;place-content:center;background:#fff;border-radius:1.6rem;box-shadow:0 0 0 .55rem #34607833,0 1.2rem 2.7rem #0007;overflow:hidden}.qr img{width:100%;height:auto;display:block}.scan figcaption{margin-top:1.1rem;font-weight:800}.scan p{margin:.15rem 0}.status{min-height:1.65em;margin:.2rem 0;color:var(--mint);font-size:.86rem}.urdu{margin-top:1.6rem;text-align:center;font-size:.98rem}.privacy-note{margin-top:1.4rem;text-align:center;color:var(--muted);font-size:.88rem}
+@media(max-width:660px){main{padding:1.35rem 0}.card{grid-template-columns:1fr;border-radius:1.4rem}.qr{width:min(14rem,100%)}}
+</style>
+</head><body>
+<main>
+<header><a class="brand" href="/">WAFA SMART TECH</a><a href="/">← Back to website</a></header>
+<section class="card" aria-labelledby="wifi-title">
+<div><span class="badge"><span aria-hidden="true"></span> Studio guest network</span><h1 id="wifi-title">Guest Wi‑Fi</h1><p class="intro">Welcome to WAFA Studio. Scan the code or connect manually.</p>
+<div class="credential"><div><small>Wi‑Fi name · وائی فائی کا نام</small><code id="network" dir="ltr">Wafa_tech_studio1</code></div></div>
+<div class="credential"><div><small>Password · پاس ورڈ</small><code id="password" dir="ltr">__GUEST_PASSWORD__</code></div><button class="copy" type="button" hidden>Copy</button></div><p class="status" aria-live="polite" id="copy-status"></p>
+</div>
+<figure class="scan"><div class="qr"><img alt="QR code to join the WAFA Studio guest Wi-Fi" width="246" height="246" src="__GUEST_QR_DATA__"></div><figcaption>Scan to connect</figcaption><p>Point your phone’s camera at this code on another screen, then tap Join.</p></figure>
+</section>
+<p class="urdu" lang="ur" dir="rtl">کیمرے سے کوڈ اسکین کریں، یا اسی فون پر پاس ورڈ کاپی کر کے وائی فائی کی ترتیبات میں درج کریں۔</p>
+<p class="privacy-note">Wi‑Fi is available within range of the studio.</p>
+</main>
+<script>
+const btn=document.querySelector('.copy'), field=document.getElementById('password'), statusEl=document.getElementById('copy-status');
+if(btn && navigator.clipboard){btn.hidden=false;btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(field.textContent);statusEl.textContent='Password copied.';}catch{statusEl.textContent='Select and copy the password manually.';}});}
+</script>
+</body></html>

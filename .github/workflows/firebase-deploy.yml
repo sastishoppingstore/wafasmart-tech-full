@@ -20,6 +20,13 @@ jobs:
       - name: Install Firebase CLI
         run: npm install -g firebase-tools
 
+      - name: Render guest Wi-Fi for Hosting
+        env:
+          WAFA_GUEST_WIFI_PASSWORD: ${{ secrets.WAFA_GUEST_WIFI_PASSWORD }}
+        run: |
+          npm install --prefix "$RUNNER_TEMP/wafa-wifi" --ignore-scripts --no-save --no-audit --no-fund qrcode@1.5.4
+          NODE_PATH="$RUNNER_TEMP/wafa-wifi/node_modules" node build/scripts/prepare-guest-wifi.cjs
+
       - name: Deploy dist/ to Firebase Hosting
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
