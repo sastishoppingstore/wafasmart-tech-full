@@ -1,0 +1,119 @@
+{
+  "cards": [
+    {
+      "title": "AI Agent / Voice",
+      "url": "/pricing-details/ai-agent-voice.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "Android App",
+      "url": "/pricing-details/android-app.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "Windows App",
+      "url": "/pricing-details/windows-app.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "iOS App",
+      "url": "/pricing-details/ios-app.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "School Management System",
+      "url": "/pricing-details/school-management-system.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "Travel Booking Portal",
+      "url": "/pricing-details/travel-booking-portal.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "Full ERP System",
+      "url": "/pricing-details/full-erp-system.html",
+      "kind": "w-case",
+      "tag": "h2"
+    },
+    {
+      "title": "Logo + brand kit (3 concepts, source files)",
+      "url": "/pricing-details/logo-brand-kit.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Extra language (Urdu RTL / Arabic / English)",
+      "url": "/pricing-details/extra-website-language.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "E-commerce cart + COD flow (on a site)",
+      "url": "/pricing-details/ecommerce-cart-cod.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Payment integration (JazzCash / EasyPaisa / bank)",
+      "url": "/pricing-details/payment-integration.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Google Business Profile + map optimization",
+      "url": "/pricing-details/google-business-profile.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Speed + SEO audit with fixes",
+      "url": "/pricing-details/site-speed-seo-audit.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Push notifications (Android / iOS)",
+      "url": "/pricing-details/mobile-push-notifications.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Extra domain (another .com / .pk, 1 year)",
+      "url": "/pricing-details/extra-domain.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Monthly care plan (updates, backups, reports)",
+      "url": "/pricing-details/monthly-website-care.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "SEO package — audit, content, technical + monthly reporting",
+      "url": "/pricing-details/seo-growth-package.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Hacked website recovery — any platform, any cause",
+      "url": "/pricing-details/website-recovery.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    },
+    {
+      "title": "Website & software security retainer — scanning, patches, firewall, backups",
+      "url": "/pricing-details/website-software-security.html",
+      "kind": "w-feat",
+      "tag": "h3"
+    }
+  ],
+  "css": "<style id=\"wa-pricing-card-click\">\n#main .wa-pricing-hit{position:relative;isolation:isolate;transform:none;transform-style:flat;transition-property:border-color,background,box-shadow,color}\n.js #main .wa-pricing-hit.w-reveal{opacity:1;transform:none}\n#main .wa-pricing-hit:hover,#main .wa-pricing-hit:focus-within{transform:none;border-color:#dcb864}\n#main .wa-pricing-hit .wc-package-art,#main .wa-pricing-hit .w-btn:hover,#main .wa-pricing-hit .w-btn:focus-visible{transform:none}\n#main .wa-pricing-hit .wa-pack-links,#main .wa-pricing-hit .w-case-body{position:static}\n#main .wa-pricing-hit .wa-primary{position:static}\n#main .wa-pricing-hit .wa-primary::after{content:\"\";position:absolute;inset:0;z-index:1;border-radius:inherit;cursor:pointer}\n#main .wa-pricing-hit .wa-primary:focus-visible::after{outline:2px solid #ffe099;outline-offset:2px}\n#main .wa-pricing-hit a:not(.wa-primary),#main .wa-pricing-hit button{position:relative;z-index:2}\n#main .wa-pricing-hit h2 a,#main .wa-pricing-hit h3 a{color:inherit;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#dcb864}\n#main .wc-card:has(:is(.wc-full-card-link,.wc-single-card-link)){position:relative;isolation:isolate;transform:none;transform-style:flat;translate:none;transition-property:border-color,box-shadow}\n#main :is(.wc-full-card-link,.wc-single-card-link)::after{content:none}\n#main .wc-card-hit-overlay{display:block;position:absolute;inset:0;z-index:1;border-radius:inherit;cursor:pointer}\n#main .wc-card:has(.wc-card-hit-overlay) .wc-btn{position:relative;z-index:2}\n#main .wc-card:has(:is(.wc-full-card-link,.wc-single-card-link)) :is(.wc-btn-plain,.wc-client-details){position:relative;z-index:2}\n#main .wc-card:has(:is(.wc-full-card-link,.wc-single-card-link):focus-visible){outline:2px solid #acf2df;outline-offset:3px}\n</style>"
+}
