@@ -129,7 +129,7 @@ for (const a of ["assets/js/main.js", "assets/js/i18n.js", "assets/js/admin.js",
   const llmsFull = fs.readFileSync(path.join(DIST, "llms-full.txt"), "utf8");
   for (const [name, txt, needs] of [
     ["llms.txt", llms, ["PKR 14,000", "PKR 20,000", "PKR 25,000", "llms-full.txt", "0324 6627054", "wafasmart.tech/sitemap.xml"]],
-    ["llms-full.txt", llmsFull, ["PKR 14,000", "PKR 30,000", "PKR 35,000", "PKR 7,000", "PKR 5,000", "50% advance", "source-code"]]
+    ["llms-full.txt", llmsFull, ["PKR 12,000", "PKR 14,000", "PKR 20,000", "PKR 25,000", "50% advance", "terms.html", "https://fileen.store/", "https://masarumrahtaxi.com/"]]
   ]) {
     for (const n of needs) if (!txt.includes(n)) problems.push(`${name}: missing fact "${n}"`);
   }
