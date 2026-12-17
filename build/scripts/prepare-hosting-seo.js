@@ -80,6 +80,7 @@ function main() {
   require("./prepare-unified-wafa-header")(dist);
   require("./prepare-pricing-card-links")(dist);
   require("./prepare-verified-wa-summary")(dist);
+  require("./prepare-app-enquiries")(dist);
   syncSitemap();
   console.log(`Hosting SEO: corrected invalid Urdu alternates in ${fixed} files and checked the Pakistan packages page`);
 }
