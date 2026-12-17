@@ -6,14 +6,14 @@ const covers = require("./wafa-photo-catalog");
 
 const SITE = "https://wafasmart.tech";
 const OVERVIEW = "/affordable-web-development-packages-pakistan.html";
-const neutralSummaries = {starter:"A website for a business with a small set of services.",business:"Up to 25 website pages with basic SEO.",growth:"Up to 40 website pages for a wider service or product range.",management:"A website with a management system for the agreed workflow.",windows:"A website and management system with a Windows desktop app."};
+const neutralSummaries = {starter:"A 5–10 page website for a business with a small set of services.",business:"Up to 25 website pages with basic SEO.",growth:"Up to 40 website pages for a wider service or product range.",management:"A 30–40 page website and a management system (ERP) for one business.",windows:"A website and management system with a Windows desktop app."};
 const DETAILS = {
   starter: {
     label: "Starter website",
     title: "PKR 12,000 Starter Website in Pakistan | Wafa Smart Tech",
     heading: "Start with a website and hosting",
-    desc: "A PKR 12,000 starter website for Pakistani businesses. Hosting is included for the first year during the offer. Domain registration is separate.",
-    intro: "Your business needs a home online, not a complicated system. Start here if you already own a domain or prefer to arrange one separately.",
+    desc: "A PKR 12,000 starter website with 5–10 pages for Pakistani businesses. First-year hosting is included during the offer; domain registration is separate.",
+    intro: "Start with 5–10 pages for your services, business details and customer enquiries. Bring a domain you own or arrange one separately.",
     sections: [
       ["A good fit for", "Service providers and small teams that need a place to explain what they do and how customers can reach them."],
       ["Decide what goes on the site", "Send your business name, services, contact details and any approved photos. We'll agree the page list in your written quote."],
@@ -25,7 +25,7 @@ const DETAILS = {
     title: "PKR 14,000 Website in Pakistan: Up to 25 Pages | Wafa Smart Tech",
     heading: "25-page business website with basic SEO",
     desc: "Buy a business website with up to 25 pages and basic SEO for PKR 14,000. First-year hosting and an eligible domain are included in the current offer.",
-    intro: "Give your important services their own pages without paying for a management system you don't need. Add a domain so customers can find you at your own address.",
+    intro: "Give important services their own pages. For this package, the included first-year domain must be an available .store, .online, .shop or .pro costing up to PKR 1,000. Confirm availability in your written quote.",
     sections: [
       ["Give each offer its own page", "Use the extra space for individual services, product categories, project examples and answers to common questions, alongside home and contact."],
       ["Basic SEO on the site", "Give key pages descriptive titles, summaries and headings, with links between related pages. Search rankings are not guaranteed."],
@@ -48,8 +48,8 @@ const DETAILS = {
     label: "Website + management",
     title: "PKR 20,000 Website + Management System in Pakistan | Wafa Smart Tech",
     heading: "A website for customers and a system for your team",
-    desc: "A website and a scoped management system for PKR 20,000. Choose the workflow your team needs; the current offer includes first-year hosting and an eligible domain.",
-    intro: "Give customers a place to learn about your business, while your staff use a separate management system for the agreed day-to-day workflow.",
+    desc: "A 30–40 page website and a management system (ERP) for one business at PKR 20,000. Confirm the workflow in writing.",
+    intro: "Give your customers a 30–40 page website and your staff a separate management system (ERP) for the agreed day-to-day workflow of one business.",
     sections: [
       ["Start with one clear workflow", "Tell us which work you need to manage: for example, appointment follow-ups for a clinic, stock and orders for a shop, or records and fees for a school."],
       ["Agree who does what", "Before the build, list who will use the system, which information they need, and which screens or reports matter. Management features are agreed for your business; this is not every system bundled together."],
