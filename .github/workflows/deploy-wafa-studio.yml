@@ -1,0 +1,91 @@
+name: Deploy WAFA studio on verified SEO output
+on:
+  push:
+    branches: [preview/wafa-studio-panels-20261219]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact approved revision and generate existing site
+        env:
+          WAFA_GUEST_WIFI_PASSWORD: ${{ secrets.WAFA_GUEST_WIFI_PASSWORD }}
+        run: |
+          set -euo pipefail
+          base=0d98805fce7cf5a05d8c96b3488253fedd796886
+          test "$(git rev-parse HEAD^)" = "1861af65960745575d554f3df5acd6a750b3793c"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          test -n "$WAFA_GUEST_WIFI_PASSWORD"
+          npm install --prefix "$RUNNER_TEMP/wafa-wifi" --ignore-scripts --no-save --no-audit --no-fund qrcode@1.5.4
+          NODE_PATH="$RUNNER_TEMP/wafa-wifi/node_modules" node build/scripts/prepare-guest-wifi.cjs
+          node build/scripts/prepare-hosting-seo.js
+      - name: Apply verified patch and check every changed file
+        run: |
+          set -euo pipefail
+          cat release-wafa/approved-*.part > "$RUNNER_TEMP/approved.zip"
+          echo "931c9f1f707c4de67b0b1931c3c9ad5494f6852018a0256acece3150c8f81ba5  $RUNNER_TEMP/approved.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/approved.zip" -d "$RUNNER_TEMP/wafa-approved"
+          # The SEO release is already live. Validate the approved overlay locally first.
+          git diff --exit-code -- firebase.json .firebaserc
+          git apply --check "$RUNNER_TEMP/wafa-approved/WAFA-SEO-GEO-verified.patch"
+          git apply "$RUNNER_TEMP/wafa-approved/WAFA-SEO-GEO-verified.patch"
+          python3 release-wafa/verify.py "$RUNNER_TEMP/wafa-approved" after
+          python3 - <<'PYTHON'
+          import hashlib, pathlib, urllib.request
+          for url in ['index.html','ur/index.html','pricing.html','contact.html','about.html']:
+              route = {'index.html':'','ur/index.html':'ur'}.get(url,url)
+              req=urllib.request.Request('https://wafasmart.tech/'+route,headers={'Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=30) as res:
+                  assert res.read()==pathlib.Path('dist',url).read_bytes(), 'Live baseline changed '+url
+          PYTHON
+          cp -a dist studio-output
+          python3 release-wafa/studio/apply.py dist studio-output "$RUNNER_TEMP/wafa-approved/change-manifest.csv"
+          (cd studio-output && sha256sum -c ../release-wafa/studio.sha256)
+          mv dist "$RUNNER_TEMP/previous-dist"
+          mv studio-output dist
+          node -e 'const fs=require("fs"),cfg=require("./firebase.json"); if(Object.keys(cfg).some(k=>k!=="hosting")||Array.isArray(cfg.hosting)||cfg.hosting.public!=="dist")throw Error("unexpected hosting config"); delete cfg.hosting.predeploy; cfg.hosting.site="wafasmart-tech"; fs.writeFileSync("firebase-reviewed.json", JSON.stringify(cfg));'
+      - name: Deploy only to wafasmart-tech Hosting
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = wafasmart-tech
+          test -n "$FIREBASE_TOKEN"
+          npx --yes firebase-tools@16.0.1 deploy --only hosting --project wafasmart-tech --config firebase-reviewed.json --non-interactive
+      - name: Verify public WAFA pages and assets after deployment
+        run: |
+          python3 - <<'PYTHON'
+          import concurrent.futures, hashlib, pathlib, time, urllib.request, os
+          def verify(line):
+              digest, file = line.split(maxsplit=1)
+              path = '' if file == 'index.html' else file.removesuffix('/index.html')
+              for delay in [0, 4, 12]:
+                  time.sleep(delay)
+                  try:
+                      url = 'https://wafasmart.tech/' + path + '?release=' + os.environ['GITHUB_SHA'][:10] + str(delay)
+                      with urllib.request.urlopen(url,timeout=18) as response:
+                          if hashlib.sha256(response.read()).hexdigest() == digest:
+                              print('Verified',file)
+                              return True
+                  except OSError:
+                      pass
+              print('Unverified',file)
+              return False
+          rows=pathlib.Path('release-wafa/studio.sha256').read_text().splitlines()
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              results=list(pool.map(verify,rows))
+          assert len(results)==47 and all(results)
+          PYTHON
