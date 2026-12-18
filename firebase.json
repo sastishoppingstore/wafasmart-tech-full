@@ -131,6 +131,9 @@
       }
     ],
     "rewrites": [
+      { "source": "/customer{,/}", "destination": "/customer.html" },
+      { "source": "/driver{,/}", "destination": "/driver.html" },
+      { "source": "/restaurant{,/}", "destination": "/restaurant.html" },
       { "source": "/wifi", "destination": "/wifi.html" },
       {
         "source": "/expertise",
