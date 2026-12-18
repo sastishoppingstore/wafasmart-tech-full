@@ -47,3 +47,17 @@ for p in sorted(source.rglob('*.html')):
  s=s.replace('</head>','<link rel="stylesheet" href="/studio-v1.css"><script defer src="/studio-v1.js"></script></head>',1)
  (out/path).write_text(s)
  print('dist/'+str(path))
+
+# The standalone package guide has its own template.
+guide = Path("affordable-web-development-packages-pakistan.html")
+html = (source / guide).read_text()
+for old, new in [
+    ("Compare the five packages", "What does each website package cost?"),
+    ("How to choose your website package", "Which package fits your business?"),
+    ("Pick by page count", "How many pages do you need?"),
+    ("Pick by staff workflow", "Will staff manage records or jobs?"),
+    ("Know the first-year terms", "What should your quote include?"),
+]:
+    assert html.count(">" + old + "<") == 1
+    html = html.replace(">" + old + "<", ">" + new + "<")
+(out / guide).write_text(html)
