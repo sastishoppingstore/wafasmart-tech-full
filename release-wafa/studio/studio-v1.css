@@ -14,7 +14,7 @@ body.wa-studio-home .w-announce .in{display:flex!important;min-height:0!importan
 .st-label:before{content:"";background:#62ecd9;width:32px;height:2px}
 #studio-home h1{font-size:clamp(42px,5.1vw,76px);line-height:1.02;letter-spacing:-.055em;color:#f4f8ff;margin:22px 0 18px;font-weight:750;text-wrap:balance}
 #studio-home em{display:block;font-style:normal;color:#7bead8}
-.st-copy p{font-size:clamp(16px,1.4vw,21px);line-height:1.55;color:#bfcedd;max-width:39ch;margin:0}
+.st-copy .st-line{font-size:clamp(16px,1.4vw,21px);line-height:1.55;color:#bfcedd;max-width:39ch;margin:0}
 .st-actions,.st-links{display:flex;gap:12px;margin-top:26px;align-items:center;flex-wrap:wrap}
 .st-actions a,#st-pause,.st-links a{color:white;font-size:15px;font-weight:650;display:inline-flex;align-items:center;min-height:44px;justify-content:center}
 .st-actions a,#st-pause{padding:12px 21px;border-radius:100px;background:#102537;border:1px solid #466278}
@@ -107,7 +107,10 @@ body footer.w-footer .w-foot-contact a[href^="https://wa.me"]{direction:ltr;just
  .st-art,.st-copy{width:min(100%,580px)}
  #studio-home h1{margin:12px 0;font-size:46px}
  #studio-home h1 em{display:inline}
- .st-copy p{max-width:54ch}
+ .st-copy .st-line{max-width:54ch}
  .st-actions{margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){.st-home *{animation:none!important;transition:none!important}}
+
+#faq .st-question summary h3{margin:0!important;font:inherit!important;letter-spacing:inherit;color:inherit}
+#services .wc-title .st-scope{color:#b9c7d5;font-size:clamp(16px,1.25vw,18px);line-height:1.55;max-width:68ch;margin-block-start:12px}

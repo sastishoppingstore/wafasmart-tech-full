@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           base=0d98805fce7cf5a05d8c96b3488253fedd796886
-          test "$(git rev-parse HEAD^)" = "1861af65960745575d554f3df5acd6a750b3793c"
+          test "$(git rev-parse HEAD^)" = "2b3c6d237fafdc0f906f44f242cb21e9c14838d7"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
           test -n "$WAFA_GUEST_WIFI_PASSWORD"
           npm install --prefix "$RUNNER_TEMP/wafa-wifi" --ignore-scripts --no-save --no-audit --no-fund qrcode@1.5.4
@@ -43,12 +43,13 @@ jobs:
           git apply "$RUNNER_TEMP/wafa-approved/WAFA-SEO-GEO-verified.patch"
           python3 release-wafa/verify.py "$RUNNER_TEMP/wafa-approved" after
           python3 - <<'PYTHON'
-          import hashlib, pathlib, urllib.request
+          import hashlib, pathlib, urllib.request, subprocess
           for url in ['index.html','ur/index.html','pricing.html','contact.html','about.html']:
               route = {'index.html':'','ur/index.html':'ur'}.get(url,url)
               req=urllib.request.Request('https://wafasmart.tech/'+route,headers={'Cache-Control':'no-cache'})
               with urllib.request.urlopen(req,timeout=30) as res:
-                  assert res.read()==pathlib.Path('dist',url).read_bytes(), 'Live baseline changed '+url
+                  expected=dict((x.split()[1],x.split()[0]) for x in subprocess.check_output(['git','show','HEAD^:release-wafa/studio.sha256'],text=True).splitlines())
+                  assert hashlib.sha256(res.read()).hexdigest()==expected[url], 'Live baseline changed '+url
           PYTHON
           cp -a dist studio-output
           python3 release-wafa/studio/apply.py dist studio-output "$RUNNER_TEMP/wafa-approved/change-manifest.csv"
