@@ -34,7 +34,7 @@ jobs:
             const access = (await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
             if (!access) throw Error('Firebase did not issue an access token.');
             delete process.env.FIREBASE_TOKEN;
-            const p=spawnSync('python3',['build/scripts/publish-rehmat.py','dist/Rehmat.html','--publish'],{env:{...process.env,REHMAT_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            const p=spawnSync('python3',['build/scripts/publish-rehmat.py','dist/Rehmat.html','--publish','--resume-version','0a865f8ec7a679e0'],{env:{...process.env,REHMAT_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
             process.exit(p.status ?? 1);
           })().catch(()=>{console.error('Firebase authentication failed; nothing was deployed.');process.exit(1);});
           NODE

@@ -1,5 +1,4 @@
 import argparse, gzip, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
-from collections import Counter
 from pathlib import Path
 
 SITE="sites/wafasmart-tech"
@@ -47,6 +46,7 @@ def verify_page(url,digest):
 
 parser=argparse.ArgumentParser()
 parser.add_argument("html",type=Path)
+parser.add_argument("--resume-version",default="",help="Verify and release an existing finalized Rehmat candidate")
 parser.add_argument("--publish",action="store_true",help="Release the verified addition to the live site")
 args=parser.parse_args()
 artifact=args.html.read_bytes()
@@ -72,20 +72,26 @@ if not args.publish:
 archive=gzip.compress(artifact,compresslevel=9,mtime=0)
 digest=hashlib.sha256(archive).hexdigest()
 manifest=dict(m,**{TARGET:digest})
-dest=api(SITE+"/versions","POST",{"config":cfg})["name"]
-print("Candidate:",dest,flush=True)
-assert dest.startswith(SITE+"/versions/") and dest!=src
-items=list(manifest.items())
-for begin in range(0,len(items),1000):
- d=api(dest+":populateFiles","POST",{"files":dict(items[begin:begin+1000])})
- needed=d.get("uploadRequiredHashes",[])
- assert set(needed).issubset({digest}), "Unexpected requests for existing file bytes; no release"
- if digest in needed:api(d["uploadUrl"].rstrip("/")+"/"+digest,"POST",archive)
-end=api(dest+"?updateMask=status","PATCH",{"status":"FINALIZED"})
-assert end["status"]=="FINALIZED" and int(end["fileCount"])==len(manifest)
+if args.resume_version:
+    assert re.fullmatch(r"[a-zA-Z0-9_-]+",args.resume_version)
+    dest=SITE+"/versions/"+args.resume_version
+    print("Resuming candidate:",dest,flush=True)
+else:
+    dest=api(SITE+"/versions","POST",{"config":cfg})["name"]
+    print("Candidate:",dest,flush=True)
+    assert dest.startswith(SITE+"/versions/") and dest!=src
+    items=list(manifest.items())
+    for begin in range(0,len(items),1000):
+        d=api(dest+":populateFiles","POST",{"files":dict(items[begin:begin+1000])})
+        needed=d.get("uploadRequiredHashes",[])
+        assert set(needed).issubset({digest}), "Unexpected requests for existing file bytes; no release"
+        if digest in needed:api(d["uploadUrl"].rstrip("/")+"/"+digest,"POST",archive)
+    api(dest+"?updateMask=status","PATCH",{"status":"FINALIZED"})
+final=api(dest)
+assert final["status"]=="FINALIZED", "Candidate must be finalized before release"
 actual=files(dest)
-assert actual==manifest,"Candidate file manifest differs from the planned one-file addition"
-seen=api(dest)["config"]
+assert actual==manifest and int(final.get("fileCount",len(actual)))==len(manifest),"Candidate file manifest differs from the planned one-file addition"
+seen=final["config"]
 assert seen==cfg,"Candidate serving config differs from the planned two rules"
 assert current()==src,"Live version changed in the meantime. Candidate was not released."
 rel=api(SITE+"/releases?"+urllib.parse.urlencode({"versionName":dest}),"POST",{"message":"Add isolated Rehmat customer/admin demo; preserve all current live files"})
