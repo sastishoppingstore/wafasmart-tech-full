@@ -12,6 +12,7 @@
     "cleanUrls": false,
     "trailingSlash": false,
     "headers": [
+      { "source": "/Rehmat{,.html,/}", "headers": [ { "key": "Cache-Control", "value": "no-store" }, { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" } ] },
       {
         "source": "**/*.@(webp|png|jpg|jpeg|svg|ico|woff2)",
         "headers": [
@@ -131,6 +132,7 @@
       }
     ],
     "rewrites": [
+      { "source": "/Rehmat{,/}", "destination": "/Rehmat.html" },
       { "source": "/customer{,/}", "destination": "/customer.html" },
       { "source": "/driver{,/}", "destination": "/driver.html" },
       { "source": "/restaurant{,/}", "destination": "/restaurant.html" },
