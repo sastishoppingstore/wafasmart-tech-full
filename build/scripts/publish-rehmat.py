@@ -1,4 +1,4 @@
-import argparse, gzip, hashlib, json, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import argparse, gzip, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from collections import Counter
 from pathlib import Path
 
@@ -51,7 +51,7 @@ parser.add_argument("--publish",action="store_true",help="Release the verified a
 args=parser.parse_args()
 artifact=args.html.read_bytes()
 assert hashlib.sha256(artifact).hexdigest()==EXPECTED,"Untested HTML bytes"
-token=subprocess.check_output(["gcloud","auth","print-access-token"],text=True,stderr=subprocess.DEVNULL).strip()
+token=os.environ.pop("REHMAT_HOSTING_ACCESS_TOKEN", "") or subprocess.check_output(["gcloud","auth","print-access-token"],text=True,stderr=subprocess.DEVNULL).strip()
 assert token and not any(c.isspace() for c in token), "Cloud Shell authentication required"
 src=current()
 old=api(src)

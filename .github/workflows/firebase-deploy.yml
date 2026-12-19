@@ -1,38 +1,40 @@
 name: Deploy to Firebase Hosting
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: wafa-rehmat-isolated-live-publish
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/preview/rehmat-demo-20261219'
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '20'
-
-      - name: Install Firebase CLI
-        run: npm install -g firebase-tools
-
-      - name: Render guest Wi-Fi for Hosting
-        env:
-          WAFA_GUEST_WIFI_PASSWORD: ${{ secrets.WAFA_GUEST_WIFI_PASSWORD }}
-        run: |
-          npm install --prefix "$RUNNER_TEMP/wafa-wifi" --ignore-scripts --no-save --no-audit --no-fund qrcode@1.5.4
-          NODE_PATH="$RUNNER_TEMP/wafa-wifi/node_modules" node build/scripts/prepare-guest-wifi.cjs
-
-      - name: Deploy dist/ to Firebase Hosting
+          node-version: '22'
+      - name: Install the existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/rehmat-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Add only Rehmat to the current live Firebase manifest
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
-          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
         run: |
-          firebase deploy --only hosting \
-            --project "$FIREBASE_PROJECT" \
-            --token "$FIREBASE_TOKEN" \
-            --non-interactive
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP + '/rehmat-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh = process.env.FIREBASE_TOKEN;
+            if (!refresh) throw Error('Existing Firebase credential is not available.');
+            const access = (await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if (!access) throw Error('Firebase did not issue an access token.');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['build/scripts/publish-rehmat.py','dist/Rehmat.html','--publish'],{env:{...process.env,REHMAT_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication failed; nothing was deployed.');process.exit(1);});
+          NODE
