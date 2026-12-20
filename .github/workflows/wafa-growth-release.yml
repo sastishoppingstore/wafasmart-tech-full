@@ -1,0 +1,53 @@
+name: Verify and publish WAFA growth update
+on:
+  push:
+    branches: [seo/wafa-growth-20261221]
+    paths: [".github/workflows/wafa-growth-release.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/seo/wafa-growth-20261221'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce and verify the tested WAFA-only candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "8739332339848670992fc99a65e008c573db5fd3"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/wafa-growth-release.yml"
+          bash growth-release/reconstruct.sh "$RUNNER_TEMP/wafa-growth-build"
+      - name: Install the existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-growth-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish exact public-only WAFA manifest with rollback
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-growth-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const dist=process.env.RUNNER_TEMP+'/wafa-growth-build';
+            const p=spawnSync('python3',['growth-release/publish-exact.py',dist+'/base',dist+'/candidate','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication failed before publication.');process.exit(1);});
+          NODE
