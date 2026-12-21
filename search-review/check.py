@@ -46,6 +46,7 @@ for url,path in pages(base):
         assert d.xpath('//*[@id="website-estimate"]//input/@value')==['4000','3000']
 for item in ('sitemap.xml','robots.txt','demos.html','ur/demos.html'):
     if (base/item).exists():assert (base/item).read_bytes()==(out/item).read_bytes()
+allowed={path.relative_to(base).as_posix() for _,path in pages(base)}|{'llms.txt','llms-full.txt'}
 for row in csv.DictReader(out.with_suffix('.csv').open()):
-    assert row['path'].endswith('.html') or row['path'] in ['llms.txt','llms-full.txt']
+    assert row['path'] in allowed,row['path']
 print(dict(counts),'duplicate title groups',sum(i>1 for i in titles.values()),'duplicate descriptions',sum(i>1 for i in descs.values()))
