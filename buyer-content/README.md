@@ -1,0 +1,4 @@
+# WAFA public-content follow-up
+19 canonical public pages; no new pages, package prices, social links, trackers, or admin/demo changes. Adds five practical buyer checklists; updates old ERP, travel, and payment wording; aligns bilingual WhatsApp disclosure and review copy for three legacy landing pages and three course pages.
+The compressed overlay stores exact hash-guarded byte edits, never live secrets or configuration. To review the rendered source, reconstruct the approved predecessor then apply the overlay to a copy of its candidate. The publish step preserves the active Firebase manifest/configuration outside the reviewed files and rolls back if the changed public bytes fail verification.
+Validation before branch creation: 57 Chromium page/viewport checks (320, 390, 1440 px), exact predecessor hash matches, and privacy-safe analytics unit tests. No analytics property was enabled or created.
