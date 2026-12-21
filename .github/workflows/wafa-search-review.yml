@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -23,10 +23,11 @@ jobs:
       - name: Check layouts and interactions locally
         run: |
           npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright@1.56.1
-          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install chromium
+          PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64 "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install chromium
+          cp search-review/browser.cjs "$RUNNER_TEMP/browser/qa.cjs"
           python3 -m http.server 8096 --bind 127.0.0.1 --directory "$RUNNER_TEMP/wafa/review" &
           trap 'kill $!' EXIT
-          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node search-review/browser.cjs
+          node "$RUNNER_TEMP/browser/qa.cjs"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
