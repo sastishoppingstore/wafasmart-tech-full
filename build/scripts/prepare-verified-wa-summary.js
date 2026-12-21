@@ -34,7 +34,7 @@ ${cfg.plans.map(p => {
     return `- **${p.title} (PKR ${p.price.toLocaleString("en-US")})**: ${domainQualified} ${origin + p.path}`;
   }).join("\n")}
 
-Ask for current first-year hosting, domain availability and renewal terms on the packages page. The written quote specifies the exact scope, any advance, delivery milestones and extra costs. Published Terms default to 50% advance and 50% on delivery unless agreed otherwise. Source-code and account handover are governed by the written scope and Terms.
+Ask for current first-year hosting, domain availability and renewal terms on the packages page. The written quote specifies the exact scope, any advance, delivery milestones and extra costs. Source-code and account handover are governed by the written scope and Terms.
 
 ## Public work you can inspect
 
