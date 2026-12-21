@@ -1,0 +1,26 @@
+<section class="ws-review" id="website-estimate">
+<h2>What will my website cost?</h2>
+<p>Choose one package and any extras. This estimate covers the selected build only. Confirm domain eligibility, renewals and custom integrations in a written quote.</p>
+<label>Website package
+<select style="display:block;max-width:100%;padding:.6rem;color:#12203a;background:white;font:inherit">OPTIONS</select></label>
+<fieldset style="margin:1rem 0;min-width:0"><legend>Optional extras</legend>EXTRAS</fieldset>
+<p>Estimated build cost <strong><output aria-live="polite"></output></strong></p>
+<a href="/contact.html">Request a written quote</a>
+</section>
+<script>
+(() => {
+  const box = document.getElementById('website-estimate');
+  const plans = box.querySelector('select');
+  function recalculate() {
+    const selected = [plans.selectedOptions[0], ...box.querySelectorAll('input:checked')];
+    const total = selected.reduce((sum, item) => sum + Number(item.value), 0);
+    const price = 'PKR ' + total.toLocaleString('en-US');
+    box.querySelector('output').textContent = price;
+    const scope = selected.map(item => item.dataset.label).join(' + ');
+    box.querySelector('a').href = 'https://wa.me/923246627054?text=' + encodeURIComponent(
+      'Please quote ' + scope + '. Build estimate: ' + price + '. https://wafasmart.tech/pricing.html#website-estimate');
+  }
+  box.addEventListener('change', recalculate);
+  recalculate();
+})();
+</script>
