@@ -179,7 +179,10 @@ def pages(base):
         rel=url[len(ROOT)+1:]
         if '..' in rel or not re.fullmatch(r'[a-zA-Z0-9/_.-]*',rel) or rel.startswith('/'): raise ValueError(rel)
         if re.search(r'^(?:ur/)?(?:admin|login|app|customer|restaurant|driver|wifi|rehmat|demos?|demo\d+)(?:[./]|$)',rel,re.I):continue
-        path=base/(rel if rel.endswith('.html') else rel.rstrip('/')+'/index.html' if rel else 'index.html')
+        stem=rel.rstrip('/')
+        # Firebase also serves extensionless files directly (for example tools/image-to-pdf).
+        candidates=[base/rel, base/stem/'index.html', base/(stem+'.html')] if stem else [base/'index.html']
+        path=next((candidate for candidate in candidates if candidate.is_file()), candidates[0])
         if not path.resolve().is_relative_to(base.resolve()):raise ValueError(path)
         yield url,path
 
