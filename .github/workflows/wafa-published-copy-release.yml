@@ -1,0 +1,62 @@
+name: Verify and publish WAFA legacy copy alignment
+on:
+  push:
+    branches: [seo/wafa-published-copy-20261221]
+    paths: [".github/workflows/wafa-published-copy-release.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/seo/wafa-published-copy-20261221'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce and verify the tested WAFA-only candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "03c04d743b2a3291412de3e1015dd3442eeb599b"
+          test "$(git diff --name-only HEAD^ HEAD | wc -l)" -eq 4
+          if git diff --name-only HEAD^ HEAD | grep -Ev '^([.]github/workflows/wafa-published-copy-release[.]yml|published-copy/(align-legacy[.]py|browser-check[.]cjs|scope-manifest[.]csv))$'; then exit 1; fi
+          bash growth-release/reconstruct.sh "$RUNNER_TEMP/wafa-growth-build"
+          root="$RUNNER_TEMP/wafa-growth-build"
+          cp -a "$root/candidate" "$root/followup"
+          python3 buyer-content/apply-overlay.py "$root/candidate" "$root/followup"
+          cp -a "$root/followup" "$root/published-copy"
+          python3 published-copy/align-legacy.py "$root/followup" "$root/published-copy" "$root/scope-manifest.csv"
+          cmp published-copy/scope-manifest.csv "$root/scope-manifest.csv"
+          python3 growth-release/audit-local.py "$root/published-copy" "$root/published-copy.csv"
+          python3 growth-release/publish-exact.py "$root/followup" "$root/published-copy" --local-check
+      - name: Install the existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-growth-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish exact public-only WAFA manifest with rollback
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-growth-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const dist=process.env.RUNNER_TEMP+'/wafa-growth-build';
+            const p=spawnSync('python3',['growth-release/publish-exact.py',dist+'/followup',dist+'/published-copy','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication failed before publication.');process.exit(1);});
+          NODE
