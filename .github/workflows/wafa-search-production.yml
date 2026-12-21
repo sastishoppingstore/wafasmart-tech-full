@@ -1,0 +1,76 @@
+name: Publish verified WAFA search improvements
+on:
+  push:
+    branches: [seo/wafa-search-review-20261221]
+    paths: [".github/workflows/wafa-search-production.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/seo/wafa-search-review-20261221'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact reviewed WAFA candidate
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "e9781d307d8871bf8862a3d9ee39fbbfe40e236f"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/wafa-search-production.yml"
+          python3 -m pip install lxml
+          bash search-review/rebuild.sh "$RUNNER_TEMP/wafa-search-production"
+          echo "94b5150045ef3295b36960e3cefd8116002d901c38b54baf38d01f07f59e7b04  $RUNNER_TEMP/wafa-search-production/review.csv" | sha256sum --check
+          python3 growth-release/publish-exact.py "$RUNNER_TEMP/wafa-search-production/prior" "$RUNNER_TEMP/wafa-search-production/review" --local-check
+      - name: Test 55 browser layouts and pricing interactions
+        run: |
+          set -euo pipefail
+          browser="$RUNNER_TEMP/wafa-search-browser"
+          npm install --prefix "$browser" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          "$browser/node_modules/.bin/playwright" install chromium
+          cp search-review/browser.cjs "$browser/qa.cjs"
+          python3 -m http.server 8096 --bind 127.0.0.1 --directory "$RUNNER_TEMP/wafa-search-production/review" &
+          trap 'kill $!' EXIT
+          for i in 1 2 3 4 5; do if curl -fsS -o /dev/null http://127.0.0.1:8096/; then break; fi; sleep 1; done
+          node "$browser/qa.cjs"
+      - name: Install the existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-growth-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish exact public-only WAFA manifest with rollback
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-growth-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const dist=process.env.RUNNER_TEMP+'/wafa-search-production';
+            const p=spawnSync('python3',['growth-release/publish-exact.py',dist+'/prior',dist+'/review','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication failed before publication.');process.exit(1);});
+          NODE
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wafa-search-release-evidence
+          path: |
+            checks/
+            ${{ runner.temp }}/wafa-search-production/review.csv
+            ${{ runner.temp }}/wafa-search-production/inventory.csv
