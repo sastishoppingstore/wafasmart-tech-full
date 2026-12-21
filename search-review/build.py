@@ -7,12 +7,9 @@ from html import escape as e, unescape
 
 ROOT = 'https://wafasmart.tech'
 ENTITY = ROOT + '/#organization'
-ADDRESS = dict(streetAddress='20 km Lahore–Sharqpur Road, Dhamke',
-               addressLocality='Sheikhupura', addressRegion='Punjab', addressCountry='PK')
 ORG = {'@type':'Organization','@id':ENTITY,'name':'WAFA Smart Tech','url':ROOT+'/',
        'telephone':'+92 324 6627054','email':'devcommunitypk@gmail.com',
        'logo':ROOT+'/assets/img/logo.png','areaServed':['Pakistan','Saudi Arabia','United Arab Emirates'],
-       'address':{'@type':'PostalAddress',**ADDRESS},
        'contactPoint':{'@type':'ContactPoint','contactType':'sales','telephone':'+92 324 6627054'}}
 PROJECTS = [
  ('Fileen Store','fileen.store','Décor shop','Compare products and sizes in Arabic or English.','fileen-store'),
@@ -147,20 +144,16 @@ def arabic(s):
     return inject(s,[{'@type':'FAQPage','inLanguage':'ar','mainEntity':questions(pairs)}])
 
 def identity(s):
-    s=s.replace('Dhamke, Lahore, Pakistan','Dhamke, Sheikhupura, Pakistan').replace('دھمکے، لاہور، پاکستان','دھمکے، شیخوپورہ، پاکستان')
     def visit(obj):
         if isinstance(obj,list):
             for child in obj:visit(child)
         if not isinstance(obj,dict):return
         name=str(obj.get('name','')).lower()
         if obj.get('@id')==ENTITY or name in ('wafa smart tech','wafa technology'):
-            address=obj.get('address')
-            if isinstance(address,dict) and address.get('addressCountry')=='PK' and address.get('addressLocality')=='Lahore':
-                address.update(ADDRESS)
             if obj.get('@type')=='Organization' and obj.get('url',ROOT).rstrip('/')==ROOT:
                 obj.setdefault('@id',ENTITY)
                 if obj.get('@id')==ENTITY:
-                    for key in ('logo','contactPoint','address','areaServed'):
+                    for key in ('logo','contactPoint','areaServed'):
                         obj.setdefault(key,ORG[key])
         for child in obj.values():visit(child)
     def update(m):

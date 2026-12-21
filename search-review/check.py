@@ -21,7 +21,19 @@ for url,path in pages(base):
     descs[d.xpath('string(//meta[@name="description"]/@content)')]+=1
     if len(d.xpath('//h1'))!=1:counts['heading warnings']+=1
     counts['images without alt']+=len(d.xpath('//img[not(@alt)]'))
-    assert 'Dhamke, Lahore, Pakistan' not in s and 'دھمکے، لاہور، پاکستان' not in s,rel
+    for phrase in ('Dhamke, Lahore, Pakistan','دھمکے، لاہور، پاکستان','Dhamke, Sheikhupura, Pakistan','دھمکے، شیخوپورہ، پاکستان'):
+        assert s.count(phrase)==old.count(phrase), (rel,phrase)
+    def addresses(source):
+        result=[]
+        def visit(obj):
+            if isinstance(obj,dict):
+                if obj.get('@type')=='PostalAddress':result.append(obj)
+                for val in obj.values():visit(val)
+            elif isinstance(obj,list):
+                for val in obj:visit(val)
+        for m in LD.finditer(source):visit(json.loads(m[2]))
+        return result
+    assert addresses(s)==addresses(old),rel
     assert old.count('sameAs')==s.count('sameAs'),rel
     assert old.count('<img')==s.count('<img') and old.count('<form')==s.count('<form'),rel
     schemas=[]
