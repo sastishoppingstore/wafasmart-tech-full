@@ -1,0 +1,56 @@
+{
+  "changes": {
+    "/assets/js/main.js": {
+      "after": "9036673dca644627c217d6cefa0a1a93e83acbdf69df4b3c620dd507aa42de6e",
+      "before": "4e37ce1e126fe5c742a0745fd1593b69cb9ec51da887af76d90d0bd1a6d9d3a3",
+      "candidate": "dist/assets/js/main.js",
+      "route": "/assets/js/main.js"
+    },
+    "/pricing-details/travel-booking-portal.html": {
+      "after": "455f95082057e45f40c7c05e515769015ba938f2ea7d42ccee6fa76dbbe2c556",
+      "before": "5807f0bdb5ab3f777e708b72f7f172c94c78b5abc462a7ed593d41015ddd68be",
+      "candidate": "quote-copy-fix/pages/pricing-details/travel-booking-portal.html",
+      "route": "/pricing-details/travel-booking-portal.html"
+    },
+    "/pricing.html": {
+      "after": "481908331b76b8add632b9cf22a74f3dbdc76c80c09fe24743cc7a0616979adb",
+      "before": "43d6f6a4ba8c05f3526148763cdd8c61b0228a60d25da66ef1e837720bf72daf",
+      "candidate": "quote-copy-fix/pages/pricing.html",
+      "route": "/pricing.html"
+    },
+    "/services/travel-booking-portal-pakistan/index.html": {
+      "after": "8d9995126d0fb3c66f8966ced3e28ac87d7af0d180ecff9b676ff1882bd90066",
+      "before": "e6c55004e9308eb48d0f9c7d919fc34b1a03dddc4e6b286d7320495ede553219",
+      "candidate": "quote-copy-fix/pages/services/travel-booking-portal-pakistan/index.html",
+      "route": "/services/travel-booking-portal-pakistan"
+    },
+    "/sw.js": {
+      "after": "97359358786e56758f50caec46b0352301d7d666b3104ffe2ee1e52cc3d307f3",
+      "before": "8e563fca6f52c43907a0d7e5daffb30278a59d84b37efcc3b0a3018899e2bed4",
+      "candidate": "dist/sw.js",
+      "route": "/sw.js"
+    },
+    "/ur/pricing-details/travel-booking-portal.html": {
+      "after": "43145f993f1a0723f7f19dba121ebebf6b4f67e80e3b47d055432d3da6daf4f9",
+      "before": "68e5e9d7e3ba38895e2fd484c0590d433ac7d5f06fbbf60d2901aaf7c6c59056",
+      "candidate": "quote-copy-fix/pages/ur/pricing-details/travel-booking-portal.html",
+      "route": "/ur/pricing-details/travel-booking-portal.html"
+    },
+    "/ur/pricing.html": {
+      "after": "79d11d6842fa70db64cf99d096e81f43fba462eccc2491e810914e0f140b4f7f",
+      "before": "d7cbf250e1da6ab146120bff6c2aeeb332fe2439e9f3504a76561b4ff7dcf5f7",
+      "candidate": "quote-copy-fix/pages/ur/pricing.html",
+      "route": "/ur/pricing.html"
+    },
+    "/ur/services/travel-booking-portal-pakistan/index.html": {
+      "after": "952acc065ff5770903c36fbe098f77fa8a71b21fa09ac154de378620b60ad60f",
+      "before": "24aba25610e80d97c28cf9cc4a9275f52742260c8c6e8eceaa6c8c89a39c3bdd",
+      "candidate": "quote-copy-fix/pages/ur/services/travel-booking-portal-pakistan/index.html",
+      "route": "/ur/services/travel-booking-portal-pakistan"
+    }
+  },
+  "controls": {
+    "/Rehmat": "fada419915fa6edcf92bdef7be9ac3e12f7f760779f650cb456eda15fde971a8",
+    "/customer": "95cebf43893c10a2bba3f2c42b909bac5d9a3a77e7ae55cceb82eb9f09c02a62"
+  }
+}

@@ -7,6 +7,20 @@ self.addEventListener("fetch",e=>{
   const u=new URL(e.request.url);
   if(u.origin!==location.origin||e.request.method!=="GET")return;
   if(/^\/wifi(?:\.html|\/)?$/.test(u.pathname))return;
+  // Revalidate the shared quote script so returning visitors do not keep old fixed-price copy.
+  if(u.pathname==="/assets/js/main.js"){
+    e.respondWith((async()=>{
+      try{
+        const response=await fetch(e.request,{cache:"no-cache"});
+        if(response.ok){
+          try{await (await caches.open(C)).put(e.request,response.clone());}catch{}
+          return response;
+        }
+      }catch{}
+      return (await caches.match(e.request))||Response.error();
+    })());
+    return;
+  }
   if(e.request.mode==="navigate"){
     e.respondWith(fetch(e.request).then(n=>{if(n.ok)caches.open(C).then(c=>c.put(e.request,n.clone()));return n;}).catch(()=>caches.match(e.request).then(r=>r||caches.match("/offline.html"))));
     return;

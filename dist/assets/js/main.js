@@ -266,6 +266,38 @@
   const modal = $("#quote-modal");
   if (modal) {
     const panes = $$(".wiz-pane", modal);
+    // Scope the two new choices to WAFA's public pages, not embedded demos or admin.
+    const route = W.location.pathname.replace(/^\/ur(?=\/|$)/, "") || "/";
+    const publicQuote = !/^\/(?:admin|demos?|demo\d+|wifi|rehmat|driver|customer|restaurant|fileen)(?:\/|\.|$)/i.test(route)
+      && Boolean($('link[rel="canonical"][href^="https://wafasmart.tech/"]'));
+    const isUrduQuote = () => D.documentElement.lang === "ur" || /^\/ur(?:\/|$)/.test(W.location.pathname);
+    const originalAndroid = "Android App Development";
+    const starterAndroid = "Android App Development — Starter";
+    const customApp = "Custom Mobile App";
+    const travelPortal = "Travel Booking Portal";
+    const androidOption = publicQuote && $$(".wiz-opt[data-svc]", modal).find(o => o.dataset.svc === originalAndroid);
+    function optionCopy(option, tag, en, ur) {
+      const node = $(tag, option);
+      if (!node) return;
+      node.dataset.ur = ur;
+      node.dataset.en2 = en;
+      node.dataset.enCached = "1";
+      node.textContent = isUrduQuote() ? ur : en;
+    }
+    if (androidOption) {
+      const custom = androidOption.cloneNode(true);
+      androidOption.dataset.val = androidOption.dataset.svc = starterAndroid;
+      androidOption.dataset.quoteScope = "android-starter";
+      optionCopy(androidOption, "b", "Android App — Starter", "اینڈرائیڈ ایپ — اسٹارٹر");
+      optionCopy(androidOption, "small", "Published launch tier for an agreed single Android app", "ایک اینڈرائیڈ ایپ کا ابتدائی پیکیج، طے شدہ فیچرز کے ساتھ");
+      custom.dataset.val = custom.dataset.svc = customApp;
+      custom.dataset.quoteScope = "written";
+      delete custom.dataset.price;
+      optionCopy(custom, "b", "Custom Mobile App", "حسبِ ضرورت موبائل ایپ");
+      optionCopy(custom, "small", "Multiple roles, custom admin, GPS or integrations by written quote", "متعدد کردار، کسٹم ایڈمن، جی پی ایس یا انٹیگریشن کا تحریری کوٹ");
+      optionCopy(custom, ".kb", "Written quote", "تحریری کوٹ");
+      androidOption.after(custom);
+    }
     let step = 0, data = {};
     function show(n) {
       step = n;
@@ -275,14 +307,19 @@
       $("#q-back", modal).style.visibility = n === 0 ? "hidden" : "visible";
     }
     window.openQuote = function (svc, tier, price) {
-      data = { service: svc || "", tier: tier || "", price: price || "" };
+      if (androidOption && svc === originalAndroid) svc = /^\/android-app(?:\.html)?\/?$/.test(route) ? starterAndroid : customApp;
+      const written = publicQuote && (svc === customApp || svc === travelPortal);
+      data = { service: svc || "", tier: written ? "" : tier || "", price: written ? "" : price || "", quoteScope: written ? "written" : "" };
       const match = $$(".wiz-opt[data-svc]", modal).find(o => o.dataset.svc === svc);
-      if (match) data.price = match.dataset.price || price || "";
+      if (match) {
+        data.quoteScope = match.dataset.quoteScope || data.quoteScope;
+        if (!written) data.price = match.dataset.price || price || "";
+      }
       $$(".wiz-opt[data-svc]", modal).forEach(o => o.classList.toggle("sel", o.dataset.svc === svc));
       const sel = $("#q-service-select", modal);
-      if (sel && svc) sel.value = svc;
+      if (sel) sel.value = svc || "";
       $("#q-name", modal).value = ""; $("#q-phone", modal).value = ""; $("#q-msg", modal).value = "";
-      if (tier) $("#q-note", modal) && ($("#q-note", modal).value = "Package: " + tier);
+      if ($("#q-note", modal)) $("#q-note", modal).value = data.tier ? "Package: " + data.tier : "";
       modal.classList.add("open"); D.body.style.overflow = "hidden"; show(0);
     };
     window.WST.openQuote = window.openQuote;
@@ -291,10 +328,20 @@
       const opt = e.target.closest(".wiz-opt");
       if (opt) {
         const grp = opt.closest(".wiz-opts");
+        const previousService = data.service;
         $$(".wiz-opt", grp).forEach(o => o.classList.remove("sel"));
         opt.classList.add("sel");
         (grp.dataset.key || "").split(",").forEach((k, i) => { data[k.trim()] = i === 0 ? opt.dataset.val : (opt.dataset.label || ""); });
-        if (grp.dataset.key === "service") { const sel = $("#q-service-select", modal); if (sel) sel.value = opt.dataset.val; data.price = opt.dataset.price || ""; }
+        if (grp.dataset.key === "service") {
+          const sel = $("#q-service-select", modal);
+          if (sel) sel.value = opt.dataset.val;
+          data.quoteScope = opt.dataset.quoteScope || "";
+          data.price = data.quoteScope === "written" ? "" : opt.dataset.price || "";
+          if (publicQuote && previousService !== data.service) {
+            data.tier = "";
+            if ($("#q-note", modal)) $("#q-note", modal).value = "";
+          }
+        }
       }
       if (e.target.closest("#q-next")) {
         if (step === 0) {
@@ -310,11 +357,17 @@
           data.msg = $("#q-msg", modal).value.trim();
           data.budget = ($(".wiz-opts [data-key=budget] .wiz-opt.sel", modal)?.textContent || "").trim();
           data.tier = data.tier || "";
+          const price = data.price ? "PKR " + Number(data.price).toLocaleString("en-US") : "";
+          const priceLine = data.quoteScope === "written"
+            ? (isUrduQuote() ? "قیمت: فیچرز طے ہونے کے بعد تحریری کوٹ" : "Price: written quote after confirming scope")
+            : data.quoteScope === "android-starter" && price
+              ? (isUrduQuote() ? "اسٹارٹر پیکیج: " + price + " (فیچرز تحریری طور پر طے ہوں گے)" : "Published Android starter: " + price + " (confirm scope in writing)")
+              : price ? "Fixed price: " + price : "";
           const lines = ["NEW PROJECT QUOTE — " + (CFG.brand || "Wafa Smart Tech") + " website",
             "Service: " + data.service,
             data.tier ? "Package: " + data.tier : "",
             data.budget ? "Budget: " + data.budget : "",
-            data.price ? "Fixed price: PKR " + Number(data.price).toLocaleString("en-US") : "",
+            priceLine,
             "Name: " + data.name,
             "WhatsApp: " + data.phone,
             data.msg ? "Details: " + data.msg : ""];
