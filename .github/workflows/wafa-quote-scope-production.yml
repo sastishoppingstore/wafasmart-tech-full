@@ -1,0 +1,62 @@
+name: Publish verified WAFA quote wording
+# Owner explicitly approved this exact review: "Haan, WAFA par live karein".
+on:
+  push:
+    branches: [review/wafa-quote-travel-20261222]
+    paths: [".github/workflows/wafa-quote-scope-production.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/review/wafa-quote-travel-20261222'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-quote-scope-production.yml
+            /quote-copy-fix/
+            /dist/assets/js/main.js
+            /dist/sw.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact source and rebuild only the reviewed public pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "5c65a5b863563a8a2a2b6c9bcccdc815d85dbb0c"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/wafa-quote-scope-production.yml"
+          node --check dist/assets/js/main.js
+          node --check dist/sw.js
+          python3 quote-copy-fix/materialize.py
+      - name: Install existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-quote-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish eight verified paths with exact manifest and rollback
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-quote-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['quote-copy-fix/publish.py','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase verification stopped before publication.');process.exit(1);});
+          NODE
