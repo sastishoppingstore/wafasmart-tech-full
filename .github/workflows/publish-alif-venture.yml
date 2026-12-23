@@ -1,0 +1,62 @@
+name: Publish Alif Venture under WAFA
+on:
+  push:
+    branches: [publish/alif-venture-20261223]
+    paths: [".github/workflows/publish-alif-venture.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/publish/alif-venture-20261223'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/publish-alif-venture.yml
+            /alif-release/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and unpack reviewed Alif files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "f86a189482bf18f4d6dc71f4e0c2d4ca0454ba68"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/publish-alif-venture.yml"
+          echo '98f640a780c97e1ce4a0223476accdca6730b808affb507013926ac7489a884c  alif-release/alif-public-overlay.tar.gz' | sha256sum --check -
+          mkdir alif-local-candidate
+          tar --no-same-owner --no-same-permissions -xzf alif-release/alif-public-overlay.tar.gz -C alif-local-candidate
+          test -f alif-local-candidate/files/alif/index.html
+          test ! -e alif-local-candidate/files/alif/admin.html
+          python3 -m py_compile alif-release/publish.py
+      - name: Install existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-alif" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish only Alif and verify the release
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const {spawnSync}=require('node:child_process');
+          const {getAccessToken}=require(process.env.RUNNER_TEMP+'/wafa-alif/node_modules/firebase-tools/lib/auth.js');
+          (async()=>{
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('Missing scoped access');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['alif-release/publish.py'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication stopped the release.');process.exit(1)});
+          NODE
