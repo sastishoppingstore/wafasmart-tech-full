@@ -1,0 +1,18 @@
+{
+  "web-development-pakistan.html": {
+    "before_sha256": "817321614f73378506f23edf8b1e0dfa9a405aa105da26a76282572e8b8773db",
+    "after_sha256": "b01808f94d7a67028c3a86caf1fbeabf64fd4ae36cbe75026fbd586adb1f2450"
+  },
+  "index.html": {
+    "before_sha256": "fcf71a37a937fa7a41a1c701382ad667b55007435ac178fbb4f4f1df3c0aca4f",
+    "after_sha256": "380792db78693760a87945950cf844b1c2d5f9f26abb48afc5de41de1295a56a"
+  },
+  "pricing.html": {
+    "before_sha256": "481908331b76b8add632b9cf22a74f3dbdc76c80c09fe24743cc7a0616979adb",
+    "after_sha256": "aef0b6be17ca87f2352a54201d09903f2ad1076be2340fa437e4ddf2613ad90f"
+  },
+  "affordable-web-development-packages-pakistan.html": {
+    "before_sha256": "705fb85eeae9e49b9c9eb547b21c5a9111db86fc1f39253c119a0b7b65e5de34",
+    "after_sha256": "0c4f00653843ca3dac89f9352ba77824465be575cf0b898923eb0b4d19f8012d"
+  }
+}
