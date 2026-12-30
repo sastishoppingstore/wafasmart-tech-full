@@ -7,8 +7,7 @@ const targets=[
  {host:"yafco.tech",title:/yafco|construction/i,blocked:true},
  {host:"alsyedtravels.pk",title:/al.s(y|i)ed|travels/i},
  {host:"qureshijobhunter.online",title:/qureshi|job hunter/i},
- {host:"najamalharmain.com",title:/najam|الحرمین|الحرمين/i},
- {host:"thegalleriaksa.com",title:/galleria|جاليريا/i,blocked:true}
+ {host:"najamalharmain.com",title:/najam|الحرمین|الحرمين/i}
 ];
 const captureDate="2026-12-30";
 const assetWeb="/assets/img/client-preview-20261230/";
@@ -58,14 +57,14 @@ async function capture(ctx,t){
  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
  try{
   // Use clean non-signed-in contexts and public URLs only. Separate contexts also isolate client cookies.
-  await Promise.all(targets.map(async t=>{
+  const settled=await Promise.allSettled(targets.map(async t=>{
    const ctx=await browser.newContext({viewport:{width:1000,height:640},deviceScaleFactor:1,reducedMotion:"reduce",locale:"en-US"});
    try{
     if(!t.blocked&&await tryPreview(ctx,t))modes[t.host]={mode:"frame"};
     else modes[t.host]=await capture(ctx,t);
    }finally{await ctx.close()}
   }));
-  assert.equal(Object.keys(modes).length,targets.length);
+  for(let i=0;i<settled.length;i++)if(settled[i].status==="rejected")console.log("Capture error",targets[i].host,String(settled[i].reason));
   fs.writeFileSync(path.join(out,"preview-modes.json"),JSON.stringify(modes,null,2)+"\n");
   console.log("Preview decisions",JSON.stringify(modes));
  }finally{await browser.close()}

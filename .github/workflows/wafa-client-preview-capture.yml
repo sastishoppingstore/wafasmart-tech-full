@@ -26,7 +26,7 @@ jobs:
           cd design-patches/client-preview-capture-20261230
           npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
           npx playwright install --with-deps chromium
-      - name: Verify public live frames and capture actual client screenshots where needed
+      - name: Verify remaining public client previews independently (read-only)
         run: node design-patches/client-preview-capture-20261230/capture.cjs
       - uses: actions/upload-artifact@v4
         if: always()
