@@ -1,0 +1,38 @@
+{
+  "najamalharmain.com": {
+    "mode": "frame"
+  },
+  "masarumrahtaxi.com": {
+    "mode": "frame"
+  },
+  "qureshijobhunter.online": {
+    "mode": "frame"
+  },
+  "alsyedtravels.pk": {
+    "mode": "frame"
+  },
+  "yasco.tech": {
+    "mode": "screenshot",
+    "asset": "/assets/img/client-preview-20261230/yasco-tech.jpg",
+    "date": "2026-12-30"
+  },
+  "yafco.tech": {
+    "mode": "screenshot",
+    "asset": "/assets/img/client-preview-20261230/yafco-tech.jpg",
+    "date": "2026-12-30"
+  },
+  "thegalleriaksa.com": {
+    "mode": "screenshot",
+    "asset": "/assets/img/client-preview-20261230/thegalleriaksa-com.jpg",
+    "date": "2026-12-30",
+    "render": "public-fixture"
+  },
+  "fileen.store": {
+    "mode": "screenshot",
+    "asset": "/assets/img/client-preview-20261230/fileen-store.jpg",
+    "date": "2026-12-30",
+    "render": "public-hero",
+    "width": 853,
+    "height": 640
+  }
+}

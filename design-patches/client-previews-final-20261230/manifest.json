@@ -1,0 +1,34 @@
+{
+  "index.html": {
+    "before_sha256": "5500692f42577b04d4ee72b5afbcffff73c56f36a7825b4aaf2e169d849a7590",
+    "after_sha256": "f49358c88fb9097ce86d67a8acc604e2671d47adfdb1330a7af1adc79a63b9a2"
+  },
+  "ur/index.html": {
+    "before_sha256": "3ab5e5c2ee724e54fda8b1af1c83c3cf703d7b5a0c677be5597511abe1037a88",
+    "after_sha256": "300f0e8ad5ac15ead885c8facd4e01e01af43be5f68caf17992cf159af628025"
+  },
+  "portfolio.html": {
+    "before_sha256": "5f862eb153b5cdde12db2c39fe6054b4396e90bb60e5b96168d9125caa1b8971",
+    "after_sha256": "8b2af5b3dde0962551b92ed9d42eda0aed5a7161a0eaef4a7ea43f85d597d2b5"
+  },
+  "ur/portfolio.html": {
+    "before_sha256": "4a48c84b94895f43c125d015b3a09f2d0cdf616ec7435b3938658b9a44569b1d",
+    "after_sha256": "400e3d137c601ec5417258e4dc63360f3dac7817e79d6fe767e566ab2eb04f4c"
+  },
+  "assets/img/client-preview-20261230/yafco-tech.jpg": {
+    "before_sha256": null,
+    "after_sha256": "38b7f64d827957bcd23deb7a1b247bb039ff136e7b321d7455767e226da599bc"
+  },
+  "assets/img/client-preview-20261230/yasco-tech.jpg": {
+    "before_sha256": null,
+    "after_sha256": "a7091c21f35ec06def9a736a824428d9360033cdf610c5f00a054019b27252fb"
+  },
+  "assets/img/client-preview-20261230/thegalleriaksa-com.jpg": {
+    "before_sha256": null,
+    "after_sha256": "b4757e7872f9cea1e26c0a51eb82138356aab27f6b0786af012d1fb6b87d549b"
+  },
+  "assets/img/client-preview-20261230/fileen-store.jpg": {
+    "before_sha256": null,
+    "after_sha256": "5a53669d17a61dc7f86d922eb92ceea86c18474c5ea7e1190aac0e7511366f1c"
+  }
+}
