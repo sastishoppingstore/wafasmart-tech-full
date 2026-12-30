@@ -1,0 +1,2 @@
+# WAFA homepage 3D door introduction
+Only independently verified live homepage bytes may be patched. Existing headings, metadata, SEO, navigation, prices, resources, scripts, and all other files remain intact. CSS/JS adds a 1.98-second optional 3D entry sequence with a skip button, wheel/touch/keyboard dismissal and reduced-motion fallback; no full-screen scroll lock, storage or external assets. Same-origin navigation, back-forward visits and deep links are not intercepted. Commit and test this exact patch against the actual Hosting version; do not deploy stale main/dist.
