@@ -26,7 +26,7 @@ def en_row(c):
  return '<tr><th scope="row"><a href="https://'+host+'/">'+esc(n)+'</a></th><td>'+esc(kind)+'</td><td>'+esc(desc)+'</td></tr>'
 def ur_card(c):
  n,nu,kind,ku,host,desc,du=c
- return '<article class="w-cw"><div class="cw-body"><span class="cw-tag">'+bi(kind,ku,True)+'</span><h3>'+bi(n,nu,True)+'</h3><p>'+bi(desc,du,True)+'</p><p><a class="w-btn w-btn-cyan w-btn-sm" href="https://'+host+'/">'+bi("Open live website","لائیو ویب سائٹ کھولیں",True)+'</a></p></div></article>'
+ return '<article class="w-cw"><div class="cw-body"><span class="cw-tag">'+bi(kind,ku,True)+'</span><h3>'+bi(n,nu,True)+'</h3><p>'+bi(desc,du,True)+'</p><p><a class="w-btn w-btn-cyan w-btn-sm" href="https://'+host+'/" target="_blank" rel="noopener noreferrer">'+bi("Open live website","لائیو ویب سائٹ کھولیں",True)+'</a></p></div></article>'
 def exactly(s,old,new):
  assert s.count(old)==1, "Expected one exact anchor"
  return s.replace(old,new,1)

@@ -42,7 +42,7 @@ jobs:
           cd design-patches/live-client-portfolio-20261230
           npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
           npx playwright install --with-deps chromium
-      - name: Verify new client links, existing sections, desktop, mobile and door safety
+      - name: Verify Urdu mobile new-tab navigation, client links and door safety
         run: node design-patches/live-client-portfolio-20261230/test.cjs
       - uses: actions/upload-artifact@v4
         if: always()
