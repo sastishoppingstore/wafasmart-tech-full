@@ -1,0 +1,36 @@
+name: Verify public WAFA client previews
+on:
+  push:
+    branches: [qa/wafa-live-client-previews-20261230]
+    paths: [".github/workflows/wafa-client-preview-capture.yml"]
+permissions:
+  contents: read
+jobs:
+  capture:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-client-preview-capture.yml
+            /design-patches/client-preview-capture-20261230/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install test browser
+        run: |
+          cd design-patches/client-preview-capture-20261230
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify public live frames and capture actual client screenshots where needed
+        run: node design-patches/client-preview-capture-20261230/capture.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wafa-client-homepage-verified-previews
+          path: design-patches/client-preview-capture-20261230/evidence/
+          if-no-files-found: error
