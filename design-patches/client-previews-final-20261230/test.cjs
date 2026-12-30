@@ -25,7 +25,7 @@ async function main(){
     const req=r.request(),u=new URL(req.url());
     if(req.isNavigationRequest()&&u.origin===base&&version[u.pathname])return r.fulfill({contentType:"text/html; charset=utf-8",body:version[u.pathname]});
     if(u.origin===base&&assetPaths.has(u.pathname))return r.fulfill({contentType:"image/jpeg",body:assetPaths.get(u.pathname)});
-    if(req.isNavigationRequest()&&targetURLs.has(u.href)){navigations.push({href:u.href,frame:req.frame().parentFrame()!=null});return r.fulfill({contentType:"text/html",body:"<!doctype html><html><title>QA verified target</title><body style='height:1200px'>Read-only navigation fixture</body></html>"});}
+    if(req.isNavigationRequest()&&targetURLs.has(u.href)){let isChildFrame=false;try{isChildFrame=req.frame().parentFrame()!=null}catch(e){if(!String(e).includes("Frame for this navigation request is not available"))throw e}navigations.push({href:u.href,frame:isChildFrame});return r.fulfill({contentType:"text/html",body:"<!doctype html><html><title>QA verified target</title><body style='height:1200px'>Read-only navigation fixture</body></html>"});}
     if(u.origin===base&&["stylesheet","script","image","font"].includes(req.resourceType()))return r.continue();
     return r.abort();
    });
