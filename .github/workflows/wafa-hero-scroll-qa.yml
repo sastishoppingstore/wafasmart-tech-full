@@ -1,0 +1,46 @@
+name: Verify WAFA hero and card scroll effects
+on:
+  push:
+    branches: [design/wafa-hero-scroll-qa-20261230]
+    paths: [".github/workflows/wafa-hero-scroll-qa.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-hero-scroll-qa.yml
+            /design-patches/hero-scroll-20261230/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare exact live baseline, no production writes
+        run: |
+          set -euo pipefail
+          cd design-patches/hero-scroll-20261230
+          mkdir -p before/ur after/ur
+          curl -fsSL --max-time 40 https://wafasmart.tech/ -o before/index.html
+          curl -fsSL --max-time 40 https://wafasmart.tech/ur/ -o before/ur/index.html
+          curl -fsSL --max-time 40 https://wafasmart.tech/studio-v1.js -o studio-original.js
+          cp -r before/. after/
+          python3 apply.py after
+          node --check test.cjs
+      - name: Install browser
+        run: |
+          cd design-patches/hero-scroll-20261230
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify exact content, scroll geometry, burn and all 26 card effects
+        run: node design-patches/hero-scroll-20261230/test.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wafa-scroll-previews
+          path: design-patches/hero-scroll-20261230/burn-*.png
+          if-no-files-found: ignore
