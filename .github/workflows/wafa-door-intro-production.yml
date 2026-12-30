@@ -11,7 +11,7 @@ concurrency:
 jobs:
   stage-and-publish:
     if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/design/wafa-door-intro-20261230'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
