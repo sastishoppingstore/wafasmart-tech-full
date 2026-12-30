@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-30",
+  "source": "https://thegalleriaksa.com/",
+  "source_sha256": "74f87a1f52ea9b7149d172fc981b0a8f7e21fab21a7e8c023dc9f1f36cec612d",
+  "assets": [
+    {
+      "url": "https://thegalleriaksa.com/xgalleria-logo.webp.pagespeed.ic.rrBtkl7otL.webp",
+      "sha256": "58dcef2aeefd60e4d4d55d30a5a693bfd295cfa48be669e6d428179f1e080aad",
+      "size": 13294
+    },
+    {
+      "url": "https://thegalleriaksa.com/media/sections/xhero-headphones.webp.pagespeed.ic.ievgzjXJiA.webp",
+      "sha256": "b59a2d97e255be3053b82ccc4bc939e1be2fd88e21d1aea62b79967ea421ff2e",
+      "size": 25414
+    },
+    {
+      "url": "https://thegalleriaksa.com/media/sections/xhero-charging.webp.pagespeed.ic.tY7J-QBYfu.webp",
+      "sha256": "b66cd4effa3b11151fead767670c9c882f5cc1fe8b9c43115ce462ef229d407b",
+      "size": 21716
+    },
+    {
+      "url": "https://thegalleriaksa.com/media/sections/xhero-powerbank.webp.pagespeed.ic.2U0CdABMRW.webp",
+      "sha256": "20da70c10d6d60de2b67b215d36fef11a99b62948e885fa87e27508f89f14b17",
+      "size": 44044
+    },
+    {
+      "url": "https://thegalleriaksa.com/media/sections/xhero-speaker.webp.pagespeed.ic.glVDqaO3N3.webp",
+      "sha256": "68851c8d169ceddd5189fe3fa8140f95f44986384ff9d71bbf18910b31c0a202",
+      "size": 32196
+    },
+    {
+      "url": "https://thegalleriaksa.com/A.store.css+shop.css+lifestyle.css+product-detail.css+reviews.css+source-catalog.css,Mcc.38En9lYGlo.css.pagespeed.cf.G5B06DnxcL.css",
+      "sha256": "59ce91f44fc952ff094545103f0300080039c875ff96a1c0849df884ec027464",
+      "size": 46651
+    }
+  ],
+  "render": "Original visible first fold only; removed intro, scripts and all forms; exact public stylesheet and images."
+}

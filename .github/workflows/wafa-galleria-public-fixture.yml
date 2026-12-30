@@ -1,0 +1,36 @@
+name: Render exact current public Galleria homepage preview
+on:
+  push:
+    branches: [qa/wafa-galleria-fixture-20261230]
+    paths: [".github/workflows/wafa-galleria-public-fixture.yml"]
+permissions:
+  contents: read
+jobs:
+  capture:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-galleria-public-fixture.yml
+            /design-patches/galleria-public-fixture-20261230/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install test browser
+        run: |
+          cd design-patches/galleria-public-fixture-20261230
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Render verified public first-fold fixture
+        run: node design-patches/galleria-public-fixture-20261230/render.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: galleria-public-homepage-preview
+          path: design-patches/galleria-public-fixture-20261230/thegalleriaksa-com.jpg
+          if-no-files-found: error
