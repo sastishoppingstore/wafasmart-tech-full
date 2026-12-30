@@ -1,0 +1,18 @@
+{
+  "index.html": {
+    "before_sha256": "359337ca8e2970100b4d3f51742cc28ed11ccf0c5d6289a6d31546303d065a85",
+    "after_sha256": "6d46480aaa62797b58a1d9cd13bbf7f8752f8a79b5040d396a1a7791d832dcd7"
+  },
+  "ur/index.html": {
+    "before_sha256": "33bbd0794ea3edcc4515038751e66f21b719fce9d562a6d88e8909f2e722f336",
+    "after_sha256": "370078a4b83a8e7d20e0a39317f0c3308bd1414e700de6a9143265bdd640e33b"
+  },
+  "portfolio.html": {
+    "before_sha256": "5f862eb153b5cdde12db2c39fe6054b4396e90bb60e5b96168d9125caa1b8971",
+    "after_sha256": "77b33f6e9824ef8904829f34cc8125ecf54c5fc82fef625a4dd4f4e60faf6be4"
+  },
+  "ur/portfolio.html": {
+    "before_sha256": "4a48c84b94895f43c125d015b3a09f2d0cdf616ec7435b3938658b9a44569b1d",
+    "after_sha256": "f798a296bee215485c13d17c30dc1366e3ac2a21d4070967f9fd81d2404814bd"
+  }
+}

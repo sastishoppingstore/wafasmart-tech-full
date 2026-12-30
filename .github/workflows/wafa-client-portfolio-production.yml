@@ -1,0 +1,75 @@
+name: Publish verified WAFA client portfolio links
+on:
+  push:
+    branches: [design/wafa-live-client-portfolio-20261230]
+    paths: [".github/workflows/wafa-client-portfolio-production.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  stage-and-publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/design/wafa-live-client-portfolio-20261230'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-client-portfolio-production.yml
+            /design-patches/live-client-portfolio-20261230/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Stage exact baseline and static verification
+        run: |
+          set -euo pipefail
+          cd design-patches/live-client-portfolio-20261230
+          mkdir -p before/ur after/ur
+          curl --fail --silent --show-error --location --max-time 40 -H 'Cache-Control: no-cache' https://wafasmart.tech/ -o before/index.html
+          curl --fail --silent --show-error --location --max-time 40 -H 'Cache-Control: no-cache' https://wafasmart.tech/ur/ -o before/ur/index.html
+          curl --fail --silent --show-error --location --max-time 40 -H 'Cache-Control: no-cache' https://wafasmart.tech/portfolio.html -o before/portfolio.html
+          curl --fail --silent --show-error --location --max-time 40 -H 'Cache-Control: no-cache' https://wafasmart.tech/ur/portfolio.html -o before/ur/portfolio.html
+          python3 publish.py --local-check before
+          cp -a before/. after/
+          python3 apply.py after
+          node --check test.cjs
+      - name: Install test browser
+        run: |
+          cd design-patches/live-client-portfolio-20261230
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify new client links, existing sections, desktop, mobile and door safety
+        run: node design-patches/live-client-portfolio-20261230/test.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wafa-client-portfolio-preview
+          path: design-patches/live-client-portfolio-20261230/*-clients.png
+          if-no-files-found: ignore
+      - name: Install existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-door-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish verified client sections only and preserve exact live Hosting manifest
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-door-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['design-patches/live-client-portfolio-20261230/publish.py','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication or verification stopped publication.');process.exit(1);});
+          NODE
