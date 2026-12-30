@@ -1,0 +1,10 @@
+{
+  "index.html": {
+    "before_sha256": "359337ca8e2970100b4d3f51742cc28ed11ccf0c5d6289a6d31546303d065a85",
+    "after_sha256": "5500692f42577b04d4ee72b5afbcffff73c56f36a7825b4aaf2e169d849a7590"
+  },
+  "ur/index.html": {
+    "before_sha256": "33bbd0794ea3edcc4515038751e66f21b719fce9d562a6d88e8909f2e722f336",
+    "after_sha256": "3ab5e5c2ee724e54fda8b1af1c83c3cf703d7b5a0c677be5597511abe1037a88"
+  }
+}

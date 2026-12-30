@@ -1,0 +1,60 @@
+name: Publish verified WAFA hero and service motion
+on:
+  push:
+    branches: [design/wafa-hero-scroll-production-20261230]
+    paths: [".github/workflows/wafa-hero-scroll-production.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  stage-and-publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/design/wafa-hero-scroll-production-20261230'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-hero-scroll-production.yml
+            /design-patches/hero-scroll-20261230/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Guard exact staged code and verified QA baseline
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "fd316ab6ab8193407f6e7f8da79c9efdbb182178"
+          cd design-patches/hero-scroll-20261230
+          mkdir -p before/ur
+          curl -fsSL --max-time 40 https://wafasmart.tech/ -o before/index.html
+          curl -fsSL --max-time 40 https://wafasmart.tech/ur/ -o before/ur/index.html
+          python3 publish.py --local-check before
+          node --check test.cjs
+      - name: Install existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-scroll-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish verified English and Urdu homepages only and preserve exact live Hosting manifest
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-scroll-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['design-patches/hero-scroll-20261230/publish.py','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication or verification stopped publication.');process.exit(1);});
+          NODE
