@@ -1,6 +1,7 @@
 name: Publish verified WAFA homepage and Work client previews
 on:
   push:
+    # Wait for asynchronous native details toggle before verifying detached preview frames.
     branches: [design/wafa-client-previews-final-20261230]
     paths: [".github/workflows/wafa-client-previews-production.yml"]
 permissions:

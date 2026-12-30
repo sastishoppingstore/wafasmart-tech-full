@@ -43,6 +43,7 @@ async function main(){
     assert.deepEqual(current.slice(0,old.length),old,url+" preserve prior card links/headings");
     const list=url.endsWith("portfolio.html")?all:newhosts;
     for(const host of list){
+     console.log("Checking",mode,url,host);
      const href="https://"+host+"/",card=p.locator(sec+" article").filter({has:p.locator('a[href="'+href+'"]')});
      assert.equal(await card.count(),1,url+" expected one card "+host);
      const direct=card.locator('a[href="'+href+'"]:not(.wc-card-hit-overlay)').first();
@@ -70,6 +71,7 @@ async function main(){
      }
      if(await details.evaluate(e=>e.open))await summary.click();
      assert.equal(await details.evaluate(e=>e.open),false);
+     await details.locator("iframe").waitFor({state:"detached",timeout:5000});
      assert.equal(await details.locator("iframe").count(),0,"frame released after close");
      await direct.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'}));
      const hit=await direct.evaluate(e=>{const r=e.getBoundingClientRect();return e.contains(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2))});
