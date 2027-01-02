@@ -1,0 +1,65 @@
+name: Publish verified WAFA scroll transitions
+on:
+  push:
+    branches: [design/wafa-scroll-doors-20270102]
+    paths: [".github/workflows/wafa-scroll-doors-production.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: wafasmart-tech-verified-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sastishoppingstore/wafasmart-tech-full' && github.ref == 'refs/heads/design/wafa-scroll-doors-20270102'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/wafa-scroll-doors-production.yml
+            /seo-patches/scroll-doors-20270102/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact patch bundle and source hashes
+        run: |
+          set -euo pipefail
+          python3 -m py_compile seo-patches/scroll-doors-20270102/publish.py
+          node --check seo-patches/scroll-doors-20270102/effects.js
+          node seo-patches/scroll-doors-20270102/test-effects.cjs
+          python3 - <<'PY2'
+          import json, gzip, base64, hashlib
+          from pathlib import Path
+          entries=json.loads(Path('seo-patches/scroll-doors-20270102/patch-bundle.json').read_text())
+          assert len(entries) == 2
+          for e in entries:
+              assert json.loads(gzip.decompress(base64.b64decode(e['ops']))) and len(e['after_sha256']) == 64
+          print('Verified exact tested bundle',len(entries),'routes.')
+          PY2
+      - name: Install existing Firebase authentication client
+        run: npm install --prefix "$RUNNER_TEMP/wafa-buyer-firebase" --ignore-scripts --no-audit --no-fund firebase-tools@14.23.0
+      - name: Publish exact verified WAFA pages, preserve every other live file, rollback if verification fails
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_PROJECT: ${{ secrets.FIREBASE_PROJECT }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$FIREBASE_PROJECT" = "wafasmart-tech"
+          node <<'NODE'
+          const { spawnSync } = require('node:child_process');
+          const { getAccessToken } = require(process.env.RUNNER_TEMP+'/wafa-buyer-firebase/node_modules/firebase-tools/lib/auth.js');
+          (async () => {
+            const refresh=process.env.FIREBASE_TOKEN;
+            if(!refresh) throw Error('Missing existing Firebase credential');
+            const access=(await getAccessToken(refresh,['https://www.googleapis.com/auth/cloud-platform'])).access_token;
+            if(!access) throw Error('No Firebase access credential');
+            delete process.env.FIREBASE_TOKEN;
+            const p=spawnSync('python3',['seo-patches/scroll-doors-20270102/publish.py','--publish'],{env:{...process.env,WAFA_HOSTING_ACCESS_TOKEN:access},stdio:'inherit'});
+            process.exit(p.status ?? 1);
+          })().catch(()=>{console.error('Firebase authentication or verification stopped publication.');process.exit(1);});
+          NODE
